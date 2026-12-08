@@ -22,6 +22,7 @@
 4. 读法规则：以时间较新的为准；档案里的旧“同意”不是新操作的授权。
 
 ## 维护
+- **异地备份：** 每次归档后跑 `sh tools/sync.sh`，推到私有仓库 github.com/xiayu012/xia-mind（不含 secrets 和向量）。
 - **每日增量归档：** 档案员讨论串（“搭建 jimmy 思维档案库”）每天定时醒来，读项目聊天和所有讨论串的新消息，追加到 `raw/`，给新原话打标签，再跑 `build.py` 和 `embed`。jimmy 零操作。
 - **原文格式：** `@@@ id=<消息id> | t=<UTC> | who=<jimmy|agent> | kind=<text|decision|activity|status>`，下面是正文原样。AI 的工具活动/进度卡片（kind=activity/status）只记要点，jimmy 的话和 AI 的正文一律原样。
 - **留出测试：** `python3 tools/mind.py holdout-list` 选题；`holdout <id> --predict` 用该条之前的全部档案让模型预测 jimmy 会说什么，再与原话对比；偶尔请 jimmy 回答“这个预测像不像你”（是/否）。

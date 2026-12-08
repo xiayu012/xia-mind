@@ -180,5 +180,33 @@
   "领域:工作方式",
   "领域:价值观",
   "类型:主动方向"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6P7LZLCGGmCB2jSyrczabmJ": [
+  "领域:技术架构",
+  "领域:环境操作",
+  "类型:指令"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6SyRf1L5mpGpd7KqTbL6Wmo": [
+  "领域:技术架构",
+  "类型:纠正"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6MxF3ttKeRDDxt8X9nSJ7uu": [
+  "领域:环境操作",
+  "类型:选择"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6ETdprGBeFz9Ax7PPG7qKF7": [
+  "领域:环境操作",
+  "类型:推进"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT665HsSUsSZ7GETeHhZ2Xwqiv": [
+  "领域:产品",
+  "领域:技术架构",
+  "类型:主动方向"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6CGa5smLzGfL47jtgn6y9Rd": [
+  "领域:产品",
+  "领域:技术架构",
+  "领域:价值观",
+  "类型:主动方向"
  ]
 }

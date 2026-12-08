@@ -1,14 +1,45 @@
 {
  "note": "每个对话已归档到的最后一条消息时间（UTC）。增量归档时只收比这更晚的消息。",
  "files": {
-  "project_chat": {"file": "raw/project_chat.txt", "last_t": "2026-12-07T23:57:15Z"},
-  "cmsg_01Lu5Bbti46jP7yfdi4aufT6G5Yee4iXzyUyKu1XDd8tCN": {"file": "raw/thread_feature1.txt", "title": "功能讨论一", "last_t": "2026-12-07T11:04:45Z"},
-  "cmsg_01Lu5Bbti46jP7yfdi4aufT652XB1Jbb7m7thiXoN9pEZ7": {"file": "raw/thread_feature2.txt", "title": "功能讨论二", "last_t": "2026-12-07T08:18:28Z"},
-  "cmsg_01Lu5Bbti46jP7yfdi4aufT6SkBBCGuPpnrDjDzwFuws1Y": {"file": "raw/thread_onboarding.txt", "title": "熟悉 willinglink 项目现状", "last_t": "2026-12-07T02:19:53Z"},
-  "cmsg_01Lu5Bbti46jP7yfdi4aufT61NTYdAnxcFLo4WtiwAz5ip": {"file": "raw/thread_archive.txt", "title": "搭建 jimmy 思维档案库", "last_t": "2026-12-08T00:00:11Z"},
-  "cmsg_01Lu5Bbti46jP7yfdi4aufT6JSeTRxMrosAXswF6ZB66HQ": {"file": "raw/thread_feature3.txt", "title": "功能讨论三", "last_t": "2026-12-07T02:30:20Z"},
-  "cmsg_01Lu5Bbti46jP7yfdi4aufT67r2PdHFimSUDbfwgZsowb4": {"file": "raw/thread_feature4.txt", "title": "功能讨论四", "last_t": "2026-12-07T02:30:22Z"},
-  "cmsg_01Lu5Bbti46jP7yfdi4aufT6JhkVYi93aM7rXouSiFoFTF": {"file": "raw/thread_feature5.txt", "title": "功能讨论五", "last_t": "2026-12-07T02:30:25Z"}
+  "project_chat": {
+   "file": "raw/project_chat.txt",
+   "last_t": "2026-12-08T00:59:47Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6G5Yee4iXzyUyKu1XDd8tCN": {
+   "file": "raw/thread_feature1.txt",
+   "title": "功能讨论一",
+   "last_t": "2026-12-07T11:04:45Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT652XB1Jbb7m7thiXoN9pEZ7": {
+   "file": "raw/thread_feature2.txt",
+   "title": "功能讨论二",
+   "last_t": "2026-12-07T08:18:28Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6SkBBCGuPpnrDjDzwFuws1Y": {
+   "file": "raw/thread_onboarding.txt",
+   "title": "熟悉 willinglink 项目现状",
+   "last_t": "2026-12-07T02:19:53Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT61NTYdAnxcFLo4WtiwAz5ip": {
+   "file": "raw/thread_archive.txt",
+   "title": "搭建 jimmy 思维档案库",
+   "last_t": "2026-12-08T02:28:35Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6JSeTRxMrosAXswF6ZB66HQ": {
+   "file": "raw/thread_feature3.txt",
+   "title": "功能讨论三",
+   "last_t": "2026-12-08T09:38:15Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT67r2PdHFimSUDbfwgZsowb4": {
+   "file": "raw/thread_feature4.txt",
+   "title": "功能讨论四",
+   "last_t": "2026-12-07T02:30:22Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6JhkVYi93aM7rXouSiFoFTF": {
+   "file": "raw/thread_feature5.txt",
+   "title": "功能讨论五",
+   "last_t": "2026-12-07T02:30:25Z"
+  }
  },
- "last_run": "2026-12-08T00:10:00Z"
+ "last_run": "2026-12-08T10:25:00Z"
 }

@@ -11,3 +11,64 @@
 1. **档案先放在项目自带的文件区，不放 Neon。** 我的云端机器连不上 Neon（之前开发线程也碰到过），硬要放就得把全部对话再手抄一遍进数据库，花双倍的钱，换不来任何好处。项目文件区是永久的，以后所有岗位线程都能直接读。等真有服务要实时查询，再同步一份进 Neon 也不迟。
    想要带版本历史的 GitHub 私有仓库做备份的话，回我"建仓库"就行。系统规定只有你亲口要求我才能新建仓库。
 2. **向量需要一把 Gemini 免费 key。** Vercel 里那几把都设成了"敏感"，谁都读不出来。你有空去 https://aistudio.google.com/apikey 点一下创建，把 key 贴给我。这一步不卡施工，原文归档我先做着。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT666PGRWK74atRcU88mNo177q | t=2026-12-08T00:10:03Z | who=agent | kind=text
+档案库已经建好并收齐了现有对话。目前共 138 条消息，其中你的原话 40 条，每条都打了领域标签，存放在项目文件区。每日自动归档也已设好，每天 UTC 10:23 运行，你什么都不用做。
+
+现在的规模，岗位 AI 直接把整份原文读进去就够了（约 3.5 万 token），这是最保真的还原方式。
+
+**还差一样东西：** 一把 Gemini 免费 key。在 https://aistudio.google.com/apikey 点创建，把 key 贴到这里就行。向量检索和留出测试都要靠它。留出测试必须交给一个没看过你原话的模型来做，我自己已经读过全部原文，由我来预测就成了作弊。key 到了我先跑几题，再请你答几个是/否。
+
+用法说明在 [README.md](/mnt/project-files/jimmy-mind/README.md)。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6P7LZLCGGmCB2jSyrczabmJ | t=2026-12-08T00:43:42Z | who=jimmy | kind=text
+[Gemini API key，已脱敏，未存入档案]  这个就是gemini api了。  neon你咋连不上，你可以控制我电脑浏览器获取任何你想要的。   档案随你放哪，这方面我听你的。     就是唯独不要放我本地电脑放太多，我电脑的硬盘空间很小。        另外请你重复你的计划，搞个固定文字文档在这个讨论串里，我用于长期回顾阅读，因为，之前是在项目总管那里聊的，我以后不可能翻往上很多聊天记录当想看这个事情的时候
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Du3Xw91B9vFRu4Ho8RJ36g | t=2026-12-08T00:43:48Z | who=agent | kind=text
+收到 key，我先试它能不能用，再写一份固定的方案文档放在这里。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT669vr6WCsgrkHSVeT4mDNmX6 | t=2026-12-08T00:55:52Z | who=agent | kind=text
+方案文档的框架已建好：[jimmy 思维档案库：方案与现状](https://claude.ai/artifact/MmaYkMnEBHgdmhpp434zZU)，正在往里填内容。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N9bcpCuZDK3FYpoPT3Nner | t=2026-12-08T00:59:41Z | who=agent | kind=text
+第一阶段全部跑通了，key 也能用。方案和现状都写在 [jimmy 思维档案库：方案与现状](https://claude.ai/artifact/MmaYkMnEBHgdmhpp434zZU) 里，以后想回顾就看这一页，有变化我会更新它，你可以直接在上面改或评论。
+
+第一轮留出测试做了 5 题，模型学到了你的口吻，但关键判断都没猜中，比如坚持中立、对法律要求严谨。现在你的原话只有 38 条，这个结果符合预期。
+
+关于 Neon：连不上是我这台云端机器的网络被挡住了，和登录无关，操作你的浏览器也解决不了。档案放在项目文件区，你电脑上一个字节都不占。
+
+想请你答一个是/否：在"要不要改成正式流程"那一刻，模型猜你会说"同意，邮件精简，你自己改好上线别再问我"。你实际说的是"要，而且彻底取消一键表态，各州都要对应"。**这个预测算不算接近你的本意？**
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SyRf1L5mpGpd7KqTbL6Wmo | t=2026-12-08T01:36:36Z | who=jimmy | kind=text
+不算。       另外，请问你说的项目文件区是什么概念呢？是大概就是意味着什么呢？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6D9uR8tz46EDL7QQop3N6Bs | t=2026-12-08T01:37:01Z | who=agent | kind=text
+记下了，这题算"不像"，已经写进测试记录。连"部分猜中"都不算，说明它目前只学到了你的语气，没学到你的判断。
+
+**项目文件区**是这个项目自带的一个云端文件夹，放在 Anthropic 的服务器上，不在你电脑里。可以理解成项目专属的网盘：
+- 这个项目里的所有讨论串和总管都能读写它，以后的公关、宣发岗位线程也能直接用里面的档案。
+- 讨论串结束了，文件还在，不会跟着某个线程消失。
+- 你在项目的 Library（资料库）里能看到我交给你的文件，比如那份 README。
+
+有一个前提要说清楚：它跟着这个项目走，项目删掉了，文件也就没了。档案才 1 MB 不到，再做一份异地备份几乎不花钱。想要的话回我"建仓库"，我就在你的 GitHub 建一个私有仓库，每天同步一份，还能保留每一版的历史。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MxF3ttKeRDDxt8X9nSJ7uu | t=2026-12-08T01:40:35Z | who=jimmy | kind=text
+想要
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6615RGVS783EyEnQLcuHuV5R | t=2026-12-08T01:40:58Z | who=agent | kind=text
+仓库我建不了。这个会话的 GitHub 权限被限定在已绑定的 willinglink 仓库内，新建仓库的接口直接返回 403，你已经亲口同意了也一样。
+
+要你点一下：打开 https://github.com/new ，仓库名填 jimmy-mind，选 Private，其他都不用动，然后回我"建好了"。我再把它接到这个项目，并把每日同步加进每天的归档任务里。
+
+在这之前档案没有异地备份，只在项目文件区。它很小，只有几十 KB，风险不大，你不急着做。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ETdprGBeFz9Ax7PPG7qKF7 | t=2026-12-08T02:27:08Z | who=jimmy | kind=text
+好了
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GZSmUy1PszJ2rTSsNdHymm | t=2026-12-08T02:27:15Z | who=agent | kind=text
+收到，我去把仓库接到项目里，再推一份档案上去。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Y7NPYVHZ4ifrYPrkTTSZPo | t=2026-12-08T02:28:35Z | who=agent | kind=text
+备份已经接好了。你建的仓库叫 `xia-mind`（不是 jimmy-mind），私有，我就用它。档案已经推上去，包含原文、标签、工具和使用说明，不含 Gemini key 和向量，向量随时能重建。
+
+每天凌晨 2:23（太平洋时间）归档完会自动再推一次，你不用管。
