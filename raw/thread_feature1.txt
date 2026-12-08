@@ -1,0 +1,593 @@
+#source=thread
+#title=功能讨论一（Reddit 空调案 → 修改章程功能）
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G5Yee4iXzyUyKu1XDd8tCN
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G5Yee4iXzyUyKu1XDd8tCN | t=2026-12-07T02:30:15Z | who=agent | kind=text
+功能讨论一
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Jgmyywc8b6hMfRFs2gNKRE | t=2026-12-07T03:42:38Z | who=jimmy | kind=text
+https://www.reddit.com/r/HOA/s/YffWvDGwCw 你看看他能有，他能怎么做？他能有哪一些、哪些合法的手段达到他的目的？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JpGFi1zWoqDdzs8XqnqXb4 | t=2026-12-07T03:42:41Z | who=agent | kind=text
+我先打开这个 Reddit 帖子，看他的具体处境和目的，再整理他可以走的合法途径。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61AZzhm65Rh8WZbyx5WTjba | t=2026-12-07T03:42:48Z | who=agent | kind=activity
+[浏览器] 用内置浏览器打开 https://www.reddit.com
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67o4VWbFGr8Uket5WiH5cWg | t=2026-12-07T03:42:53Z | who=agent | kind=text
+这个 Reddit 链接我打不开：网页抓取和你电脑上的内置浏览器都把 reddit.com 拦了，所以我还没看到帖子内容。
+
+麻烦你把帖子正文贴过来，最好连高赞评论一起。贴过来以后，我按帖子里的实际情况，分析他能走哪些合法途径。需要的话我也可以顺带查他所在州的法律。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT647v7QRnTBgADfx8sHJJU4v | t=2026-12-07T03:44:53Z | who=jimmy | kind=text
+你搞一个呃云端配置环境，这个云端配置环境在很多个那个聊天、很多个讨论串都要能够激活，都要基于基于这个环境。然后我在这个环境里面，你打开一个云端的你自己的云端浏览器，然后我为你登录这个 Reddit 的账号。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ltb7shKtjrxUDS8dnPwzNy | t=2026-12-07T03:44:57Z | who=agent | kind=text
+我先查一下能不能用你自己电脑上的 Chrome 打开 Reddit，再回答云端环境的事。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XzbNcNF6WbzfABK7VqCG1F | t=2026-12-07T03:45:04Z | who=agent | kind=text
+我现在做不到你说的这种云端浏览器，原因有三点。
+
+- **云端浏览器：** 我没有一个你能远程登录的云端浏览器。云端环境只能跑代码，没有你能看、能登录的浏览器界面。
+- **你电脑上的内置浏览器：** 它被安全策略拦着，打不开 reddit.com，登录了也没用。
+- **Chrome 扩展：** 我刚查了，你的 Chrome 没连上。
+
+最快的办法有两个，你选一个：
+1. 把帖子正文和高赞评论直接粘贴给我，大约一分钟就能开始分析。
+2. 在你的 Chrome 里装好并打开 Claude in Chrome 扩展，你在 Chrome 里本来就登录着 Reddit，我就能直接读帖子。装好后告诉我。
+
+云端环境我没有创建。创建它也解决不了 Reddit 被拦的问题，而且多个讨论串共用的环境要等你定了方向再建。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6K9v993faa2hzKVNVWdU3Qz | t=2026-12-07T03:45:57Z | who=jimmy | kind=text
+我的电脑上已经装好了你说的第二个办法。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67zvViYUFApXrexXGe7raZ7 | t=2026-12-07T03:45:58Z | who=agent | kind=text
+好，我现在用 Chrome 扩展去打开那个帖子。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SMNhQpty3tYSTJECmq1TMd | t=2026-12-07T03:46:05Z | who=agent | kind=activity
+[浏览器] 用 Chrome 打开 https://www.reddit.com
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XtLZUf47Rj11BsbsrgC4JQ | t=2026-12-07T03:46:14Z | who=agent | kind=text
+Chrome 扩展已经连上了，但它同样拒绝打开 reddit.com，提示是安全限制，所以这个路也不通。你在浏览器里登录 Reddit 也改变不了这个限制。
+
+现在只剩粘贴这一个办法：把帖子正文，加上最有用的几条评论，直接贴在这里。我拿到后马上分析他有哪些合法途径。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TfbQHigqrF3KSFx5aShe9F | t=2026-12-07T03:48:07Z | who=jimmy | kind=text
+As the title states, my ARB application to install a ductless mini-split in my attached garage was denied.
+For reference, this is a relatively newer community, and it’s my first year living in Florida. The garage gets extremely hot during the summer, and I’ve recently built a workshop and home gym in there.
+
+The HOA denied my application citing the following architectural guideline:
+
+Window or Wall AC Units: Window or wall air conditioning units are strictly prohibited from being installed in any window or wall of any portion of the home, regardless of whether the unit is visible.
+
+After receiving the denial, I requested reconsideration and asked where in our governing documents a ground-mounted ductless mini-split system was prohibited or what provision supported that interpretation.
+
+They instructed me to submit a variance request, which I did. In my request, I explained the differences between a mini-split and a window or through-the-wall AC unit, as well as the similarities between a mini-split and the central air conditioning system already installed in my home.
+
+Today, I received the following response:
+
+Unfortunately, the board denied your request also based on the same guideline that caused the previous denial. They have indicated these are not permitted within the community.
+
+I ran all of my docs through Grok and GPT to double-check, and there is no provision in any doc that explicitly prohibits ductless mini-split systems.
+
+Has anyone successfully challenged a similar denial involving a mini-split? Any advice on next steps is greatly appreciated!
+
+TLDR: HOA denied my mini-split application and variance request, citing a restriction against window and wall AC units despite the proposed system having a ground-mounted condenser. Has anyone successfully challenged a similar denial? What are my next steps?      fl sfh标题
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6D67XWUS12xfij1EvFbsZme | t=2026-12-07T03:48:45Z | who=agent | kind=text
+这位业主有几条合法路线，成功率各不相同。下面的法条我凭记忆写，没有逐条核对，动手前最好让佛州 HOA 律师确认一遍。
+
+**他的理由和弱点**
+- **强的一点：** 佛州法院对限制性约定（covenant）倾向于严格解释，有歧义时对业主有利。禁令写的是 window/wall AC，而分体机的室外机落地，不属于字面上的窗机或墙机。
+- **弱的一点：** 分体机的室内机是挂在墙上的，管线还要穿墙。董事会可以说它就是 wall unit。
+- **更大的障碍：** 如果章程把建筑审批权交给了 ARC 和董事会，法院通常尊重他们真诚、合理的判断。他要证明的是董事会的做法任意专断，或是对他选择性执法，光说字面不符还不够。
+
+**他能走的合法手段，按成本从低到高**
+
+1. **书面要求具体依据，并调取记录。**
+   - 依据 Fla. Stat. 720.303(4) 查阅官方记录：ARC 指南的来源和通过过程、会议记录、以前所有 AC 或分体机的批准与拒绝记录。
+   - 如果社区里已有人装了分体机而他被拒，就是选择性执法的证据。
+   - 如果这条指南没有按章程规定的程序采纳，它的效力本身就有问题。
+2. **读章程里的 ARC 条款。** 要看两件事：指南是否有章程授权，以及审批标准是什么，例如"不得不合理拒绝"。如果有这类标准，他就有了主张董事会不合理的依据。
+3. **给董事会写正式函件，最好由律师发。** 引用 720.3035，该条要求建筑审批决定要善意作出、不得任意专断。函件里提出具体让步方案：
+   - 室外机落地加遮挡；
+   - 管线走隐蔽路径；
+   - 室内机位置和外观都达到董事会的要求。
+4. **走 DBPR 强制调解。** 依据 720.311，起诉前对这类争议必须先调解，调解不具约束力，费用比较低，很多纠纷在这一步就解决了。
+5. **起诉要求确认判决（declaratory judgment）。**
+   - 依据 720.305，胜诉方可以要求对方付律师费。
+   - 这对他是风险，也是筹码，输了就要两边的律师费都自己出。
+   - 所以前几步最好把证据攒足再决定。
+6. **政治途径。** 联合邻居向董事会请愿，要求澄清或修订指南，或者在董事选举中竞选。对新社区来说，这条往往最便宜，也最持久。
+
+**他要避开的两点**
+- 佛州 163.04 保护的是太阳能设备，不保护空调，别拿它当依据。
+- 不要先装后争，这样很容易被罚款，还会失去协商余地。
+
+**折中方案**
+如果不想打官司，车库本身也可以做别的降温：隔热车库门、通风扇、除湿机、独立的便携空调配排气窗套。这些大多不触发"wall AC"条款。
+
+**对 willinglink 的启示（只是想法）**
+这个案例里，业主缺的是一套可以直接拿来用的东西：书面索要依据的函件模板、记录调取清单、联合邻居请愿的流程。这些和你说的"业主对董事会的索赔与协作"很贴。你想往这个方向聊，我可以接着梳理这个功能。
+
+还有两个地方我需要你补充：这个社区是不是由开发商还在控制董事会，以及业主有没有想过只让步到什么程度，比如能不能接受把室内机装在不显眼的位置。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62VWfpNUrqZHsVoiKtqYjwf | t=2026-12-07T03:49:48Z | who=jimmy | kind=text
+我还不太了解这个事情是什么，简短的说一下。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Bw6iczNgaKmq2gq3zQW5sG | t=2026-12-07T03:49:54Z | who=agent | kind=text
+简单说，这是佛州一个业主想在自家车库装空调，被 HOA 拒绝了，他想知道能不能反击。
+
+- **他想做什么：** 车库夏天太热，他把车库改成了工作间和健身房，想装一台分体式空调（mini-split）。室外机放在地上，室内机挂在车库墙上。
+- **HOA 为什么拒绝：** 社区的建筑指南写着"窗机、墙机空调一律禁止"。董事会认为分体机算墙机。业主认为它和中央空调更像，不是窗机或墙机。
+- **他已经做了什么：** 先申请被拒，再申请变更（variance）也被拒，两次理由都一样。他查了所有文件，没有任何一条明确禁止分体机。
+- **他的问题：** 有没有人成功挑战过这种拒绝，下一步怎么走。
+
+我前面列的合法手段，核心就是三步：先要证据，要具体条款和别人家的先例；然后正式发函，附上让步方案；最后调解，必要时才起诉。
+
+这个帖子也正好是你项目要服务的场景：业主和董事会之间的纠纷。你想往哪个方向聊，我就接着往那边走。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KBgBKZ4mkeAk5Hze52LGMY | t=2026-12-07T03:50:51Z | who=jimmy | kind=text
+你觉得他这个是，他这个空调是属于什么呢？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61MMwuQCdeEvFJwLwLGH82r | t=2026-12-07T03:50:57Z | who=agent | kind=text
+我认为它是**分体式空调（split system）**，和窗机、墙机是不同的类别，但属于灰色地带。
+
+**为什么不是窗机或墙机**
+- 窗机和穿墙机是一整台设备，压缩机、风扇、盘管全装在一个箱子里，直接嵌在窗或墙的洞里。
+- 分体机把设备拆成两半：室外机放在地上，里面是压缩机；室内机挂在墙上，两边只靠一束细管线连接，管线只穿墙一个小孔。
+- 结构上它更接近他家已有的中央空调：室外机落地，室内送风。
+
+**为什么董事会仍然能说它是墙机**
+- 室内机是挂在墙上的，而指南写的是"任何墙面、无论是否可见"。
+- 董事会如果想强硬，可以把"挂在墙上的空调设备"都算进去。
+
+**我的判断**
+字面上，分体机不是窗机或墙机，业主这边的理由更站得住。但指南的条款写得很宽，董事会有一定空间，所以法院会不会替业主推翻，取决于章程怎么授权，以及社区里有没有先例。
+
+如果他只能赢一点，这一点就是：指南没写"分体机"，也没写"所有挂墙设备"，董事会是自己扩大了解释。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NmUzz2MwL6aTqFTfzaTHBG | t=2026-12-07T03:53:11Z | who=jimmy | kind=text
+如果法律角度呢？如果上法庭了呢？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Bi19hapnE4Eg5reqNcmR59 | t=2026-12-07T03:53:34Z | who=agent | kind=text
+如果上法庭，法官主要看三个问题。以下是我凭记忆的判断，不是查过判例的结论，真要打之前得请佛州 HOA 律师核实。
+
+**1. 董事会有没有权力管这件事**
+- 先看章程（declaration）有没有授权 ARC 或董事会审批外观改动，以及这条指南是不是按章程规定的程序通过的。
+- 如果指南是董事会自己加的，章程里没有授权依据，指南效力就有问题，业主的胜算会大很多。
+- 如果章程明确授权，法官会认可董事会有审批权，焦点转到下一个问题。
+
+**2. 董事会的解释合不合理**
+- 佛州法院对限制性约定一般严格解释，有歧义时倾向业主自由使用自己的房子。
+- 业主会主张：指南写的是"窗机、墙机"，分体机结构不同，董事会把它硬套进去，是扩大解释。
+- 董事会会主张：室内机挂在墙上，指南写了"任何墙面、无论是否可见"，它们只是在执行指南。
+- 如果两种读法都说得通，法官更可能判董事会的解释属于"有歧义"，歧义不利于制定限制的一方。但这不是稳赢。
+
+**3. 董事会是不是善意、一致地执行**
+- 依据 Fla. Stat. 720.3035，审批决定不能任意专断。
+- 最有杀伤力的证据是先例：社区里如果已有人装了分体机而没被罚，或董事会批准过类似申请，就构成选择性执法，业主很可能占上风。
+- 另一个证据是董事会两次拒绝都只重复同一条指南，没有回答业主"分体机为什么属于这一条"，可以说明他们没有真正审议。
+
+**现实风险**
+- 依据 720.305，胜诉方可以要求对方付律师费，所以输了要承担双方的律师费。
+- 起诉前必须先走 DBPR 调解，调解是非约束性的，但是必经步骤。
+- 佛州 HOA 官司通常耗时几个月到一年多，成本从几千到几万美元。多数案子在调解阶段或在律师函之后就和解了。
+
+**一句话评估**
+业主不是没有理，而且在"字面解释"这一点上有优势，但能不能赢，最关键的不是字面，而是章程授权和有没有先例。所以他第一步应该是调取记录，而不是急着起诉。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Hv3Mox3EZsK8vtjjGUD2MC | t=2026-12-07T03:56:33Z | who=jimmy | kind=text
+这个模糊不清的地带肯定也很常见，不单纯空调的事情，整个美国社会它运转这个模糊地带这个起义的事情都是这么运转的。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UbZ7fbZLzcT2kgu6tg51Q4 | t=2026-12-07T03:56:41Z | who=agent | kind=text
+对，你说的是 HOA 纠纷的共同结构，我觉得这就是这个功能的切入点。
+
+**模糊地带为什么这么常见**
+- 章程和指南是几十年前按通用模板写的，写的是"类别"（窗机、围栏、棚屋），新东西（分体机、太阳能、电动车充电桩、智能门铃）出来时，条文根本没覆盖。
+- 董事会都是业主志愿者，没有法律训练，遇到不确定的就倾向"先拒绝，更安全"。拒绝不用承担责任，批准却可能被其他邻居追问为什么。
+- 业主要推翻拒绝，得花律师费、时间，还要和邻居撕破脸，大多数人算一笔账就放弃了。
+
+所以模糊地带最后往往不是由法律决定的，而是由谁更愿意坚持、谁的成本更低决定的。
+
+**这对产品意味着什么**
+- 业主的痛点不是"法律不站在我这边"，而是"我不知道怎么有章法地推进，也不知道有没有邻居和我一样"。
+- 董事会的痛点是"我们没有判断标准，也怕被告"。
+- 能同时降低双方成本的东西，才有价值：先例库（同一社区、同一州之前怎么判、怎么批）、标准化的申请和申诉文件、把同样遭遇的邻居聚起来的投票或联署。
+
+**一个要先想清楚的问题**
+这个功能是偏向业主（帮他们申诉）、偏向董事会（帮他们做一致的审批），还是做中立的协调平台，让两边都能用？这会决定我们后面怎么设计，也会影响你怎么收费，我建议先在这里定下来。你怎么看？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DhsPWjaUXi5ALJk2ZqBf7s | t=2026-12-07T03:57:57Z | who=jimmy | kind=text
+中立。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MMVzEuN4E7GWm5qnrqssHw | t=2026-12-07T03:58:04Z | who=agent | kind=text
+好，定位为中立平台。这会带来几个设计原则，我先列出来，你看有没有不同意的。
+
+**中立意味着什么**
+- **不替任何一方说话。** 平台提供的是共同事实和共同流程，不给业主"赢面评分"，也不给董事会"建议拒绝"。
+- **双方都能用，信息各自私密。** 业主和董事会各自有视图，但不会看到对方没有主动分享的内容。
+- **证据以文件为准。** 章程、指南、会议记录、往来邮件都存档，按时间线整理，谁都不能事后改。
+
+**这个功能大概会做什么（草案）**
+1. **一个"争议案件"页面。** 把申请、拒绝、申诉、回复按时间排好，每一步都显示依据的条款。
+2. **条款对照。** 把双方引用的章程和指南条文并排放，标出哪些是明确规定、哪些是解释。
+3. **社区先例库。** 同一社区之前类似申请的结果，业主和董事会都能查。这对双方一视同仁，董事会也能靠它保持一致。
+4. **标准流程提示。** 每一步告诉双方依法该做什么：比如何时可以调取记录，何时需要走 DBPR 调解。这里我们只提示流程，不给法律意见。
+5. **联署和投票。** 业主想联合邻居请愿或投票修订指南时，可以直接发起。
+
+**我需要你确认的一点**
+中立平台最容易卡在"谁付钱"和"董事会为什么愿意用"。我的想法是：免费给业主起步，董事会和物业公司因为"能降低被告风险、减少重复沟通"来付费。你同意先按这个思路走吗？
+
+如果同意，下一步我可以先把"争议案件"页面的流程细化成一页方案。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT621trmukeeL5ngmDFnYNW76 | t=2026-12-07T03:58:45Z | who=jimmy | kind=text
+我们先把这个空调的事情谈论清楚。我自己也不知道它这个空调空调到底是违反还是不违反，太灰色地带了。我们先把这个灰色地带搞清楚。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FYq1BdfPiM5U8reB2KsPHf | t=2026-12-07T03:58:55Z | who=agent | kind=text
+好，先把这个灰色地带拆开看。我的结论是：**按字面和常见解释规则，业主的读法更站得住，但"不违反"也不是板上钉钉。**
+
+**条文原话：** "窗机或墙机空调，禁止安装在住宅任何部分的任何窗或墙上，无论是否可见。"
+
+**逐词看：**
+1. **"Window or wall AC units"（窗机或墙机）。** 在行业里这是固定叫法，指一整台嵌进窗洞或墙洞的设备。分体机在行业里叫 "ductless mini-split" 或 "split system"，是另一个品类。条文没写 "split"，也没写 "any air conditioning equipment"。
+2. **"installed in any window or wall"（装在窗或墙里）。** 重点是 "in"。窗机和穿墙机确实是嵌进去的。分体机的室内机是挂在墙面上（mounted on），不是嵌在里面，只有管线穿过一个小孔。董事会会说穿孔也算 "in"，业主会说那是管线，不是空调设备。
+3. **"regardless of whether the unit is visible"（无论可见与否）。** 这句话只说明禁令不看外观，说明它针对的是设备类型，不是美观问题。对业主不利的一点是：不能再用"我藏起来了看不见"当理由，必须靠"分体机不属于这类设备"这一点。
+
+**两种读法各自的依据**
+- **业主读法：** 品类不同，条文没列。有歧义时按"严格解释限制性约定"，倾向业主。
+- **董事会读法：** 立法目的是禁止"任何挂在墙上、会改变外立面的空调设备"，分体机室内机挂墙、管线穿墙，同样落入这个目的。
+
+**我觉得最关键的三个事实，业主现在还没有：**
+1. 指南有没有定义 "AC unit"？有定义的话，答案可能直接出来。
+2. 章程里有没有单独的 HVAC 或设备条款，比如要求"所有空调必须是中央系统"。如果有，董事会本可以引用那条，却引了这条，反而说明那条不支持他们。
+3. 社区里以前批过或拒过什么。这是最能决定结果的一条。
+
+**所以我的判断是：** 按条文，业主更有理，但董事会不是毫无依据，赢不赢取决于上面三个事实。
+
+下一步我可以做两件事，你选：
+- 查佛州有没有法院在类似文字上怎么判（分体机是不是窗机/墙机，或类似的限制性约定解释案例）。
+- 或者先继续就这个灰色地带多聊几轮，把业主和董事会各自的心理和动机说透。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67xygFueDYU9L59PdwN9eqX | t=2026-12-07T04:00:09Z | who=jimmy | kind=text
+我选第一个查佛州。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6E7yAeYradDF4bspz3AeYR6 | t=2026-12-07T04:00:11Z | who=agent | kind=text
+我开始查佛州法院对类似条文的判例，以及 720.3035 的原文。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT678iUK4BrRZMDcP5wL6Mc7j | t=2026-12-07T04:00:39Z | who=agent | kind=text
+查完了，有两点比我之前说的更有利业主，还有一处我要更正。下面的内容来自法条和判例摘要，不是我读完整份判决，真要用得请律师核对原文。
+
+**更正：** 我之前说 720.3035 要求审批决定"善意、不得任意专断"，这不准确。它的原文标准是"合理且公平地对所有业主适用"，不得"不合理地侵害"业主权利。
+
+**对业主有利的法条要点（[Fla. Stat. 720.3035](https://florida.public.law/statutes/fla._stat._720.3035)）**
+- **拒绝必须写清具体依据。** 书面拒绝要写明依据哪条规则或约定，以及方案里哪一部分不符。这家董事会两次都只是重复同一条指南，没有说明分体机的哪一部分算墙机，业主可以抓这一点。
+- **审批权只限于章程或公布的指南写明或可合理推出的范围。**
+- **有一条和空调直接相关：** 摘要说，看不见、且和已批准系统实质相似的中央空调、制冷、暖通系统，协会不能管。分体机是不是"中央系统"有争议，因为它无风管；但"室外机落地、看不见、与他家现有空调实质相似"正是业主一直在强调的点，可以拿这条做论据。这一条我只从摘要读到，需要对照官方原文确认。
+- **故意、明知地侵害业主权利，可判赔偿和律师费。**
+
+**判例给的解释规则**
+- **[Leamer v. White（佛州第一上诉区，2015）](https://hallapproved.com/fl/cases/appeals/2015/2775126/)：**
+  - 法院重新审读条文，不给董事会的解释任何尊重。
+  - 条文歧义按不利于起草方的方向解释。
+  - 限制性约定不受青睐，要严格解释，倾向业主自由使用房产。
+  - 这个案子里法院也确认了董事会有做审美判断的权力，业主在"选择性执法"的主张上没有输。
+- **[Lutz v. Panetta（佛州第一上诉区，2020）](https://law.justia.com/cases/florida/first-district-court-of-appeal/2020/19-2521.html)：**
+  - 这个案子对业主不利：法院认为条文语言清楚，房车算 "house trailer / temporary structure"，即使条文没写 "RV"。
+  - 它说明，法院可以结合整份文件的目的，把新东西纳入旧条文。
+  - 所以董事会也有机会说："立法目的就是不要墙上有空调设备，分体机也算。"
+
+**我没有查到的：** 没有找到任何佛州判决直接判分体机是不是窗机或墙机，所以这是个没有先例的问题，两边都说得通。
+
+**综合判断**
+- **业主的优势：** 法院不给董事会解释让步、歧义不利起草方、拒绝文书没写清依据。
+- **董事会的优势：** 法院会看整份文件的目的，且承认审批方有审美判断权。
+- **所以最关键的两件事还是：** 查章程里有没有单独的空调或暖通条款，以及有没有先例。
+
+下一步你想让我做哪件：
+- 查佛州是否有人对"中央空调不得管"这条做过解释，因为它可能是业主最强的一张牌。
+- 还是先继续聊董事会的动机和心理。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RyLJVHR1gmehEvQntdoahD | t=2026-12-07T04:07:18Z | who=jimmy | kind=text
+我已经想好了应该干什么了，现在直接开始施工落地开发。换个角度，从政治的角度，呃，联合让这个业主跟其他业主能够联合，呃，修改章程。你现在在我的网页上继续开发一个功能，叫做修改章程。然后这个业务流程就是一个业主先给董事会发送电子邮件，这个电子邮件的内容就是请求这个董事会。转发给呃所有业主，邀请这个邮件内容就是邀请所有的业主一起那个修改章程。然后的话，你自己查询这个相关的法律。然后业主收到了电子邮件，就是。要么比较简短，要么比较简单的点一个按钮。然后的话，我这里也有网站，我有 vercel 提供的网站，你也可以拿去用。然后这个电子邮件是用那个 Gmail API 作为一个测试和开发。请你看看最近几天的 GitHub 提交，你就知道这个电子邮件发来发去应该用怎样的 API。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DQjAFBWzmVXhYWcybPEM6j | t=2026-12-07T04:07:22Z | who=agent | kind=text
+好，我先拉仓库，读项目规则和最近的提交，看邮件现在用的是什么 API。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LTTokcsz97sZA58BwZqKk2 | t=2026-12-07T04:07:24Z | who=agent | kind=activity
+[收到总管消息] 我之前说这个线程只讨论、不写代码，现在用户已经确定方向，要求你直接开发"修改章程"功能，所以那个限制取消。请按用户这条消息开发：从 main 拉新分支，开 PR，不要直接改 main。邮件部分请参考最近几天的 GitHub 提交，沿用项目里已有的 Gmail API 做法。法律部分请自己查证后再写进流程。用户的长期规则不变：Gemini 只用免费档，不用 Trellis，付费或重大生产数据库修改要先问，保留主站和 /feed 两个入口。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HDhV5n7G6n3iFuQNFAcoRH | t=2026-12-07T04:08:25Z | who=agent | kind=status
+修改章程功能开发：拉仓库读规则、核对佛州法条（720.306、720.303）→ 写法律规则、邮件模板、存储和 API → 业主页面和收件人响应页 → 自测 → 开 PR
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Y6M8HqjhhihvRfL6LSMtx8 | t=2026-12-07T04:11:01Z | who=agent | kind=text
+“修改章程”功能的第一版已经写好，并开了 [PR #12](https://github.com/xiayu012/willinglink/pull/12)，没有动 main。离线自测和 tsc 都过了，但我没发真实邮件，也没连数据库，所以端到端还没跑过。
+
+**流程**
+1. 业主在 `/amendment` 填修订全文、董事会邮箱和房屋总数。
+2. 服务器用项目里已有的 Gmail 发信函数给董事会发邮件，业主抄送，董事会回复会直接到业主邮箱。邮件请董事会把邀请转发给全体业主。
+3. 业主在 `/amendment/<key>` 点一下：支持、有疑问、暂不。同一套房只算一次，重答会覆盖。
+4. 发起人在专属页看到进度，以及离“可召集特别会议”和“可通过修订”还差多少套。
+
+**我查到的佛州法律（720.306、720.303，2024 版）**
+- 10% 投票权可以召集特别会议。
+- 除非章程另有规定，修订要三分之二赞成，必须附修订全文，登记后才生效。
+- 业主的邮箱不能被其他业主查阅，所以只能由董事会转发。
+- 法条里没有邮件投票，所以那一下点击只是“表示支持”，不是投票。页面和邮件里我都这么写了。
+- 其他州我没查，只提示“以你们章程为准”，不给门槛数字。
+
+**上线前需要你做**
+- 在生产库手动执行 `lib/db/migrations/manual/fretgone-amendment.sql`。这是只新增表的脚本，我没有执行。
+- 可选设置 `AMENDMENT_BASE_URL`，默认是 fretgone.com。
+
+**目前的缺口**
+- 发邮件前没有验证业主邮箱，我先用限流防滥用：每个 IP 每天 5 次，每个董事会邮箱每天 2 次。
+- 邮件是纯文本，所以“按钮”是一条链接。
+- 首页没有加入口。
+
+要不要我下一步加业主邮箱验证和首页入口？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MhoeSkaeK1yet6L5hryXM7 | t=2026-12-07T04:11:51Z | who=agent | kind=text
+PR #12 的 Vercel 预览已经部署成功，目前没有失败的检查，也没有评审意见。预览地址：https://willinglink-git-feat-amend-governing-df1c68-xiayu012s-projects.vercel.app/amendment
+
+页面可以先看，但发邮件和记录点击要等生产库执行完迁移脚本才能用。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JYnAEet1GMbLLq5GhmqwD7 | t=2026-12-07T04:15:26Z | who=jimmy | kind=text
+我添加了neon连接器。你去搞。 或者你操作我电脑浏览器。  gmail api 我是叫你自己去扮演这个业主和董事会，你搞这个是可以大批量一次性的创建测试用的邮箱账号的邮箱地址的，然后唯独我那个公司的邮箱contact@fretgone.com 地址是要我们自己实实在在的，你自己去模仿，呃，业主和那个董事会的。邮箱地址就是通过这个gmail API。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6E1TRC2aHcLo8NJEMb5parx | t=2026-12-07T04:15:35Z | who=agent | kind=text
+好，我先看 Neon 里有什么项目，再确认 Gmail 凭据我这边能不能用。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YX5gMGxFEfS2fMJQyZm7Ug | t=2026-12-07T04:16:34Z | who=agent | kind=text
+Neon 这部分我已经做完，Gmail 模拟邮件还没跑，卡在凭据上。
+
+**Neon（已完成）**
+- 项目 `willinglink-dev` 的 main 是 Vercel 生产分支，我没碰它。
+- 我从 main 新建了一个测试分支 `amendment-test`，只在这个分支上执行了新增两张表的迁移脚本。
+- 我直接在分支上验证了存储用的 SQL：建活动、同一套房重答覆盖、统计支持数，结果都对。
+- 我的沙箱连不上 Neon 的数据库地址，所以没能把完整的存储代码跑一遍，只验证了 SQL。
+- 分支里留了一条测试活动数据。我没有删它，删除类操作等你点头。
+
+**Gmail 模拟（卡住的地方）**
+- 发信用的 `GOOGLE_GMAIL_*` 凭据只在你的 Vercel 环境变量里，我这里读不到。
+- 你说的模拟办法我认为可行：Gmail 不能批量创建邮箱，但 `contact+board@fretgone.com`、`contact+owner1@fretgone.com` 这类加号地址都会落进同一个真实邮箱，项目里现有代码也是这么用的。我可以用它们扮演董事会和多位业主，再按链接依次点击。
+
+**要让我继续，你选一个：**
+1. 在 Vercel 给这个 PR 的预览环境配好 Gmail 凭据，并把预览的 `POSTGRES_URL` 指向 `amendment-test` 分支，我再用预览地址端到端测。
+2. 你把这几个 `GOOGLE_GMAIL_*` 值和分支连接串放进你电脑的某个文件夹并授权我，我在本地跑。
+
+另外，把迁移脚本应用到生产 main 分支要你明确说一声再动。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CLA3Zdj8iV66vDtr5A1UhY | t=2026-12-07T04:19:45Z | who=jimmy | kind=text
+我已经连接了vercel插件 MCP 连接器。 呃，你自己去阅读那个环境变量，实在不行，你操作电脑浏览器也行。你操作浏览器打开 vercel 网站看环境变量都行。我实在是懒得动手。    呃，我明确明确同意你把迁移脚本应用到生产 main，以后我都明确同意。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Kj7xqjKpFFc16cUKcoSHfe | t=2026-12-07T04:19:52Z | who=agent | kind=text
+好，我先把迁移脚本应用到生产 main，再去 Vercel 看环境变量。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MJcbQqR2n9cN5DtNYEKVnF | t=2026-12-07T04:20:33Z | who=agent | kind=text
+生产 main 的迁移已经应用，两张新表都建好了。Gmail 凭据我读不到，所以邮件模拟还没跑。
+
+**Gmail 凭据：** Vercel 里 `GOOGLE_GMAIL_CLIENT_ID`、`CLIENT_SECRET`、`REFRESH_TOKEN` 都被标成了 sensitive（敏感）类型，而且只配给了 production。这种变量创建后连你本人在 Vercel 网页上也看不到值，我用 MCP 或浏览器都没法读。
+
+**我顺带发现两个问题：**
+1. 这个 PR 的预览环境没有 Gmail 凭据，也没有数据库变量（Vercel 里只有 production 和 development 有），所以预览页能看，但提交和发信都会失败。
+2. 代码读的是 `POSTGRES_URL`，但我在 Vercel 的变量列表里只看到 `DB_POSTGRES_URL`，没看到 `POSTGRES_URL`。这点我没法确认，因为列表可能不全，也可能是别处配置的。如果确实没有，现有的 HOA 和解页面在 Vercel 上也会连不上库。
+
+**怎么继续测，我建议这样：**
+- 你让我合并这个 PR，我用生产环境（凭据和库都齐）跑一遍端到端：用 `contact+board@fretgone.com`、`contact+owner1@fretgone.com` 这类加号地址扮演董事会和业主，邮件都落进你自己的 contact 邮箱，不会发给任何外人。
+- 在合并前，我先把你确认 `POSTGRES_URL` 的事查清楚。
+
+合并要你亲口说一声，你同意我就合并并开始测。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Dv6xQo24gox28en12cnffP | t=2026-12-07T04:22:52Z | who=jimmy | kind=text
+同意。        那这个 Gmail API 我真是不知道该怎么提供给你了。你可以准备一个东西让我复制粘贴。我问一下我以前的 AI，以前的 AI 它是写这个用 Gmail API 的事事情在搞这个。你先试着自己搞这个 Gmail API 吧，想办法，然后我再去呃替你帮你问一下另一个那个之我之前使用的 AI。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66AqkVaiupR17Ye93NGY3zN | t=2026-12-07T04:23:00Z | who=agent | kind=text
+好，我来合并 PR #12。凭据不用你给了，生产服务器自己带着，合并后我直接在生产上测。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KMo6QemYL3AuCqJgeUTMCR | t=2026-12-07T04:23:27Z | who=agent | kind=text
+PR #12 已合并到 main，生产部署正在构建，我约了 3 分钟后回来检查，部署好就开始端到端测试。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DvBDivm821DR2sXoTST2Rd | t=2026-12-07T04:27:41Z | who=agent | kind=activity
+[浏览器] 用 Chrome 打开 https://fretgone.com
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TBaaVJUMUKuySGzL499nNf | t=2026-12-07T04:28:18Z | who=agent | kind=text
+“修改章程”已经在生产环境（fretgone.com）端到端测通了。
+
+**测试过程**
+- 我用 `contact+board-sim@fretgone.com` 扮演董事会，`contact+owner-sim@fretgone.com` 扮演发起业主，提交了一份 20 户社区的修订请求。这些加号地址的邮件都落进你自己的 contact 邮箱。
+- Gmail 真的发出去了：数据库里这条活动的状态是 `sent`，并记下了 Gmail 的会话编号。
+- 我又扮演四套房回答：A101 先支持再改成“暂不”（同一套房覆盖成功），B202 和 C303 支持，D404 有疑问。空的房号被拒绝，错误的邀请码返回 404。
+- 发起人页面的统计是：2 套支持、1 套暂不、1 套有疑问。离特别会议门槛 0 套（20 户的 10% 是 2 套），离通过门槛还差 12 套（三分之二是 14 套）。数字和预期一致。
+- 用错误的发起人口令访问，返回 404。
+
+**我没能确认的**
+我读不到你的 contact 邮箱，所以邮件正文长什么样我没亲眼看到。你收件箱里应该有一封标题以 “Owner request: please forward an invitation…” 开头的邮件，麻烦扫一眼，格式不对告诉我。
+
+**遗留**
+- 这批测试数据（1 个活动、4 条回答）还留在生产库里，我没删。你说一声我就清掉。
+- 前面担心的 `POSTGRES_URL` 缺失：生产上能正常写库，所以这个担心不成立。
+- Neon 上的测试分支 `amendment-test` 还在，用完可以删。
+
+下一步最值得做的是发起人邮箱验证和首页入口，你要我继续吗？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63EX7EjtectWfyZ8TxycSoH | t=2026-12-07T05:07:41Z | who=jimmy | kind=text
+哎呀，你实在是太麻烦我了，你自己想办法搞定解决。啊，你的下一步我是同意的，然后的话，你中途尽量的不要向我汇报，你就一直干活，达到目标就行了。 /goal
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UspmVC9GVdJ6V2cxD1fzpA | t=2026-12-07T05:07:55Z | who=agent | kind=text
+收到，我加发起人邮箱验证和首页入口，做完测完再汇报。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SM5sGL8t2FmGW5C3CqMPob | t=2026-12-07T05:10:30Z | who=agent | kind=activity
+[决策卡片] 要不要合并 PR #13(发起人邮箱验证和首页入口)到 main? 选项：①合并 PR #13 并在生产上测（推荐）；②先不合并
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67yYGZtrpptfHjQLuSmztFz | t=2026-12-07T05:10:33Z | who=agent | kind=text
+[PR #13](https://github.com/xiayu012/willinglink/pull/13) 已经写好并通过检查，内容是发起人邮箱验证加首页入口，但合并被系统拦下了，需要你在上面的卡片里点一下。新增的两个数据库列我已经加到生产库，旧代码不受影响。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT692Did3EAk4cvgem3vsj1vG | t=2026-12-07T05:12:28Z | who=jimmy | kind=decision
+在卡片上选择：合并 PR #13 并在生产上测
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66M1NvXTQEoYg2eWZaTbS2p | t=2026-12-07T05:15:01Z | who=agent | kind=text
+PR #13 已合并并部署，我在 fretgone.com 上把新流程测通了。
+
+- **首页入口：** 首页已经出现 “Amend the rules” 入口。
+- **提交后不再直接发给董事会：** 提交后数据库里的状态是待确认，没有给董事会发邮件，发起人只收到一封确认邮件。
+- **确认按钮：** 点确认才给董事会发信（发起人抄送），状态变成已发送。因为确认口令只存在邮件里，我读不到，测试时我在数据库里给我自己的测试记录设了一个已知口令来验证。
+- **重复确认：** 再点一次不会重复发信，错误的口令返回 404。
+
+邮件正文和确认邮件的样子我读不到你的收件箱，所以没亲眼看过。收件箱里应该有标题以 “Confirm your request to amend the rules…” 和 “Owner request: please forward an invitation…” 开头的邮件。
+
+生产库里留着两个测试活动，Neon 上还有测试分支 `amendment-test`，你说一声我就清理。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XoRorANzoqxP2DSrboihfn | t=2026-12-07T05:18:10Z | who=jimmy | kind=text
+清理。   类似这样的事情，根本不需要询问我的意见，你自己看着办。你知道清理会更好，对吧？你不需要询问我。然后你那个这个事情的话，你在目前的项目总管那里也形成一个长期的记忆。我不想我使用 Claude  Code 老是在这里说同意、同意、同意。         你查看邮件应该是那个 Gmail API 应该是可以看的，你你应该是你想尽办法的代码代码级别的获取到。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VJcRKmzGA4wtv1LDEw4gpr | t=2026-12-07T05:18:17Z | who=agent | kind=text
+好，我清理测试数据、写入长期记忆，再从已入库的邮件里查测试邮件。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AqKLVLRCCAn7PGkTD6Fygo | t=2026-12-07T05:19:08Z | who=agent | kind=text
+清理完了，长期记忆也记了。
+
+**清理**
+- 生产库里我的两个测试活动及其回答已经删除，现在两张表都是空的。
+- Neon 上我建的测试分支 `amendment-test` 已删除。
+
+**长期记忆**
+项目记忆里已经有你的偏好（清理自己造的测试数据、合并自己的 PR、测试和部署后验证都直接做，只有付费或影响真实用户数据的破坏性操作才问）。我又补了两条：功能现状，以及 Vercel 的 Gmail 凭据读不到、沙箱连不上 Neon 数据库这些环境限制。
+
+**邮件内容**
+我试了从代码层面读邮件，没成功：Gmail 凭据读不到，而项目里存收件邮件的表不会收这个邮箱自己发出的邮件，里面查不到测试邮件。作为替代，我用线上同一份代码把两封邮件的正文原样生成出来看了一遍，内容、链接和佛州法条引用都是对的。发给董事会的那封里有一处小瑕疵：落款写的是 WillingLink，其余地方都是 FretGone，下次发版时我顺手改掉。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JEzSXxXNVEqhCk4hKwwBB9 | t=2026-12-07T05:20:11Z | who=jimmy | kind=text
+你自己控制我的电脑浏览器，你想尽办法的去自己去获得一切你想要的东西。轻易的，轻易的不要询问我的意见。我很很不在乎安全，OK，我很不在乎安全。记住。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MvRTLXqTWo5eT1Di6GPY9q | t=2026-12-07T05:20:16Z | who=agent | kind=text
+好，我用你的 Chrome 打开 Gmail 搜测试邮件，只看这两封。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GrVwf91oXtCuS3raZ5mkc6 | t=2026-12-07T05:20:16Z | who=agent | kind=activity
+[浏览器] 用 Chrome 打开 https://mail.google.com
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AwbKVpKRZ7LD2N3FFkeCng | t=2026-12-07T05:22:29Z | who=agent | kind=text
+我读到了真实发出的邮件，内容、收件人都和预期一致：确认邮件只发给发起人，给董事会那封是 To 董事会、Cc 发起人，链接和佛州法条引用也都在。
+
+读邮件的办法是用已连接的 Gmail 工具，它对应的正好是 contact@fretgone.com 这个邮箱；你 Chrome 里登录的是另外两个 Gmail 账号，没有 contact。这个办法我记进了项目记忆。
+
+我顺手把那个落款里的 WillingLink 改成了 FretGone，[PR #14](https://github.com/xiayu012/willinglink/pull/14) 已合并，上线后生效。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68kgWykVHVosGXQrCDe4NkR | t=2026-12-07T05:31:02Z | who=jimmy | kind=text
+我都说了，你看看相关法律，你就会发现，得要那个别的业主多少多少百分比的呃数量，那么你就应该本来就应该想到我的业务流程，就是应该测试测试其他业主的一个反馈。那么无论你是在电子邮件里面准备了一个按钮按钮也好，一个网页也好，还是就用文字来实现这个投票也好，你从始至终都没有想到要测试其他业主的发送，就是这个董事董事会假设转发了。邮件，那么我们的业务是修改章程。我都说了，你要看看法律。结果你却又不具备这样的灵性，去想到我们的业务流程它是丰富的，你的开发竟然没有做到。我们我之前都谈论了，我我们的业务流程是转发给其他业主，然后再根据法律。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6M1bYHksLfL5YWZfnn7qXpF | t=2026-12-07T05:31:24Z | who=agent | kind=text
+你说得对，我只用接口点了几下，没有模拟“董事会转发给全体业主、业主收信后各自回应”这条完整链路。现在补上：董事会转发给 20 户，各户收信后点链接回应，一直测到法定门槛。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YA3yeyKQt54ESTLuEJWFXp | t=2026-12-07T05:34:33Z | who=jimmy | kind=text
+还有的话，还要考虑不同的州的法律要求的，估计要求也不一样。美国所有的州都要呃顾及到，呃，邮件内容肯定要适配不同的州。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WYDcFuPQqk4he1Zienx8Qw | t=2026-12-07T05:35:21Z | who=agent | kind=status
+修改章程：完整业主流程与各州法律 —— 生产模拟 20 户转发与回应；修复董事会干净邀请、10% 和三分之二门槛通知（PR #15）；逐州查法条（50 州 + DC）；写进代码和邮件；测试合并验证
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Y9NSVxmmdTujipXJbFhWsU | t=2026-12-07T05:46:50Z | who=agent | kind=status
+全部完成：12 州核对原文数字（FL CA TX AZ NV CO NC VA PA WA GA IL），其余州写明法律名称、不编数字；PR #16 上线；科罗拉多 20 户模拟通过；测试数据已清理
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JvBCLvJMiWanPTNWHfgkTC | t=2026-12-07T05:47:00Z | who=agent | kind=text
+完整的业主流程和各州适配都上线了，并在 fretgone.com 上用真实邮件跑通了。
+
+**完整流程模拟（佛州和科罗拉多州各 20 户）**
+- 发起人确认后，董事会收到两封邮件：一封是写给董事会的说明信，一封是可以原样转发的“业主邀请”。
+- 我扮演董事会，把邀请转发给 20 户的测试邮箱。业主再从邮件里的链接逐户回应：支持、暂不或有疑问。
+- 支持数一达到“可召集特别会议”的门槛，发起人就收到一封邮件，附上可以让支持者签字的联名书草稿和支持户名单；达到“可通过修订”的门槛时，再收到一封投票和登记步骤的说明。每个门槛只发一次，重复回答不会重发。
+
+**模拟中发现并修好的两个问题**
+- 原来董事会只能转发给自己的那封信，会把信件内容和发起人邮箱一起暴露给全体业主。现在有单独的干净邀请可以转发。
+- 原来达到法定门槛后什么都不会发生，现在会通知发起人下一步怎么做。
+
+**各州适配**
+- 50 个州加华盛顿特区都在名单里，表单改成了州下拉框。
+- 我逐条打开法条原文，核对了 12 个州的数字：佛州、加州、得州、亚利桑那、内华达、科罗拉多、北卡、弗吉尼亚、宾州、华盛顿州、佐治亚、伊利诺伊。这些州各不相同，比如加州修订只要过半数、5% 就能召集特别会议，科罗拉多是过半数和 20%。邮件里引用的是该州自己的条款号。
+- 其余 39 个州我没核对数字，所以不编：邮件写明该州主要的 HOA 法律名称（或说明没有通用 HOA 法），并提醒按本社区章程办，这些州也不发门槛通知。以后要补哪个州，核对原文后填进去就行。
+
+测试数据都已清理。相关 PR：[#15](https://github.com/xiayu012/willinglink/pull/15)、[#16](https://github.com/xiayu012/willinglink/pull/16)。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T3Sjp8dnqPxZuBwWSbjS11 | t=2026-12-07T06:22:13Z | who=jimmy | kind=text
+请你随机一个州，然后也是按那个我最开始发送的 Reddit 那个帖子的内容，也就是空调的那个事情，按这个事情开始模拟模拟一整套业务流程。然后的话，最终的话，你把这个所有的这个电子邮件的往来。都弄成那个一次性的网页给我看一下。就是说，你把电子邮件内容都放进一个网页里面，然后按时间线从上到下，我慢慢的看整个业务流程。这个你创建的这个一次性的网页要在那个。呃，两个小时之后就彻底的让这个网页给它失效。呃，因为我这个喜欢干净，喜欢干净，这个网页就让它彻底没有掉，在两个小时之后。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YSDCCAXUqEngBYz3qky2RS | t=2026-12-07T06:22:20Z | who=agent | kind=text
+我先随机选州，然后在生产上用加号邮箱跑一遍空调章程修改的完整流程。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PS52xBHHJ6zKTHtReRYQPg | t=2026-12-07T06:25:38Z | who=agent | kind=text
+网页好了：[修改章程模拟：加州空调案](https://claude.ai/artifact/AdD7x5xihJZwqgW5cwsxx6)。随机抽到的是加州。
+
+整个流程都在生产环境真实跑了一遍：
+1. 发起人确认身份
+2. 董事会收到两封信
+3. 董事会把邀请转发给 20 户
+4. 20 户逐一表态，结果是 12 户支持、5 户暂不、3 户有疑问
+5. 支持数达到 5% 和过半数时，系统各自动发了一封邮件
+
+网页里的邮件正文都是从 Gmail 原样取出来的，按时间从上到下排列。
+
+跑的过程中发现一个小问题：只有 1 户支持时，邮件标题写成了 “1 units”，单复数不对。
+
+测试数据已经清掉了。我设了定时任务，太平洋时间 12:26 AM 会彻底删除这个网页。到时删除可能要你在弹出的确认框里点一下。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AdooudXK9xK1bj9qUkmDWU | t=2026-12-07T06:51:31Z | who=jimmy | kind=text
+转发的那个邮件的话，文字内容不要搞得很多，满满足最小必要的法律有效性就足够了。我们要的是修改章程，能够做到修改章程就足够了。另外的话，那个特别会议的意思是否一定要开会呢？每个业主。要呃做到哪些事情才能够就是法律有效的修改章程呢？请你多看看法律。这个事情还是比较正经的，我。很震惊，你觉得只需要能够往纸上点一下就足够了？这个太不严谨了。法律，我猜测法律不会这么的宽松，就允许你修改章程。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VKBqCAYWgACk4m1f4AVC1j | t=2026-12-07T06:51:44Z | who=agent | kind=text
+先去查加州 Davis-Stirling 法里修改章程的投票程序原文，查完给你答复。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64SnjC7KzDqgS5G6pWbc4WE | t=2026-12-07T06:52:10Z | who=agent | kind=text
+你说得对，点一下网页在法律上什么都不算。我查了加州法律原文（Davis-Stirling 法），合法修改章程要走下面这套程序：
+
+1. **征集签名，要求开会。** 网页上的"支持"只是摸底。真正有效的是至少 5% 的业主亲笔签署书面请求，交给董事会，董事会才必须召集特别会议（Cal. Corp. Code 7510(e)）。董事会主动发起表决，就不需要这一步。
+2. **秘密投票。** 修改章程必须用秘密投票（Civ. Code 5100(a)）。具体做法：
+   - 选票连同两个信封，在截止日前至少 30 天寄给每一位业主，同时附上修改条文全文。
+   - 选票不签名，装进内信封；外信封由业主签名，写上姓名和地址，寄给选举监察人（Civ. Code 5115）。
+   - 也可以全程用邮寄或电子投票，**不必所有人坐下来开会**。
+3. **公开计票。** 只有计票必须在一次事先通知的公开会议上进行，由选举监察人当众开票（Civ. Code 5120）。
+4. **达到通过门槛。** 按章程规定的比例；章程没写，就需要**全体业主**过半数赞成，不是投票者过半数（Civ. Code 4270）。
+5. **签字认证，到县里登记。** 会长等指定的高管签署并公证一份认证文件，再拿到县政府登记处登记，修改才生效（Civ. Code 4270）。
+6. **补救途径。** 如果章程要求的比例超过 50%、投票没达到，但赞成票超过半数，可以向法院申请降低门槛（Civ. Code 4275）。
+
+所以"特别会议"这一步，本质上是业主强制董事会启动正式投票。每位业主最终要做的，是收到纸质（或电子）秘密选票后签外信封、按时寄回。
+
+我建议这样改产品：网页一键表态只当摸底；邮件里明确写出上面这套正式步骤，并附可打印的签名请愿书；董事会转发的邀请压到最短，只留提案标题、条文和链接。要我按这个方向改吗？
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YcKxSRdKEHNdhG8VpWskNq | t=2026-12-07T07:07:40Z | who=jimmy | kind=text
+要。      而且彻底取消网页一键表态。 对于用户是额外麻烦。       而且各州法律你都要符合业务流程去对应。  现在你看的这是加州
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT663AUiVYxBKJyLBkiVp94RD | t=2026-12-07T07:07:51Z | who=agent | kind=text
+好，先把现有代码和各州法条梳理一遍，再动手改。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61xfkEieNmWL2saur17CoKr | t=2026-12-07T07:16:15Z | who=agent | kind=activity
+[决策卡片] 合租定时任务改成每天一次,好让网站能部署吗? 选项：①改成每天一次（推荐，不花钱可随时改回）；②升级 Vercel Pro（约每月 20 美元）；③先别动
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PFQNLkHz49BwcCtTzwdZRZ | t=2026-12-07T07:16:19Z | who=agent | kind=text
+改动已经合并进 main（[PR 17](https://github.com/xiayu012/willinglink/pull/17)），但还没上线。Vercel 拒绝了这次部署：合租定时任务每天跑两次，超出了免费档的限制，需要你在上面的卡片里选一个处理方式。
+
+PR 17 改了这几处：
+- 一键表态彻底删掉了。
+- 给董事会的信改成"请把修改案交业主正式表决"，按各州列出正式步骤：请愿召集会议、表决方式、通过门槛、签署和登记。
+- 转发给业主的通知压缩到十几行，只有提案、全文和一个可打印的签名请愿书链接，签好交给董事会。
+
+上线后，我会在生产上再跑一遍完整流程。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GdYTb1WcqDttFxvGwY8L4J | t=2026-12-07T08:17:06Z | who=jimmy | kind=decision
+在卡片上选择：改成每天一次
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6M8oXFtpEqrvqcoxZZqQczE | t=2026-12-07T08:17:15Z | who=agent | kind=text
+好，改成每天 19 点（UTC）一次，部署后在生产上跑一遍新流程。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YSFQNTkbjt5n6vf2JFJVJm | t=2026-12-07T08:18:24Z | who=agent | kind=text
+新流程已经上线，我在生产上用加州空调案跑了一遍，结果都对。
+
+定时任务的问题，另一个线程已经把它改成每天一次了，部署也随之恢复，所以我这边没有再改。
+
+这次核对的结果：
+- **给董事会的信：** 现在是请董事会把修改案交业主正式表决，按加州法律列了 5 步。第一步，5% 业主（20 户里 1 户）签名可以要求召开会议。投票用双信封秘密选票，截止前 30 天寄出。全体业主过半数（11 户）赞成才通过。计票由监察人在公开会议上进行。最后签署认证，再到县里登记。
+- **转发给业主的通知：** 只有 9 行，内容是提案、全文和请愿书链接，没有发起人邮箱。
+- **请愿书页面：** 可以打印，有 12 行签名栏，引用 Corp. Code 7510(e)，网页上没有任何表态按钮。
+
+测试数据已经清理。之前那个模拟网页会按计划在 12:26 AM 删除。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT681zqQksZL1qCgiKJAxeA6J | t=2026-12-07T11:04:45Z | who=agent | kind=text
+两小时到了，那个模拟网页已经彻底删除，链接失效，本地副本也清掉了。

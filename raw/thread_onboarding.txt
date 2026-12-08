@@ -1,0 +1,24 @@
+#source=thread
+#title=熟悉 willinglink 项目现状
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SkBBCGuPpnrDjDzwFuws1Y
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VkajF5miUAqgSd3SraMp1f | t=2026-12-07T02:17:54Z | who=agent | kind=text
+先检出 main，确认提交号并阅读项目文档。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FaTFzKgZ8HVcgWS47NEPZQ | t=2026-12-07T02:19:53Z | who=agent | kind=text
+我检出的是 **main 分支，提交 `97767fd`**（"Prepare shared guidance for cloud development"，2026-12-06）。这一步只读了代码，没有改动、推送或开 PR。
+
+**我对现状的理解**
+- 这是一个 Next.js 应用，里面有两条业务线。一条是合租协调：用短信（Twilio）通知室友的 AI 大脑，代码在 `lib/chat/coliving`。另一条是 FretGone HOA 服务，代码在 `lib/fretgone`，线上首页现在就是 FretGone，提供 IDR/ADR、调取记录、财务讨论、`/inspection` 拍照检查和 `/settlement` 财产损害和解。
+- 和解流程是这样的：业主提交经过和证据，系统用 Gemini（`gemini-3.5-flash-lite`，读免费档的 key）结合公开判例、报价和章程来分析，通过 Gmail 和 HOA 来回协商（Gmail 轮询程序部署为 Vercel daemon）。谈妥后生成 PDF，双方自己签字，业主上传签好的文件，确认收款后结案。DocuSign 已经移除了，这和你说的一致。最近约 30 个提交都是这条线的工作。
+- 线上检查：主站 `/` 和 `/settlement` 都正常，申请表单已经对外开放。`/feed` 是独立的 "WillingLink Feed"，它的 canonical 地址是 `www.willinglink.com/feed`。
+- 免费检查：`coliving:quality` 208 项全部通过，`tsc --noEmit` 没有任何错误。
+
+**文档、代码和线上不一致的地方**
+1. `PROJECT_STATE.md` 已经过时。它把产品定义成合租短信系统，最新一条记录停在 2026-10-01，完全没有提 FretGone、HOA 或和解功能，但线上主站和最近的提交都是 HOA。CLAUDE.md 正文也几乎只讲合租。
+2. 文档里反复写"tsc 还剩 `speech-input.tsx` 两条 TS2717 错误"，实际已经没有错误了。AGENTS.md 写质量检查是"46 项"，实际是 208 项。命令写成 `pnpm.cmd`（Windows 写法），文档里的执行者也还写着 Codex。
+3. 仓库里没有任何 `/feed` 的路由或 rewrite 配置，所以这个入口是在仓库外配置的（推测在 Vercel 的域名或项目设置里），我从代码层面无法核实。以后改域名时要专门确认它还在。
+4. 和解 README 要求先在隔离数据库验证迁移、重启 poller、测试 plus 地址收件，然后才开放公开申请。现在线上已经开放了，但生产库的迁移有没有做、poller 有没有重启，我从外面看不到。
+5. 只有和解功能明确使用免费档 key（`FRETGONE_SETTLEMENT_GEMINI_API_KEY`）。普通 `/inspection` 用的是另一个 `GEMINI_API_KEY`，我没法确认它是不是免费档。HOA 财务记录分析走的是 Vercel AI Gateway 的 `gpt-4.1-mini`，那是付费的。
+
+如果你需要，我可以把第 1、2 条的文档更新到当前实际状态。你可以把具体任务发给我了。
