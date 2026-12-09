@@ -57,3 +57,54 @@
 用两层结合：底层用嵌入向量做推荐和引导出图（稳定、成熟）；上层用自动描述和聚类生成"看得见的槽位"，给大模型写提示词，也给你看用户群的口味在怎么变。
 
 还是想确认一下：这个是给 /feed 用的吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EyG23Gby8666QAfqpzLQvY_x | t=2026-12-08T20:27:57Z | who=jimmy | kind=text
+是的。  但是更新一下：之前的 willinglink.com/feed 是一个独立的实验项目，现在已经退役。旧 Vercel 项目、主站的 /feed 转发、旧 Feed 数据表和本地源码及 Git 历史都已删除。willinglink.com 主站继续运行。以后如果在云端代码或旧记录里看到 /feed，请把它当作历史信息，无需维护或恢复。      我打算把 willinglink.com直接做成信息流的项目。 只是告诉你。 不是叫你动手
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GsKE6UL7UAbRLSWWAZkAAJa | t=2026-12-08T20:28:15Z | who=agent | kind=text
+[摘要] 记入记忆：旧/feed退役；willinglink.com以后做信息流；建议下一话题冷启动。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Fw9hag4vgwYmtrqrcBq3np | t=2026-12-08T20:36:03Z | who=jimmy | kind=text
+这个就会根据网络上其他的流行的网站平台去阅读、浏览、搜罗，呃，这个正在流行的呃图片和视频。你知道吗？这个从事那个比如说抖音运营这个行业岗位，比如说每个公司都会招一个这个呃。叫做新媒体运营这样的一个岗位，就是让他管理那个各种平台的账号，比如微博啦，呃，哔哩哔哩啦、推特啦，各种东西。什么这种人，这种岗位，呃，就往往是那个。得要有网感，这个这个岗位，呃，互相竞争的就是呃网感。OK，我引现在引出了网感这个词，就是说，那么我们也可以搞出一个东西，也就是培养网感。那么，关于你说的冷启动，就是拿我们的网网感功能作为内核，然后去生成图片和视频，这样一来，用户用户进来看到的，就是符合他网感的，因为我们。得要想象用户他是一个新鲜的人，然而新鲜的人就是浸泡在网感里面的，所以我们不能够追求做出多么精美的图片或视频，因为当我们这样做的时候，已经是沉浸在古老的网感里面。OK，我这个只是在回答你的问题，不是叫你现在就动手。我只是告诉你我以后的计划。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BJyVfeFpo61RfeKs6vaWGS | t=2026-12-08T20:36:24Z | who=agent | kind=text
+[摘要] 网感=看增长速度不看总量；不追求精美同意；反驳：别爬抖音B站推特(协议/版权)，只用公开趋势信号抽模式；先做图片不做视频；下一话题个人口味切换速度。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PsHLKYqCUb13yFoqjh8izB | t=2026-12-08T21:23:20Z | who=jimmy | kind=text
+呃，开始施工了。呃，就是 willingLink.com 这个网站域名。就是直接就作为我们这个项目，但是这个我说的项目的意思是我内心的一个说法，就是说你代码上还是。你自己看着方便，你也可以放在同一个仓库，你也可以新建文件夹，随便你。项目这两个意思字的意思是我内心把它当成一个项目，仅此而已。然后的话，你就是，呃，完全的模仿我截图的这个这样的一个 UI 界面。然后的话，这个再去适配电脑桌面的浏览器。我这个项目打算主要是用于手机上的浏览器去观看。嗯，很久以后会搞成 PWA，但是现在的话就当做用户只是在手，主要在手机浏览器上观看。然后你现在有任何的问题、疑问、疑虑、细节上的取舍都可以呃询问我。啊，无论是方向上的、商业上的、业务上的、产品上的，任何的。你的犹豫都可以呃询问我，做决定。
+[附截图 IMG_1177：参考UI]
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WxD8GMXzDTYXB3EVRczcw2 | t=2026-12-08T21:23:55Z | who=jimmy | kind=text
+最近的 Git 提交你可以看一下，我把那个 fretgone 点 com 已经作为了那个就是 HOA 那个页面的域名的指引过去。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EyG23Gby8666QAfqpzLQvY | t=2026-12-08T21:24:20Z | who=jimmy | kind=text
+啊，所以你可以放心的把这个 w el l i n g link dot com 作为我们现在这个信息流的项目的，直接就用过去。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT668uvs4A3vvatsK2pWQgc7nC | t=2026-12-08T21:25:04Z | who=agent | kind=text
+[摘要] 同一Vercel项目按域名分流；默认：布局照截图不抄商标、英文、9:16铺满、只显示真实计数、未做功能标签点了提示即将上线、电脑中间一列；付费出图决策卡。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6622MxRs7fV2t6mdX9Y176Cb | t=2026-12-08T21:30:19Z | who=jimmy | kind=text
+[决策卡选择] 选了第3项：先只做界面，出图以后再说(出图接口无免费档，暂不付费)
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT669wpWsajqJHmQSL27kwdKD9 | t=2026-12-08T21:29:51Z | who=agent | kind=text
+[摘要] 界面第一版PR #19(草稿)，占位色块。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT664W4Pk9SgZ7PkhpNhzDXqew | t=2026-12-08T21:34:16Z | who=jimmy | kind=text
+我看了。 我满意
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QhWNTLkNrnV9prVjkB3SKE | t=2026-12-08T22:14:51Z | who=jimmy | kind=text
+呃，我的意思是说，我都满意了，你还只是预览吗？不打算搞成那个呃网址直接就进这里看吗？因为不用担心有真实的用户，所以你尽管上线。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT662xKkXgbsmLCCq99vSsg6YS_ | t=2026-12-08T22:18:07Z | who=agent | kind=text
+[摘要] PR #19 合并上线，willinglink.com显示信息流，fretgone.com仍HOA。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT665swj5Z7WrHpsz3K76NvcU3 | t=2026-12-09T03:36:17Z | who=jimmy | kind=text
+这个我稍微试用了一下，使用了一下，我感觉你是不是故意把那个上下翻视频做了个动画呢？你，嗯，我我啊，我们这个项目要想尽办法的，就是这个刷视频的时候体验特别快。假设一个用户他的手指特别特别快，像。像机器一样快，那么我们也要能够响应得上。这个项目长期都要围绕这个长期记忆。就是说，这个刷的动作我们要跟得上手。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT661hjt2xtsNComJgGrfFDP5v | t=2026-12-09T03:57:28Z | who=jimmy | kind=text
+哎呀，我不是说那个画面跟着手指走走，我是说，哎呀，就是往下刷一个新的呃东西，它不要有那种卡顿的感觉。我不是说让这个东西跟着手指走，不是这个意思，我是中文的那种，就是说速度很快，手的速度再快，它都能跟得上，这么个跟手的意思。就是说，我我们这个刷的速度能够也能够做到很快。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Tr7tiKzHiVoDLX86NFbMX8 | t=2026-12-09T03:47:07Z | who=agent | kind=text
+[摘要] PR #38：去掉吸附滚动，改手势跟手，30次连续上划测试通过。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Mq6oQ6QD56LnkiWwnBb7L8 | t=2026-12-09T04:10:11Z | who=agent | kind=text
+[摘要] PR #41：慢6倍CPU连刷20下全即时；只画新进来的一张，图片预解码。

@@ -1,0 +1,6 @@
+#source=thread
+#title=开发 HOA 取回银行权限和每月审查
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6P6BuJfztvxeHixhFkvrGwS
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RHiD3YAAAnJyDks5fADHwV | t=2026-12-08T22:57:59Z | who=agent | kind=status
+[摘要] 开发线程 P6BuJf（取回银行权限和每月审查）：jimmy 改了规矩，开发在原讨论串里做，该线程停工并resolved。无 jimmy 原话。
