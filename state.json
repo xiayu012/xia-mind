@@ -3,7 +3,7 @@
  "files": {
   "project_chat": {
    "file": "raw/project_chat.txt",
-   "last_t": "2026-12-09T09:20:43Z"
+   "last_t": "2026-12-10T09:51:59Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6G5Yee4iXzyUyKu1XDd8tCN": {
    "file": "raw/thread_feature1.txt",
@@ -23,7 +23,7 @@
   "cmsg_01Lu5Bbti46jP7yfdi4aufT61NTYdAnxcFLo4WtiwAz5ip": {
    "file": "raw/thread_archive.txt",
    "title": "搭建 jimmy 思维档案库",
-   "last_t": "2026-12-08T02:28:35Z"
+   "last_t": "2026-12-09T11:20:30Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6JSeTRxMrosAXswF6ZB66HQ": {
    "file": "raw/thread_feature3.txt",
@@ -38,13 +38,23 @@
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6JhkVYi93aM7rXouSiFoFTF": {
    "file": "raw/thread_feature5.txt",
    "title": "功能讨论五",
-   "last_t": "2026-12-07T02:30:25Z"
+   "last_t": "2026-12-09T23:47:51Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6P6BuJfztvxeHixhFkvrGwS": {
    "file": "raw/thread_bank_dev.txt",
    "title": "开发 HOA 取回银行权限和每月审查",
    "last_t": "2026-12-08T22:58:41Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6RAirBv1zdWihSTE2G45mLC": {
+   "file": "raw/thread_reddit_cases.txt",
+   "title": "Build features from Reddit HOA cases",
+   "last_t": "2026-12-10T10:06:32Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6QnjnVvzAHKhkJSbD6QD9Le": {
+   "file": "raw/thread_fine_dispute.txt",
+   "title": "做 HOA 罚款异议功能",
+   "last_t": "2026-12-09T22:58:42Z"
   }
  },
- "last_run": "2026-12-09T10:34:22Z"
+ "last_run": "2026-12-10T10:28:09Z"
 }
