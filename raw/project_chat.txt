@@ -496,3 +496,6 @@ https://github.com/xiayu012/A/tree/master/willinglink-research
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TtavxGLGVBCpEn36QDVYrW | t=2026-12-10T09:51:59Z | who=agent | kind=text
 [摘要] 总管：core.md 推仓库A会公开，发决策卡；jimmy 电脑端改为从私有仓库 xia-mind 拉。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67HSdNFQyEcpBXQ51GFGZBW | t=2026-12-11T09:08:49Z | who=jimmy | kind=text
+agentmail 这个不是搞了免费党的吗？这个怎么老是拿我自己的邮箱账号做测试呢？对吧？这个完全可以优先用起来，

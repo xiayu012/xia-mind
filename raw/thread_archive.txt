@@ -90,3 +90,9 @@
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LGHcnzUqKpNGxMGyVo7Ep6 | t=2026-12-09T11:20:30Z | who=agent | kind=text
 [摘要] 已装：tools/voice.py 每日生成 core.md/voice_all.md，加入每日归档触发器和项目记忆；仅项目内线程会读到。
+
+@@@ id=cmsg_archive_20261211_055955 | t=2026-12-11T05:59:55Z | who=jimmy | kind=text
+你怎么变得不再那个问我那个测试了？你之前不是说，呃，偶尔会问我这个测试测试一下这个呃，
+
+@@@ id=cmsg_archive_20261211_060010 | t=2026-12-11T06:00:10Z | who=agent | kind=text
+[摘要] 因为每日归档任务里本来没有这一步。已加：每天挑一条新判断，用 Gemini 免费档只看之前的档案去预测，再问 jimmy 一句短是非题「像你吗」。
