@@ -38,3 +38,6 @@
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NHfaHKF4W9TkYa4ziRt7zF | t=2026-12-07T08:18:24Z | who=agent | kind=text
 已上线。我刚在 fretgone.com 首页确认过：右边卡片现在是六条 Unlimited，按钮是 "Recommend to my HOA"。之前卡住的修改章程更新（#17）也一起发布了。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NyJTy21P2zzkHqE7Bpa3WJ | t=2026-12-12T12:01:11Z | who=jimmy | kind=text
+嗯，那个右边的卡片最后再加一句话，就是那个。随时提出开发，呃，以上的那些 unlimited 的那些之外的东西。我这个应用单词我也没想好，你你应该懂我大概意思。因为右边的卡片就是有个 list，然后有呃无限的 unlimited 的这个这个这那个那个那个就这样很多东西，然后列举，然后最后一行你搞一句字，就是把就是说上面的东西都是可以。呃，一个个在开发出来的，大家踊跃免费开发，呃，随随时提出这种大概这种一句话，当然也不要太冗长了，我只是告诉你大概的意思，我也没想好英语单词，你自己看着组织语言。

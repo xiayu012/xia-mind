@@ -5,7 +5,7 @@
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JhkVYi93aM7rXouSiFoFTF | t=2026-12-07T02:30:25Z | who=agent | kind=text
 [摘要] 线程开场：功能讨论五（后改名“用法院逼 HOA 交出记录”）。
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DKiVNF8QAj5kfQsW2bxhf0 | t=2026-12-09T10:54:12Z | who=jimmy | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DKiVNFQq8kAj5QfsW2bxhf | t=2026-12-09T10:54:12Z | who=jimmy | kind=text
 https://chatgpt.com/share/6b19332a-7534-83e8-ba31-4ba8edc4eae7?ogimg=plain 请你控制我的第二个浏览器，呃，进入这个网页网址，然后从上到下通篇的阅读理解。
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YGsxeGQPnNdjdToYpbzzm6 | t=2026-12-09T10:55:33Z | who=agent | kind=text
@@ -29,7 +29,7 @@ https://chatgpt.com/share/6b19332a-7534-83e8-ba31-4ba8edc4eae7?ogimg=plain 请�
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KEbM3LAcVeVVdgCKM7NUyV | t=2026-12-09T11:10:12Z | who=jimmy | kind=text
 美国五十多个州，他那个呃小额法定的传票，这个这个招数是否在每个州或者说大部分州都呃有作用呢？
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT664feNbHgSp8z84Fh5iCSdPo | t=2026-12-09T11:11:00Z | who=agent | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64feNbHgSp8z84Fh5iCSdPo | t=2026-12-09T11:11:00Z | who=agent | kind=text
 [摘要] 传票各州有，但门槛是业主须先有可在小额法庭打的案子；加州§5235罚$500、佛州每天$50；其他州要分级。
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HunyniA7tXTMotXm2BDjmA | t=2026-12-09T11:15:27Z | who=jimmy | kind=text
@@ -44,19 +44,19 @@ https://chatgpt.com/share/6b19332a-7534-83e8-ba31-4ba8edc4eae7?ogimg=plain 请�
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KjGE2EbKBeoKauvGqvqZfL | t=2026-12-09T11:24:33Z | who=jimmy | kind=text
 呃，先在那个网页，呃，写那个功能，然后就是点了那个按钮之后，弹出那个附赠，然后就选择周。现在你说的这些周，既然你每个周的情况都了解了，那么选择了周之后。就只是摆放那个文字，算是介绍接下来的一个业务流程就行了。啊，对，目前先做的轻量一点，先做成一个半成品，就是一种陈列摆放的一种感觉。然后的话，呃，紧接着再，呃，呃，右下角的一个功能是。给我们公司发邮件，至于这个草稿我也没想好，可能大概也就是当地州的一个呃流程放进去，然后再加一句模板的，就是我要索取呃文件，可能就是这样的东西发给我们那个。contact at fredcon.com。呃，但是唯独加州的这个业务流程，我们正经的要写好，就是这个法院传票的这个诏书。啊，这个业务流程我们要跑通，呃，反正你直接动手施工就行了。对于这个加州的这个功能，
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT663veWyainxbLRTfgguLkVnb | t=2026-12-09T11:36:26Z | who=agent | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63veWyainxbLRTfgguLkVnb | t=2026-12-09T11:36:26Z | who=agent | kind=text
 [摘要] PR 69：首页“Make your HOA hand over records”，选州弹窗，右下角发邮件到 contact@；加州收信后自动回小额法庭材料包。
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RKq6Ki9WPySnuU7YnXvteL | t=2026-12-09T20:32:53Z | who=jimmy | kind=decision
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT648gkyZqqimv6Bh2pWGaKaE | t=2026-12-09T20:32:53Z | who=jimmy | kind=decision
 [决策卡片] 合并 PR 69 上线,并用你浏览器里的 Gmail 给 contact@ 发一封加州测试邮件? → 选：合并并发测试邮件
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BrWvPTWt4jAhqYGA362qk1 | t=2026-12-09T20:54:13Z | who=jimmy | kind=text
 继续干下一步
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT668FnTETeL9TjVoArNdwj23u | t=2026-12-09T20:48:49Z | who=jimmy | kind=decision
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61CBAo6fYSgQn452WTCv571 | t=2026-12-09T20:48:49Z | who=jimmy | kind=decision
 [决策卡片] Delete 2 old poller images and merge PR 70? → 选：Delete 2 old images, merge PR 70
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CUB6Sanv7NZNj7vPBuMkfz | t=2026-12-09T20:57:01Z | who=jimmy | kind=decision
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XCo7SZJvZ9BzVj8XhJb4fm | t=2026-12-09T20:57:01Z | who=jimmy | kind=decision
 [决策卡片] Merge PR 71, and may I delete old poller images on my own from now on? → 选：Merge, delete old images as needed
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RRxCHN6rkiZpunv3F6pkHs | t=2026-12-09T21:03:37Z | who=jimmy | kind=text
@@ -65,19 +65,19 @@ https://chatgpt.com/share/6b19332a-7534-83e8-ba31-4ba8edc4eae7?ogimg=plain 请�
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VwdRRonYg1SUE8KksMcyQN | t=2026-12-09T21:05:27Z | who=agent | kind=text
 [摘要] 解释：卡片源于云端线程的安全检查，合并/删除只认线程内亲手点；博主用自己电脑+Ralph 循环+关权限确认；建议让这类活在 jimmy 自己电脑（Remote Control）上跑。
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GhdbuVuRqTLdKREX3RatT8 | t=2026-12-09T21:29:51Z | who=jimmy | kind=decision
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BUMBF3Q7ymz5ueFdCEnZ3D | t=2026-12-09T21:29:51Z | who=jimmy | kind=decision
 [决策卡片] Merge the small wording fix, PR 72? → 选：Merge PR 72
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6618zsjxWvPk1omYpWHy8wF | t=2026-12-09T21:42:42Z | who=jimmy | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT618zsjxWvPk1omYpWHy8wF9 | t=2026-12-09T21:42:42Z | who=jimmy | kind=text
 yes
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RY7uumEZANFLXbpXei8vfy | t=2026-12-09T21:47:10Z | who=jimmy | kind=text
 你继续干下一步
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6J373iRFnLiXpqNpXpHuNvA | t=2026-12-09T22:01:46Z | who=jimmy | kind=decision
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62tLhBj8uBTLAUrUXYRec5Q | t=2026-12-09T22:01:46Z | who=jimmy | kind=decision
 [决策卡片] Merge PR 73 and run the production test with a test case? → 选：Merge and test
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XMEpyeMaZPgMFmHXhztnp2 | t=2026-12-09T22:14:56Z | who=jimmy | kind=decision
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68Qb6SpRg1BZD5CPYPKfvWb | t=2026-12-09T22:14:56Z | who=jimmy | kind=decision
 [决策卡片] Delete the 45 oldest poller images and redeploy? → 选：Delete 45, keep newest 5
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ESubstituteCourtForms01 | t=2026-12-09T22:46:10Z | who=agent | kind=text

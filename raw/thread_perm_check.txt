@@ -1,0 +1,6 @@
+#source=thread
+#title=核对本机权限设置
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KZxmB9bRL2kGYLmAHgrLwh
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KZxmB9bRL2kGYLmAHgrLwh | t=2026-12-09T22:23:04Z | who=jimmy | kind=text
+你作为一个项目总管协调者，你肯定有的是办法，你自己去看文件嘛。你确定一定要那一个功能讨论讨论串亲自去做才能行吗？

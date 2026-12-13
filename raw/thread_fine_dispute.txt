@@ -12,7 +12,7 @@
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Fpcmp515Xk3ztRURfJZzLu | t=2026-12-09T21:57:26Z | who=jimmy | kind=text
 啊，但是对于不同的州也要，因为我们是在开发功能，对吧？我不只是说你解决他这个贴主的一个人的问题，我只是说提供思路。你的目标是那个，然后最终我们的这个产品的成品还是得要考虑所有州，所以我们这个产品才能够卖得出去嘛，这个功能才能够被大家使用，毕竟是一个上线的功能。然后的话，接下来的代码开发还得要那个做到考虑不同的州。我跟你现在先跟我文字讨论讨论。
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT667vRwxcfCdd5ByQ8hhZRU4y | t=2026-12-09T21:57:51Z | who=agent | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67vRwxcfCdd5ByQ8hhZRU4y | t=2026-12-09T21:57:51Z | who=agent | kind=text
 [摘要] 抽象：通用层（必须有成文依据、金额合理、有权知道条款/日期/证据）+ 各州五字段（通知加听证、申请天数、谁听证、金额上限、欠罚款最坏后果）；没 HOA 法的州退回通用层；建议页面直接告诉业主第五栏“最坏会怎样”。
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VzMWEvvRdG81bvZPH4nSAh | t=2026-12-09T22:01:15Z | who=jimmy | kind=text

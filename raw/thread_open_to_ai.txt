@@ -2,7 +2,7 @@
 #title=开放给任意 AI 直接使用（空白讨论三）
 #thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VUaFcfd9s2W6GYNRL1N122
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6F64TkVFcfd9s2W6GYNRL1N | t=2026-12-11T04:07:15Z | who=jimmy | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6F64TkVFcSvxJZ1PapSJnae | t=2026-12-11T04:07:15Z | who=jimmy | kind=text
 呃，我突然冒出一个想法，就是我们做成比 MCP 更加啊 open 的东西，就是说 MCP 它不是要点一下授权吗？点一下连接吗？啊，那么我们变得很 open，啊，甚至都不不需要点那一下。就能够让呃，就是呃，任何的 AI，他们就在正常的使用当中，呃，聊天是搜索当中就真正的使用上我们的网站。我说注意我的用词，我说的是使用，就是直接就用上了。呃，别人别别的用户在他们的一个呃 AI 聊着聊着就用上了我们的东西，而且我们的东西也是。的确实实在在的有价值，因为我们验证了，我们也跑通了。我们不是说，呃，仅仅只是提供上下文，因为这个复杂的美国社会呢，光有上下文也不一定实际就行得通。所以我们还是很有价值的。OK，现在剩下的唯一的问题是技术的问题，我们怎么样把我们给 open 出去呢？我们怎么样让自己变得很 open 呢？呃，我们反正我们上网站上面的功能呢，它也都不是一个呃封闭的环境。我们也不是购买什么火车票，我们也不是什么。呃，订阅那个，呃，订那个酒店啊，我们，你看我，你看我们网站上的功能都是很简单的，无非就是，呃，写了一个草稿邮件，然后可以发送。但这个东西，很多 AI 聊天室的 APP 自己本来就也能就做到，包括我从那个 ChatGPT，基本上是。六点零开始，它会自动弹出一些按钮也好，聊着聊着弹出按钮，聊着聊着，我它就有一个呃，在聊天里面它就有一个框是那个长得像那个邮箱的一个 UI 界面，它这个界面呢可以点一下发送，就真的就呃调用了这个用户的手机的一个邮箱 APP。所以，我们网站的功能完全可以变得变得很 open，很 open。那么，我们提供的价值就是，呃，走我们提供的这条算是经验，这条路的确能够行得通。那么呢，我不在乎任何的经济收益，我也不在乎任何的一个呃好处，我只问那个技术上怎么做到呢？
 
 @@@ id=oa_20261211_040804 | t=2026-12-11T04:08:04Z | who=agent | kind=text
@@ -23,7 +23,7 @@
 @@@ id=oa_20261211_042934 | t=2026-12-11T04:29:34Z | who=agent | kind=text
 [摘要] robots.txt、llms.txt（给 AI 的使用说明书）、sitemap、每页 .md 已做；再补 llms-full.txt、openapi.json、schema.org、Content Signals；不做 A2A agent card 因为没有对话代理。
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6687kpTsnDtP6p3afHrVsWUz | t=2026-12-11T04:32:20Z | who=jimmy | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT687kpTsnDtP6p3afHrVsWUz | t=2026-12-11T04:32:20Z | who=jimmy | kind=text
 呃，那如果我们做了这个能对话的 AI 代理呢？我觉得好像做了也没什么坏处啊，而且只有好处。而且你是不是觉得这样就更 open 了呢？我以前也稍微想过，当时只是觉得用户可能不太愿意说话，才没做。那现在用户都已经对他自己的 ChatGPT 在说话了，那就我就不用考虑那个呃用户不太爱用的事情了。呃，反正这个前提就是已经在面对这正在使用 ChatGPT 等聊天室 AI 的用户，我们在做的。呃，一个部分的呃这个群体的服务啊，所以目前这个讨论串就啊服务对象都已经确定了，所以就可以放手的去做了。那么你觉得做这个你提到的这个 A to A 这个 Agent Card，它这个如果做了的做了的话有什么坏处呢？如果你觉得呃。呃，基本没什么坏处，你直接就动手去试，开始施工了，不用跟我互相讨论了。
 
 @@@ id=oa_20261211_043940 | t=2026-12-11T04:39:40Z | who=agent | kind=text
@@ -38,7 +38,7 @@
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ez98gXrukxnc1zTLhV7iCP | t=2026-12-11T06:47:40Z | who=jimmy | kind=text
 这个价格的确是免费的，就是第一次使用这个一个功能就是免费。他第二次使用同一个功能，就是要他去把我推荐给他的董事会，让他整个小区都付了钱之后，对于他来说，理论上他是免费。然后的话，他还可以使用其他的功能，一个人对应多个功能，呃，都是免费，只是一个人对应一个功能，使用第二次开始都是要，呃，处于一个他小区正在被我收费的一个状态才能免费。
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6R18BSHmCscxRbaNJsQoybt | t=2026-12-11T06:52:22Z | who=jimmy | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63MKPGunnQiJDLkcjpdKpt1 | t=2026-12-11T06:52:22Z | who=jimmy | kind=text
 而且的话，他第二次哪怕他想要个人想要单独付费，我们都呃不接受，我们一定要他们的小区付钱，然后再给到他本人的免费。也就是说，他想呃付费都不行，这就是我们的政策。
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Wuk9a1byPi7FXS8MZzfshi | t=2026-12-11T06:54:01Z | who=jimmy | kind=text
@@ -59,5 +59,20 @@
 @@@ id=oa_20261211_091219 | t=2026-12-11T09:12:19Z | who=agent | kind=text
 [摘要] 线上聊天框浏览器实测通过；AgentMail 真实邮件：董事会 7 秒收信、业主 12 秒收到确认；测试数据已删。
 
-@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66D4TsMFeG4Lw25MrnY51iA9 | t=2026-12-11T09:35:44Z | who=jimmy | kind=text
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69cw3RaeagWxwV5rukqowYj | t=2026-12-11T09:35:44Z | who=jimmy | kind=text
 你不是说你要测一遍吗？你怎么后面又没说话了？你说你要浏览器自己亲自测来着，你说不用我测来着，就那个事情。
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KGYZVzBs93DG9W9V11ALX4 | t=2026-12-11T04:27:20Z | who=jimmy | kind=decision
+[决策卡片] 合并 PR 102,把开放页面上线到 fretgone.com? → 选：合并上线 PR 102
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XB8dQGrJkmhYpT4qjYvosm | t=2026-12-11T04:44:47Z | who=jimmy | kind=decision
+[决策卡片] 合并 PR 103,上线对话代理(A2A + MCP)和 AI 说明书? → 选：合并上线 PR 103
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62L5BKM3j7SRLK93HZfp58H | t=2026-12-11T06:35:01Z | who=jimmy | kind=decision
+[决策卡片] 合并 PR 105 把聊天框上线到 fretgone.com 吗? → 选：合并上线 PR 105
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SM3jUyauQ2NmZzYcSjADXi | t=2026-12-11T06:46:18Z | who=jimmy | kind=decision
+[决策卡片] 合并 PR 110,让聊天框正确回答价格吗? → 选：合并上线 PR 110
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BhxaBunJcW2iqZwe446jTr | t=2026-12-11T09:04:54Z | who=jimmy | kind=decision
+[决策卡片] 合并 PR 111,让聊天框按你说的价格规则回答吗? → 选：合并上线 PR 111
