@@ -347,3 +347,33 @@
 我没有完全的阅读你的文字，我懒得去理解你。我只问，解决了没有？然后给我解决掉。无论用什么办法。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ns4x5LyveXGoGFz5zfS3As | t=2026-12-14T12:46:57Z | who=jimmy | kind=text
 呃，我没太理解。你的意思是说，电脑端还有一个绘画，然后现在是两个绘画正在一模一样的运行，是吗？复制粘贴的镜像是吗？那感觉好不优雅啊！那还不如把你切换成电脑端的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RfR6ePQXxHVyrhGBDgpD2Y | t=2026-12-14T12:56:40Z | who=jimmy | kind=text
+哎呀，你这个讨论串里面不是每六个小时呀，是每句对话立即立刻的补进去更新进去。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DTu6GeFzhxrKtDvk8r3xip | t=2026-12-14T12:58:52Z | who=jimmy | kind=text
+OK，我们接着聊业务开发的事情。已改完上线（PR #282）：排序不再用图像特征，出图服务也不再看图算特征，现在系统里没有任何一步解析画出来的图。“像不像”改成整句料对整句料、种子对种子来比，实测不会再把“红猫蓝椅子”和“蓝猫红椅子”当成一样。上线后刷了 25 张，0 黑屏 0 失败。    呃，以上这个，呃呃，既然我们已经回推成了那个真的与那个生产工厂，然后你对生产工厂会有一个怎样的操作呢？既然你已经不去根据那个图像结果来呃做操作了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62tZ2anTFDsZoffKRJeK8fh | t=2026-12-14T12:59:24Z | who=jimmy | kind=text
+[附件图片：1155ef155265a3c8136521b9f3676a2f5fa2804b.png（file_01HCC7rWUQtwSFUqFbcAE3oc）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ry2g81CqSZJtwwsZJM59Tx | t=2026-12-14T13:00:54Z | who=jimmy | kind=text
+我刷了将近五十张图片了，我觉得还是很不好看的，会不会还是没打通啊？之前不是说有六万个提示词，还是说什么几百个槽位吗？我根本没有体会到呀，咋回事啊？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Hs6HtHyoKssqjLZNm4YfxQ | t=2026-12-14T13:14:16Z | who=jimmy | kind=text
+呃，gpu不要常开，你这个设计肯定是不对的。你随便给些图片上来都行啊，对吧？你冷启动就冷启动着嘛。  异步嘛。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GWdmBKzrF13Qv1c63zu31Z | t=2026-12-14T13:14:54Z | who=jimmy | kind=text
+呃，你看看 Verso 有没有预览版的，或者有别的办法，比如我操控本地电脑之类之类的，请你跟我讨论一下。肯定多的是办法。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61JXeEzR1WuEX8hyJuT61oZ | t=2026-12-14T13:16:08Z | who=jimmy | kind=text
+打通了，但你没体会到是有原因的，我查了你最近 40 张：全部是新词库的真实提示词（海盗熊猫、星空、克苏鲁之类都是），其中 37 张是“随机对照”，只有 3 张是按你口味拼出来的。
+
+原因有两个：
+1. 你以前赞过的图都是老词表画的，新词库里没有跟它们相近的，所以“离你留下的最近”没东西可比，发出来的基本就是随机。你在新词库的图里还没赞过几张，工厂没学到东西。
+2. 6 万条是网上真人随手写的提示词，质量参差，随机抽出来就是这个水平，好看的是少数。
+
+所以现在要靠你在新图里点赞来教它，赞得越多，拼出来的比例才会上去。另外可以把“随机对照”的份额先压低，多给拼出来的，但那样你没赞过的新料就更少，这个取舍你定：要我现在把对照份额从大半降到三成吗？     你上说的这个设计肯定很有问题呀，从根上就有问题了。就算不考虑我，呃，因为我只有一个用户，就算不考虑我这个一个带来的一个劣势，就算其他的用户过来我们这个网站一上线，也不想看到那些没意思的、很垃圾的图片呢。你这个设计从一开始就，对吧？我们明明手握着丰富的东西，我感觉你没有很好的利用上你这样的设计。虽然我也想不出用什么设计，但是你这明显是烂中之烂的选择。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KFhaqE62jeh5e1K1W7epHf | t=2026-12-14T13:17:14Z | who=jimmy | kind=text
+对
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VPEHYkgxmi8CEFcRazVxuM | t=2026-12-14T13:58:58Z | who=jimmy | kind=text
+唉，虽然是比以前好看一些了，但是还是觉得大体上不好看。我的感受是很多不好看的东西塞到我眼前了。你不是有很多丰富的东西吗？怎么我刷起来并不丰富呢？不是什么提示词六万个，什么槽味几百个，不啦不啦。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KEh82yRqUCtfWUSSUyEyEy | t=2026-12-14T14:00:05Z | who=jimmy | kind=text
+我感觉不是这个原因，不是这个。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RSENhCrgac9s7pKMSYnKc3 | t=2026-12-14T14:01:53Z | who=jimmy | kind=text
+哎呀，不对不对，哎呀，你在治标不治本。哎呀，你回顾一下我们从一开始我们想要去往的方向，我们以及我们在中间、中途，对吧？基本上你回顾一下我们要做的开发，我们要做的设计，我们要做的业务，我们要的商业模式，我们提到的所有，你全量看下其一。我们是没有做好我们要做的事情本身啊！
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Dmq1KahXgYsppdLsunUeqs | t=2026-12-14T14:09:14Z | who=jimmy | kind=text
+对
