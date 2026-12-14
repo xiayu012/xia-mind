@@ -377,3 +377,41 @@ OK，我们接着聊业务开发的事情。已改完上线（PR #282）：排�
 哎呀，不对不对，哎呀，你在治标不治本。哎呀，你回顾一下我们从一开始我们想要去往的方向，我们以及我们在中间、中途，对吧？基本上你回顾一下我们要做的开发，我们要做的设计，我们要做的业务，我们要的商业模式，我们提到的所有，你全量看下其一。我们是没有做好我们要做的事情本身啊！
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Dmq1KahXgYsppdLsunUeqs | t=2026-12-14T14:09:14Z | who=jimmy | kind=text
 对
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6X5ZYZZynt9jhEikkM1hHqU | t=2026-12-14T14:34:19Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GYV7snBYRxtiBqYepdMnLv | t=2026-12-14T14:41:51Z | who=jimmy | kind=text
+我刷了好几百张图，然后因为刷的太快，然后的话，就是会刷出来以前的那些，呃呃暗色底图，然后那些条纹、条棍、五角星、圆形的那些图片，所以我就怀疑会不会是你这个 GPU 没有排队这个设计好。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RQyQTgdn2szFc9tsELaaqM | t=2026-12-14T14:43:08Z | who=jimmy | kind=text
+你这个宁可后面的事情都不要做，你想尽办法的这个处理好排队的设计。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT684ZnbFLTJQTgc7i5u9TUtf | t=2026-12-14T14:45:43Z | who=jimmy | kind=text
+你这个上线了之后，我使用了还是很不满意。我刷了得有两分钟了，也有好几十张图片，就是都是刷到些不好看的。我觉得是你没有利用好你获取到的那些上万个提示词、四百多个草草位。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EKcgds7anwCZGoD4AVqtj5 | t=2026-12-14T14:46:53Z | who=jimmy | kind=text
+哎呀，你不要光看我的刷速呀，你就是用机器大量的缓冲不就好了？当然也不要过于的浪费。你参考一下这这个大多数人的刷的速度就，对吧？你安排很多的缓冲不就行了？既然你觉得无论如何都是缓冲的解决的事情的这个问题的话，呃，你反正各种办法都用上吧，都考虑考虑。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PB9nTnXahxcXTWXbHWcHvo | t=2026-12-14T14:47:55Z | who=jimmy | kind=text
+哎呀，不要那个斗地，那个斗地不要，你就暴露自己的问题就行了，就无法再往下刷就可以了。啊，就刷不动就可以了，这样才能够暴露真正的问题。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YBnBGctiWpfLiva3G64kmQ | t=2026-12-14T14:49:42Z | who=jimmy | kind=text
+我发现我说着说着就刷到了一个曾经点过赞的
+
+[附件图片：09b3d01f59b229a68ddd859cf4e405e2b76bea3d.png（file_01WwF4teFw9QbkQjEDRVbHm8）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YFfDY7gmkUtLUkMP36Kjpn | t=2026-12-14T14:59:38Z | who=jimmy | kind=text
+呃，不允许打标签。呃，你说的这个，呃，换那个料，我不太懂什么意思。我应该老早就说过了，就是生产工厂给他做个改变。就是说，操作生产工厂。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TaMKpFS5Y5P5L3SDZBEB9Q | t=2026-12-14T15:01:57Z | who=jimmy | kind=text
+还记得之前你自己提出要三个阶段的吗？你呃呃，就是从简单到复杂，现在是第一阶段，所以呃，我想先了解你现在的生产工厂是什么样的，呃，一个运转。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WzJmyPYd1Lk2iY47SSnVCs | t=2026-12-14T15:05:12Z | who=jimmy | kind=text
+需要你做：去 RunPod 充值，余额用完了（-0.15 美元），现在所有出图都被拒，这很可能就是你刚才刷不动的原因。链接 https://console.runpod.io/user/billing ，充多少你定，页面里也能开自动充值。我没法替你付款。
+
+排队已改成真正异步并上线（#298、#299）：投递就走、画好回调、余额不够单子放回队列不丢。另外实际花费比我之前说的高：约 6.4 美元画了 1100 张，一张约 0.6 美分。两个省钱设置想改，点头我就让它改：只用 24GB 的卡（每小时 0.75 美元，不用 48GB 的 1.89 美元，速度差不多）；机器闲置 60 秒才关改成 5 秒，少付空转的钱。充值后告诉我，它马上实测。     我同意以上省钱的那个办法，但是想了解更多的省钱的办法。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LcLJGEYVU3bm7UocPUEjFG | t=2026-12-14T15:14:23Z | who=jimmy | kind=text
+已收到，两个省钱设置（24GB 卡、闲置 5 秒关机）转给电脑会话去改。更多省钱办法，按省得多的排：
+
+1. 少画没人看的图：你一赞，之前排着的旧方向单子作废（已做）；库存只给被刷过的补，没人刷的不再画。这是最大的一块，因为现在一半的钱花在没被看到的图上。
+2. 一次投递画 4 张：同一台机器一次连着画几张，摊掉每次启动的开销，单张约省三成。
+3. 机器上限从 10 台降到 4–5 台：钱主要在空转，台数封顶就是花费封顶；你一个人刷，3 台足够。
+4. 库存图用小一点的分辨率（比如 576×1024），只有你停留或赞的再出高清：画图时间约省三成到四成。
+5. 每天花费上限直接定美元（比如 3 美元），到了就暂停画新的，不再按张数。
+
+我建议先做 1、3、5，最稳最省；2、4 之后再看。你点头我让它改。 只做一二三四。     同意充值十块钱
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68MA2Vmk5ViMNFgkzbBnRQM | t=2026-12-14T15:14:44Z | who=jimmy | kind=text
+电脑会话的做法：你赞一张，就把这张画好的图连同它的整套生产过程（种子、描述、步数）原样喂回出图机器当起点，让机器在它身上再画一遍，只放开一部分：放得少就脸、光线、氛围都留着；放得多就只留大体味道。你一条线上赞得越多放得越少，划走就放多一点。不看图、不打分、不起名，就是把作品原样当来料。这是你 11:06 同意的第三步（赞过的图当参考图再生成）。要改 GPU 那边的出图程序。回我“做”它开工，另外还是要先充 RunPod 才能画、才能测。    以上的没有读懂
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PAdDzBLMBv4QkHzcGZhjft | t=2026-12-14T15:36:18Z | who=jimmy | kind=text
+看看我的用量都花在哪里了

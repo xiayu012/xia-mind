@@ -4235,5 +4235,81 @@
  "cmsg_01Lu5Bbti46jP7yfdi4aufT6Dmq1KahXgYsppdLsunUeqs": [
   "领域:产品",
   "类型:选择"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6X5ZYZZynt9jhEikkM1hHqU": [
+  "领域:产品",
+  "类型:选择"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6GYV7snBYRxtiBqYepdMnLv": [
+  "领域:产品",
+  "领域:技术架构",
+  "类型:指令"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6RQyQTgdn2szFc9tsELaaqM": [
+  "领域:产品",
+  "领域:技术架构",
+  "领域:价值观",
+  "类型:纠正"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT684ZnbFLTJQTgc7i5u9TUtf": [
+  "领域:产品",
+  "类型:纠正"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6EKcgds7anwCZGoD4AVqtj5": [
+  "领域:产品",
+  "领域:技术架构",
+  "领域:价值观",
+  "类型:纠正"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6PB9nTnXahxcXTWXbHWcHvo": [
+  "领域:产品",
+  "领域:价值观",
+  "类型:纠正"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6YBnBGctiWpfLiva3G64kmQ": [
+  "领域:产品",
+  "类型:指令"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6YFfDY7gmkUtLUkMP36Kjpn": [
+  "领域:产品",
+  "领域:技术架构",
+  "领域:价值观",
+  "类型:纠正"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6TaMKpFS5Y5P5L3SDZBEB9Q": [
+  "领域:产品",
+  "领域:技术架构",
+  "类型:提问"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6WzJmyPYd1Lk2iY47SSnVCs": [
+  "领域:产品",
+  "领域:环境操作",
+  "领域:技术架构",
+  "类型:指令"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6LcLJGEYVU3bm7UocPUEjFG": [
+  "领域:产品",
+  "领域:环境操作",
+  "领域:技术架构",
+  "类型:指令"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT68MA2Vmk5ViMNFgkzbBnRQM": [
+  "领域:产品",
+  "领域:技术架构",
+  "类型:纠正"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6DvYQSrk6CW68NZp5twwmDA": [
+  "领域:产品",
+  "领域:环境操作",
+  "类型:提问"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6PAdDzBLMBv4QkHzcGZhjft": [
+  "领域:产品",
+  "领域:环境操作",
+  "类型:提问"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT6TVStoUkG6GLXHQBuqtK2jB": [
+  "领域:产品",
+  "类型:提问"
  ]
 }
