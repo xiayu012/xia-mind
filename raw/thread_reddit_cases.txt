@@ -1121,3 +1121,43 @@ Send it to your directors. When an owner reports an emergency, our AI texts and 
 
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6B1mZycFpim5z8toEjaLiCj | t=2026-12-14T03:06:53Z | who=jimmy | kind=text
 呃，你这个分类的动作，呃，难免有的呃没太做好，呃，就是没有分类分对，这个呃，你打算如何应对处理呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XRsyRJb5MuWWcL8rEGhgEn | t=2026-12-15T01:16:48Z | who=jimmy | kind=text
+你多阅读一下另一个讨论串，它叫做“feed信息流”。我跟他最近大概十轮之内的那个聊天是聊了那个节省用量的事情，然后你阅读理解一下，再结合你自己这个讨论串，看看你对你自己有什么呃想法或建议没有？因为我不知道你这个讨论串有多么的呃耗很那个烧用量。我印象中你还好，你好像没怎么烧烧用量，但是你自己。阅读下他他那个讨论串跟你这个讨论串的情况吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63G62tSPCGerbrkdau4fK8A | t=2026-12-15T01:31:23Z | who=jimmy | kind=text
+呃，你的建议怎么跟那边那个 feed 信息流说的那几点都很不一样呢？你这个，以及那个换新讨论串，我是不同意的。呃，感觉你这四点你都展开说一下吧。哎呀，尤其说一下能省多少。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Pze6vqS8d2qH2Ck4TESUGd | t=2026-12-15T01:36:31Z | who=jimmy | kind=text
+不啊，感觉很不一样啊！那个飞的信息流他做的那些措施，为什么你不说你要做呢？你这四个步骤感觉还是保持着很重啊。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RtsEt8yPXcZotLp1syvR8v | t=2026-12-15T01:38:31Z | who=jimmy | kind=text
+哎呀，六小时那个事情我都没同意你改变，你先弄回去。这个你这个改变，你你撤撤回你这个改变，先保持回去那个六每每天六小时。呃，然后的话，哎呀，我感觉你跟那个飞的信息流的措施还是很大不一样。你这个是因为你是电脑端，它是云端，是这个原因吗？对吧？那个飞的信息流它提了好像有六个措施还是多少？假设你一模一样做呢？你现在提的这，哎呀四五个，我还是觉得你没有改变的，没有变化，你还是，我还我看了，我阅读了看了还是不满意，我感觉还是。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62R3vEhuNrYnFwsde2YVkDS | t=2026-12-15T01:41:22Z | who=jimmy | kind=text
+那看来好像你目前也没有很需要用量嘛。可以这么理解吗？我还是没太懂你说的那个换新绘画那个意味着什么，我没太懂这个你这个东西它是个啥意思？以及你说的那个第二第二点，我感觉也没有什么很大的一个呃优化空间。然后，我感觉现在的你好像没有很烧用量了，是可以这么理这么理解吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6U3bEi5bGP3gontT1jZjwNG | t=2026-12-15T01:42:31Z | who=jimmy | kind=text
+啊，你这个办法你怎么不模仿那个飞的信息流呢？就谈论第一点那个四十七万降到几万的那个事情，然后你谈论第三点那个原画档案那个事情再谈论一下。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NhKN1Ug4u54iwcYYNLZnM2 | t=2026-12-15T01:45:31Z | who=jimmy | kind=text
+假设你不做的话，我你形容一下你有多么的少用量？我感觉四十七万降到几几万的话，呃，我不知道一个正常日常的开发意味着什么。然后这个第三点这个事情如果做了做了的话，又意味着日常开发是。呃，是是是是怎样的一种省？省的怎么样？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UExMGZbN8TwAkAPJxu1agt | t=2026-12-15T01:46:21Z | who=jimmy | kind=text
+呃，这些呃数字我也不知道意味着什么，什么两亿了、五千万了。呃，既然你是专业的，你你你告诉我一下这个意味着什么的，我我衡量一下要不要动这两个动作。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6M4Xchy1KuowK7KELuRvf9P | t=2026-12-15T01:47:07Z | who=jimmy | kind=text
+我主要是不知道你这个到时候就是，呃，你，因为你好像看上去是一个提取的动作，是吧？提取给另一个去干活，我不知道这个，呃，呃，有损失真的一个程度有多大。我都说了，你以专业的眼光，你来衡量一下性价比啊之类的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PhghHzyjSfKBnTTc1USDb1 | t=2026-12-15T01:48:03Z | who=jimmy | kind=text
+那么，OK，这个第一点、第三点都去做。然后你说那个第二点是那个少走步，呃，不开浏览器，那个你也做。OK，这三个事情你去做，呃，施工动手。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TURukHSDFanfUao1hu2jqy | t=2026-12-15T01:51:00Z | who=jimmy | kind=text
+呃，另外的话，你同时另外做一个事情，就是你看一下，之前不是在全量拉那个 Reddit 那个帖子吗？你当时说你搞去云端要拉一整天，然后看看现在拉完了没有。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PWSsc3eakeUMkcdLX86qWW | t=2026-12-15T01:53:33Z | who=jimmy | kind=text
+嗯，那你也设置一下监督他吧，你随时去看一下他。我也不知道他是一个，不只是说这个每六个小时，我只是说这算是一个呃呃引起我呃警觉的事情，就是你。自己既然是你更了解他的，你自己研究一下他，你觉得适合要每过多久看一眼他，你就自己去自己看着办，对吧？不能等着等着浪费我的时间呢，这个。这次就浪费了时间，你。你以为他在跑，结果你还没去看，从中途从来没有去看一下他。等他跑完了，你就不用去看了。等他拉完了，你就可以取消自动监督他的事情。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Pfig99KmY3Aq5Gsg6PSgs5 | t=2026-12-15T01:57:35Z | who=jimmy | kind=text
+刚才你说你那个三件审额度的事情，你现在施工做完了没有？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64p11jTi2QdfQ4xCpuLi5bV | t=2026-12-15T01:58:15Z | who=jimmy | kind=text
+那个你说 AI 额度的事情，我好奇，你给我介绍一下那个烧钱的事情吧。我还没个概念，就是说各方面通道也好，什么烧的百分比也好，各方面都介绍一下。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6U4vPCsZFrPLeXbsPpomTJX | t=2026-12-15T01:59:58Z | who=jimmy | kind=text
+呃，怎么少了二十块钱呢？我们那个就是因为你自己的测试是因为你自己的测试烧的慢。那个网站上的烧二十块钱，我太震惊了。我印象中他那个很便宜来着。你怎么用的是 Cloud 呀？我记得你不是那个对话聊天是那个 Gemini 来来着。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TCnXUiSpNS4Gv9YCS6inwK | t=2026-12-15T02:01:57Z | who=jimmy | kind=text
+当初为什么你要选 Cloud 呢？我都不知道你选了 Cloud。我印象中我在跟你合作开发的时候，你提到的都是 Gemini 来着。你另外呃，就是算是搞出一个长期关注这个事情的东西吧，因为我害怕，还是怕你开发着开发着用了呃很贵的那个 AI，因为我经常可能会教你开发 AI 的事情。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6A6A9w6RBjfXNU7ci4be9mM | t=2026-12-15T02:04:31Z | who=jimmy | kind=text
+OK，这个事情我同意了，这个事情搞完了。然后除了这个 AI 额度，我记得你之前还有提醒过我什么东西来着？反正也是那个，就最近一两天之内吧，你好像有通知过我什么事情叫我去关注一下做一下来着。我我印象中还是有一两件事情没有解决，没有收尾。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VnKFxZtf7TKcDcdeMSACwJ | t=2026-12-15T02:07:07Z | who=jimmy | kind=text
+呃，这两个你都去充十美元。呃，你可以控制我电脑浏览器。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64kWZp44Vq54Jpj14AwE7c5 | t=2026-12-15T02:10:20Z | who=jimmy | kind=text
+呃，我要搜的那个要付，你付吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WPRSnqydcRwonq48oUT6xr | t=2026-12-15T11:04:50Z | who=jimmy | kind=text
+全量拉reddit帖子的事情进行得怎么样了
