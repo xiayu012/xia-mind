@@ -976,3 +976,17 @@ w 空的
 打包这个动作，请你介绍一下，我不知道有什么坏处没有。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6L4C4cAkHMeXLQVDCeJzPxd | t=2026-12-17T07:43:03Z | who=jimmy | kind=text
 全套介绍仔细建议
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CSz76hYqE9SfgUzn3qJmm8 | t=2026-12-17T08:31:41Z | who=jimmy | kind=text
+同时走两个路子。 用户请求得多了就走现在这个。  平时默认走spicyapi。  你控制我电脑浏览器去搞到手这个api然后部署。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LseGtAZzEkZnoAKFZgRaGc | t=2026-12-17T08:34:50Z | who=jimmy | kind=text
+它其实是普通内容。  以前你搞得三个限制 在场记板 被我搞成两个。 现在你改回三个限制。 且 场记板生成的可以流入公共池。 点开生成完毕的圆圈 一边浏览 一遍提供 下载按钮和发布按钮和关闭浏览按钮
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Wp9NR8kazmrLn774ymvVmy | t=2026-12-17T08:35:53Z | who=jimmy | kind=text
+前几天。我叫你施工 本来你打算四五个步骤 然后因为卡在场记板 只施工了两个步骤 你看看聊天记录 然后现在顺便完成那时候剩下的步骤
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6K3Q3JmhrFBcLZeg6mQ3pve | t=2026-12-17T08:38:24Z | who=jimmy | kind=text
+spicyapi生成非色情的内容也表现很好且部署方便。 我看中的是其非色情方面的能力优越。 我们场记板都限制提示词了。 用户就没法触发色情内容。 只要你全面 全程 限制色情请求。 就不会发送到spicyapi
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NzazMdNUidWb7oxrZk5nop | t=2026-12-17T08:41:12Z | who=jimmy | kind=text
+我们不是主要生产色情内容的公司就没问题。 很多平台上难免有用户发违规的。 都能解决。 我们模仿大平台。 比如 举报按键等。  政府法律也从来不要求零违规。 我有强大法律团队去处理。 你考虑的偶发 其实对于我公司不要紧
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63sZAUBTSUsve14kfwYM9go | t=2026-12-17T10:25:45Z | who=jimmy | kind=text
+话说以后很多用户。 我显卡运转。 对比api出图。 由于我批量。 我能赚百分之多少差价。 毛利率
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SvGRGVA9vKsM1JgT8wnP6y | t=2026-12-17T10:47:33Z | who=jimmy | kind=text
+理想情况。 净利率。 我热门极度
