@@ -1326,3 +1326,33 @@ luna阅读会不会更便宜。 比 minj
 帖10（停车位互换 CA），评语处：「同意」
 
 帖5 没有评论。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT618i5suRTPqvz1gNUKZ6Uqt | t=2026-12-16T20:44:07Z | who=jimmy | kind=text
+做搜索 但是是把右下角ask机器人搬过去 且看着像让人想点击搜索。  二我不读 语气不用太在意。 我们之前合作。 已经我也已经写过email。 以及idr adr 的email。 你参考已有的。     三你只烧了五小时内不到百分之十的用量。难道你计算不出大概吗。 我已经说了我一百块钱每个月的套餐。 你是sonnect低思考强度。       你接着一直下去
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JuhenPXLebP2Gkvp8nzxiK | t=2026-12-16T21:03:04Z | who=jimmy | kind=text
+我充好了。 现在剩二十五块钱在vercel
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MQZjSJcvCtwiepj2nhncjU | t=2026-12-16T21:26:49Z | who=jimmy | kind=text
+话说刚刚你说的全量浅读 luna。  是啥打算来着。   然后再发你那四个步骤
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ERyu9a6bmeSaW3qQh7Qd1q | t=2026-12-16T22:02:38Z | who=jimmy | kind=text
+管理公司不可能杠杆弱。 业主逼迫董事会就能逼迫管理公司。 肯定有的是办法。 你多网络搜索。  业主肯定是权力最大的
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67Ny6Qf8XC9Kw7V9ircAsPX | t=2026-12-16T22:04:16Z | who=jimmy | kind=text
+一直接动手 二不要 三不要 四都做 随便你哪个先
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FNydG3srSkaJyqw8ftMoHE | t=2026-12-17T01:12:48Z | who=jimmy | kind=text
+好久没回我了。 还在做吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QqCLGaVi3xKCywGAPx6Wgs | t=2026-12-17T01:15:02Z | who=jimmy | kind=text
+呃，这个你没有必要专门给我发个消息啊！我都说了，你一直做下去，直到你觉得有必要找我。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ScLTcXTuoNaNToyfidZwuY | t=2026-12-17T01:44:08Z | who=jimmy | kind=text
+呃，好像运转的有点久，为什么很久呢？大部分时间都在干嘛？现在在干嘛？我之所以问这一句，也只是说，我怕你可能运转失败了，也没发现。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63oLRZWhz6S9Kvn4KytcBdW | t=2026-12-17T02:12:31Z | who=jimmy | kind=text
+还在进行吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64JEjZxMFWv3JDj1uSBBcfG | t=2026-12-17T02:13:51Z | who=jimmy | kind=text
+保险要求 那个 跟我讲讲 也许我能思考出商业业务
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VNTav5KzajD4AZ7JN71oRh | t=2026-12-17T02:16:43Z | who=jimmy | kind=text
+他们是已经有保险但搞不懂吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Fv6LTNQwQBtW654DV6uSQH | t=2026-12-17T02:17:14Z | who=jimmy | kind=text
+可为什么到网上问自己的保险
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62yJk3VWYjjcsppkzVabn9c | t=2026-12-17T02:18:11Z | who=jimmy | kind=text
+方向不对。        真的没有保单吗 还要逼 交出
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61iVtWLXDoweasLeGRcV2T8 | t=2026-12-17T02:19:37Z | who=jimmy | kind=text
+先只给帖子打标签。  以后我再开发保险的事情。     你继续搞这个 没有在跑，我又停了：PR 376（马萨诸塞公寓管理公司记录）合并后这一轮结束，我自己不会在两次叫醒之间继续运转，所以你每次问我都是在叫醒我。已经没有后台任务。这一点我之前没跟你说清楚，抱歉。
+
+停在这里的原因：下一批工作性质变了。保险要求约 560 帖多是咨询，没找到明确杠杆；科罗拉多官网只有整本 PDF 读不了；其余是逐州补原文，量大。我现在继续做保险这一项，先从帖子里找出业主真正想办成的几件事，再决定做什么。
