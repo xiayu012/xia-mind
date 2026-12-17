@@ -1356,3 +1356,41 @@ luna阅读会不会更便宜。 比 minj
 先只给帖子打标签。  以后我再开发保险的事情。     你继续搞这个 没有在跑，我又停了：PR 376（马萨诸塞公寓管理公司记录）合并后这一轮结束，我自己不会在两次叫醒之间继续运转，所以你每次问我都是在叫醒我。已经没有后台任务。这一点我之前没跟你说清楚，抱歉。
 
 停在这里的原因：下一批工作性质变了。保险要求约 560 帖多是咨询，没找到明确杠杆；科罗拉多官网只有整本 PDF 读不了；其余是逐州补原文，量大。我现在继续做保险这一项，先从帖子里找出业主真正想办成的几件事，再决定做什么。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JoxXC14P3XD185aXGn9Xj4 | t=2026-12-17T02:47:11Z | who=jimmy | kind=text
+还在做吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68C1KkoaZmb2BE1byDm2RDp | t=2026-12-17T02:48:09Z | who=jimmy | kind=text
+继续
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QpekLaQkRb7Va8Ct4apbMr | t=2026-12-17T02:53:50Z | who=jimmy | kind=text
+在做吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HTPfA6aUgL5KSrGhPL61xt | t=2026-12-17T03:00:56Z | who=jimmy | kind=text
+意思是能做的做完了吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ESAPKHs2Ue98kzVcrtKTT6 | t=2026-12-17T03:01:43Z | who=jimmy | kind=text
+你提到的都不做
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PjBmxv7GSXaS1qXvdwjeSB | t=2026-12-17T03:02:20Z | who=jimmy | kind=text
+我不给新方向。 你回顾你之前有步骤计划。 你知道你没弄完
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69ErLuLBEC9SmJu9EkqiBwT | t=2026-12-17T04:11:52Z | who=jimmy | kind=text
+要。   呃，另外，请问你怎么会测不了呢？之前你都能测啊，肯定多的是办法去测试啊，你肯定有办法测试的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NBuqPXwSCyveXY7xJ3CP3y | t=2026-12-17T04:42:47Z | who=jimmy | kind=text
+呃，我不想要真人去测试，然后你继续做下去，继续你的下一步。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XPNa6hNYyJV4kbHjZNkmHz | t=2026-12-17T04:54:34Z | who=jimmy | kind=text
+啊，在做吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6V6vwUiHuPwxgJYHRL9vVYb | t=2026-12-17T04:56:12Z | who=jimmy | kind=text
+呃，另外，请问这个这里把人带去自由写信的这个 AI 能够做到问答吗？就是无论是一种文字也好，文字聊天也好，还是一个语音对话也好，whatever，就是说这个 AI 索取最小必要的信息。向用户询问信息之后，我们就走我们的业务功能，走代码流程。这样一来，我们就做到了那个代码结合 AI。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62wF8KHdBJsRPQuyJ7sJTx8 | t=2026-12-17T06:48:01Z | who=jimmy | kind=text
+你说的那五千七百个帖子大概长什么样呢？说不定我们还是可以做一点辅助作用的。嗯，跟我介绍一下。当然，如果纯工具的话，我还是不愿做的。稍微涉及点那个协调、协作的都行。就是说，一个人给另一个人发消息，类似这样的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6J1qneHHzEXSFmwhv7aW3t8 | t=2026-12-17T06:49:37Z | who=jimmy | kind=text
+不要这样分。  从 语义向量 事儿是啥样的
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67wnojvPLUk2svx3xcJY2PG | t=2026-12-17T06:51:16Z | who=jimmy | kind=text
+这么看我们不是能起作用吗？刚刚你咋说涉及律师不想掺和。  你当时的思考出啥问题了。 我可依赖你思考拿去继续碾呢
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64crRP4X37rGVdDgFqLgTqM | t=2026-12-17T06:58:53Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KtgRQCb2mUTVz1uYC2iYG5 | t=2026-12-17T07:10:07Z | who=jimmy | kind=text
+执行。  我不知道咋部署。 查你聊天记录自己
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64D7NCLaPv7T8xTSbu3h54y | t=2026-12-17T07:14:05Z | who=jimmy | kind=text
+你忘了之前你用过很多测试邮箱。 搜聊天记录。以后也自己搜自己聊天记录
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64mVFMTVXwtHtKRmbcngpwS | t=2026-12-17T07:26:51Z | who=jimmy | kind=text
+继续下一步
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66Y32zC4ewyk19znkdwysRS | t=2026-12-17T07:42:12Z | who=jimmy | kind=text
+一直继续下一步
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT621gXHmVHiJkBZfZ6JBTQvs | t=2026-12-17T08:21:10Z | who=jimmy | kind=text
+还在做吗。 停了吗你
