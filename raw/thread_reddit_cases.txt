@@ -1500,3 +1500,39 @@ app/free-letter-preview.tsx 请你介绍这个是不是太水了。
 继续
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61h6C4tjaqHkMCHFG2m4Bfi | t=2026-12-18T08:05:12Z | who=jimmy | kind=text
 继续。我同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PeFi6eVvVJQZm6CW7HuVnm | t=2026-12-18T10:54:11Z | who=jimmy | kind=text
+一 要 二等
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64xXinyEdC94im8yo4TLrKc | t=2026-12-18T11:20:27Z | who=jimmy | kind=text
+代码规则的办法撤销掉。 你跟我互相讨论咋办。 我觉得 用 询问 聊天的方式解决。 就好像 客服 等人工 会出于严谨去二次询问验证。 你网上搜 各种工作人员的经验智慧。 从中你寻找灵感。  比如各种乙方工作岗位
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XNZtJRove2bYX9i2wLwiEM | t=2026-12-18T11:28:20Z | who=jimmy | kind=text
+用户劳动是指用户亲自做事。 我举个例子向你说明什么叫做用户劳动。比如说，一个人去餐馆，服务员问他要不要辣椒，要几分熟。但是如果服务员问他这个牛排要用多少摄氏度的温度加热多少分钟，这就是劳动了。请你这个写进你的产品经理的大脑，来判断用户劳动。一个人很愿意回答自己的。倾向、喜好、信息，但是人的心理学会知道什么事情是属于自己做的，什么事情是不属于自己做的。在 HOA 呢，业主的普遍心理就是。早就花了钱，买了房子，拥有了房子，那么早就天然的享有这个居住的权益。所以业主才会讨厌去参与，啊，做这些本来就。自己的居住权益本来就应该被履行的事情，结果还要自己来做，这就好像自己走进了餐厅，本来就花了钱买一顿饭，结果还要自己来做饭。OK，你就按这样的思想，呃，写进这个我这个举例写进产品经理大脑，作为长期的项目记忆。以此来区分用户什么是劳动，什么是被询问。这个面临的状况，再打个比方，就好像我去，我们去跟别人聊天。我们问别人喜欢看什么电影，喜欢吃什么样的美食，也是在询问别人。别人被询问出信息，也并不觉得是一个在在做一个叫做说话的劳动。大家的心里不会这样想。心理学的事情，这是角度。     嗯，不要做那个，固定死板的要求复述，呃，就是还是要跟人一样很聪明。听不懂的地方，再有疑虑的地方，再去要求对方复述。啊，抓住细节去问啊，你刚才举的那三个例子，那三个岗位，我觉得是调对了。那你现在换些别的模型吧，试一下。luna haiku先看看效果
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68D7PKjBpNJVb7xWqBhVpyg | t=2026-12-18T11:43:53Z | who=jimmy | kind=text
+要。然后统计 一个用户 对话下来多少钱 从开始到对话结束
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NzrgUwww9wrw2MQ6513EVK | t=2026-12-18T11:58:53Z | who=jimmy | kind=text
+要。 整个都换啊。咋还分工换
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67GZgucfpv9Nk1bfub8aWw4 | t=2026-12-18T12:06:56Z | who=jimmy | kind=text
+haiku你已经测试过多少个帖子了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TjZWkV9DFmoN2qQwiyNj1P | t=2026-12-18T12:07:22Z | who=jimmy | kind=text
+然后发我看看你给搜索框ai写的提示词
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WxRii53ChTp43PbabmboNb | t=2026-12-18T12:09:49Z | who=jimmy | kind=text
+请问。用户长期开发。 技术代码咋优雅扩张。 你这现在写死了啊。 以后功能越来越多
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UmgjjzVk71fEG2FqBx1M6G | t=2026-12-18T12:11:37Z | who=jimmy | kind=text
+同意。但是先回答我。 以后长期开发功能的时候。 能做到自动把新功能添加吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61AGseDcZUk4Vg8DrR2aDtQ | t=2026-12-18T12:14:35Z | who=jimmy | kind=text
+代码级。 比如让平时开发新功能就是在往 list里在自动增加。  然后这个本来就是名单 变量 是那个list。 list里是名字索引。  这样就死代码至少能发现问题
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AmtZw4iAjd2zuYd8fFi9px | t=2026-12-18T12:21:37Z | who=jimmy | kind=text
+然后继续做 我点赞的这个消息
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KWdTZsqFxhtR8eyCnPo8GX | t=2026-12-18T13:33:08Z | who=jimmy | kind=text
+你说的 bug 页面是什么意思？是 bug 功能的意思吗？然后的话，你碰到的那些困难，你是不是思路错了？我都说了是底层的模型的逻辑，先呃互相聊，然后再导航去那个点，就相当于自动点击了那个功能代码，然后再开始慢慢做。当然，你也可以那个把功能代码里面的一些东西都删除掉，或者说跳过掉，因为聊天的时候，搜索框 AI 聊天的时候已经把信息聊出来了，你就可以自动的替用户做选择。这个随便你怎么做到，你也许脚本级的自动的点击了选择，也许改动代码，这个。只要用户的体验都差不多，也就无所谓。啊，即使用户的视觉感觉还要等待这个脚本的一个快速的自动点击，也就等待吧。就是你看你怎么，就是操作方便就行，倒不用追求一个啊什么样的效果，而导致那个而写很多的代码，因为代码写的越多，那个。呃，越是呃写出的 bug 越多，呃，你现在就是啊，四两拨千斤的做到呃这样的思路做到。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N5SyNz2gqJZvg1pUerpq79 | t=2026-12-18T13:34:34Z | who=jimmy | kind=text
+加
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68UaZTNA1jtdjpHjRZriYKc | t=2026-12-18T13:41:54Z | who=jimmy | kind=text
+继续
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65KdeJ1NCbvDBE82FLx4ifi | t=2026-12-18T13:42:53Z | who=jimmy | kind=text
+而且这还提醒了一个问题，就是以后开发新功能，这个搜索框 AI，对吧？也得要去适配呀，代码机的适配呀。呃，总不能以后到时候再去回想起来吧？哎呀，那你看看这个长期开发这个事情，呃，如何应对？对吧？是不是引发了思考？你这次发现这个，之后你才现在是在写代码，那以后怎么解决这个发现这个动作呢？对吧？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QU8x94yPn6bMWJtKQa7vNL | t=2026-12-18T13:49:34Z | who=jimmy | kind=text
+有没有更加优雅、折中的办法呢？代码机做到，你这个好像，哎呀，太过分了，对吧？就像一个过分的一个管理者，就只是说一个不要、不准、不允许，你这太过分了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6K2QdYdDEL9Nsbc4jmCBa9Z | t=2026-12-18T13:52:42Z | who=jimmy | kind=text
+你说的第一层和第二层，你描述的不够具体，不够足够的底层。啊，我我打个比方，这就好比新新拿到了一件衣服，要穿要有一个穿上的动作，然后再要有一个检查合身的动，是否合身的动作，检查是否合身，就是身上的每一处都去看一看，检查一下。哦，这是我说的代码机的，所以你说的第一层和第二层，我不知道你是具体是怎么做的。就好像刚才你发现的布上的八个那个呃事情，你刚才呃刚好看到的时候，对吧？既然你能够看到，那你设置一下啊，试图设置一下这个看到的动作，而且。我虽然也知道这个很难做到很很好，因为不同的新的功能它就是大不一样的。啊，虽然很难，但你还是请你试图做到。如果发现你实在做不到，你再想一个兜底的办法，哪怕是用上了刚才那种很过分的管理者的那种办法，但是你也混合结合起来，一起用上啊好办法跟那个啊。呃，蛮横的管理者的办法也，呃，也可以考虑。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT661BoTGwLEDoJbAHGUskcjW | t=2026-12-18T14:15:40Z | who=jimmy | kind=text
+要
