@@ -1100,3 +1100,41 @@ spicyapi生成非色情的内容也表现很好且部署方便。 我看中的�
 我记得我是有的，呃，难道没有登录台吗？这个账号我是有的。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Rz27bynb3LPQejbiqb1Cw6 | t=2026-12-18T14:17:41Z | who=jimmy | kind=text
 呃，另外，请问你打算选择哪个显卡？刚才的刚才我们有讨论过性价比，呃，启动的时间，然后那个价钱，呃，当时我思考不出来性价，呃，性价比曲线最好的、最合适的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67Wn5b8gyfDtBYspcFMEa6X | t=2026-12-18T15:50:59Z | who=jimmy | kind=text
+好了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FYX575tAbxa8X1NUD67gsa | t=2026-12-18T15:53:15Z | who=jimmy | kind=text
+好了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VqUtagJ8G9xpZGRtPq3EDD | t=2026-12-18T16:23:33Z | who=jimmy | kind=text
+还在运转吗 多久了 预计花了多少钱了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65igJdBWLsg7UDvVsAX6gkP | t=2026-12-18T16:46:27Z | who=jimmy | kind=text
+继续
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G4jRMWzhhU8NY4HDQfC66v | t=2026-12-18T16:46:39Z | who=jimmy | kind=text
+继续
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69PViJ6ZVWFKKjKAtNCE67s | t=2026-12-18T16:56:32Z | who=jimmy | kind=text
+为什么要等下午四点呢？以及刚才你尝试启动了两次，那就不算是冷启动了吧？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69DQdWVas9mjTrDGV4p4SYh | t=2026-12-18T16:58:14Z | who=jimmy | kind=text
+呃，电脑端使用那个 Fable 大模型就可以了。现在已经，我只要切换了那个 Fable，我就可以，呃，不用，就怕那个用量限制啊。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6D5NLvATWLfzXNaztsdewEs | t=2026-12-18T16:59:02Z | who=jimmy | kind=text
+你真的能够做到命令电脑端绘画用菲博模型吗？因为理论上用量达到了限制，你给电脑端发任何消息，它都原理上、理论上它得要用某个东西去处理你的消息啊，这不就死循环了？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61VMdgVvvGHxaaZ2GcLh2CA | t=2026-12-18T17:00:14Z | who=jimmy | kind=text
+我根本不知道那个绘画叫什么呀，我从没见过。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66gzRyyXQTjmCCkhgaVDUfM | t=2026-12-18T17:17:22Z | who=jimmy | kind=text
+情况怎么样了？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UvW3xDs6X783w2dLfQr4rV | t=2026-12-18T17:17:39Z | who=jimmy | kind=text
+接上
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BLR5agXtYnWyop1de4apXy | t=2026-12-18T17:19:57Z | who=jimmy | kind=text
+你说的“刚有人用过”是什么意思？就是陌生人是吗？你说的出图用小模型是什么意思？我怎么不知道出图还要用一个模型呢？这么靠随机的吗？那如果真的分到了一台什么都没放过的机器，会是怎样的呢？那你有没有办法，有可能去寻找、挑选机器呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WKcQeAFuiX6nS5Xc6r14S9 | t=2026-12-18T17:21:52Z | who=jimmy | kind=text
+你翻一下聊天记录，我以前有问过你，我那个精细的工作流所需要插入的提示词，然后你当时的说了好多个，好像是说了好多个节点可以放很多个提示词，你当时说的挺花里胡哨的。然后你现在不要进去看那个商业机密，就是只看那个节点。你不要进去阅读那个提示词的内容啊，啊，就是告诉我那些节点的开关，然后节点自己自身的名称，这个是可以看的。工作流节点自己的一个节点本身是可以看的，这是提示提示词内容不要去看。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6F2jNxY7iB5VDEj4CLLdJzY | t=2026-12-18T17:38:28Z | who=jimmy | kind=text
+呃，我还是很好奇，就是比如说用户他是在长期版发送了提示词，然后你的代码、你的项目，呃，有没有自动的给到那个工作流？因为你现在的意思好像是说，必须要填写两个提示词的节点才能够运转起来，是这个意思吗？你现在发的这么多的节点，我其实没有完全的去呃阅读理解，我只看到有很多开着的东西，哎呀，也不知道意味着什么。啊，你也知道，我最终只是关心这个用户，呃，他使用长期版，然后最终能不能跑通呢？这。工作流自己去运转呐之类的，不拉不拉的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63Y9PgJftCYQa6HydNtiFkq | t=2026-12-18T18:10:42Z | who=jimmy | kind=text
+好了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6URSMF1pKmQQfQeAX49rKkP | t=2026-12-18T18:37:32Z | who=jimmy | kind=text
+关机省钱。 测试图彻底删除。   大功告成。歇着
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Twq2HvFTg6k1LRwbEPSwJc | t=2026-12-18T18:38:16Z | who=jimmy | kind=text
+用户 场记板。会自动触发吗。 你最后收尾再看看有没有“连接处”代码要写的
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WfUwEP3wZyC71J4RAvg761 | t=2026-12-18T19:34:10Z | who=jimmy | kind=text
+用户 一个图片。过多久自动关机runpod
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BhYk4stnRYYrJb2XVCZQXD | t=2026-12-18T20:09:44Z | who=jimmy | kind=text
+话说现在走工作流的话，之前走的那个小模型是会，好像是自动有那个噪声，就是多生成三张图，一次性生成四张，好像是这个原理，对吧？那现在这个工作流的就是只是一对一的生成一张，对吧？不会有什么噪声的，然后去多生成，对吧？
