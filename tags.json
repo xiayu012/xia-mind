@@ -6491,10 +6491,6 @@
   "领域:产品",
   "类型:提问"
  ],
- "cmsg_01Lu5Bbti46jP7yfdi4aufT669xNiHY7AVFgnbDy8mCgveG": [
-  "领域:产品",
-  "类型:指令"
- ],
  "cmsg_01Lu5Bbti46jP7yfdi4aufT6DG1PPz1nHguev9uWYw7aeY": [
   "领域:产品",
   "类型:指令"
@@ -6557,6 +6553,10 @@
  ],
  "cmsg_01Lu5Bbti46jP7yfdi4aufT6UgVxBibxJaFyHS6fR1H39C": [
   "领域:技术架构",
+  "类型:指令"
+ ],
+ "cmsg_01Lu5Bbti46jP7yfdi4aufT69xNiHY7AVFgnbDy8mCgveG": [
+  "领域:产品",
   "类型:指令"
  ]
 }
