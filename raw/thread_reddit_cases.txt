@@ -1749,3 +1749,57 @@ cloud 分身这个动作我是同意的，但是我们还是要试一下，看�
 我的意思是说，既然你也做过，为什么还能够犯下这个错误？这一次没有做到。您说得对，一多搜就找到了。波多黎各公寓没人肯当董事时，任何业主都可以请求指派接管人，费用由全体业主出；关岛法官可以下令让会员自己召集会议。这两条已写进信里，特区和四个属地要账目记录的信也补上了法条，都已上线。
 
 还缺的是美属萨摩亚（网站拒绝访问），以及北马里亚纳、维尔京群岛的开会条款：那两处只读到公司股东的规定，适不适用业主协会没法确定，所以信里不写。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MAKBs6TnDQKc96vpfUR11i | t=2026-12-20T12:14:15Z | who=jimmy | kind=text
+呃，请问还在运转吗？我看你一个小时多啊都没有再回过消息了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT676kMHJbVFMkoE8PemZaXNs | t=2026-12-20T12:18:25Z | who=jimmy | kind=text
+意思是 已经“碾”得到极致了？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CDQL89RVSZ4ixgpM975Dfu | t=2026-12-20T12:51:17Z | who=jimmy | kind=text
+几周前，我看到我们业主协会的一家承包商正在筹备一个看起来规模不小的项目。我知道他们以前给我们的业主协会干过活，但这次看起来像是围绕某位董事会成员的单元展开的。我们业主协会正在用这家供应商做一个长期项目，但这次看起来和那个项目毫无关系，因为施工地点完全不同。我把这件事告诉了管理公司和我的另一半（他/她是董事会成员）。管理公司感谢我提醒他们，并说会就此事和董事会主席谈谈。之后的董事会会议上，我的另一半没听到任何相关消息，只是那位施工围绕其单元展开的董事会成员（也是董事会主席的亲密盟友）向我的另一半为供应商的事道了歉，并说供应商的做法不对。然而，会议期间无论是在闭门会议还是公开会议上，都没有讨论供应商的不当行为。现在我的另一半有的问题比答案还多。看起来这可能是某种回扣，现在却被掩盖起来了，而我们俩都不知道该怎么处理才不会招致报复。     To the Board of Directors and the manager
+
+I am writing about A contractor that has worked for the association appeared to be preparing a sizeable project around a board member's unit. The work appeared unrelated to the association's ongoing project with this vendor because the location was different. I do not know whether the board member has a financial interest in the vendor.
+I understand there may be a connection: The vendor's work appeared to be around a board member's unit, and the board member is a close ally of the board president. I do not know of any financial connection between them.
+I am not accusing anyone. I would like the association to be able to show owners that the process was clean.
+
+Please:
+1. Tell me in writing, by January 3, 2027, whether any director, officer, relative of either, or the management company or its affiliates has a financial interest in the company doing this work.
+2. Send me the contract and every bid or quote the association received for this work.
+3. Tell me who approved it, on what date, and where it is recorded in the minutes.
+4. Put it on the agenda of the next board meeting, with the contract attached.
+
+If I do not have these by January 3, 2027, I will send this letter to the other owners, since it is all owners' money, and ask that no further payment be approved until the board has discussed it at an open meeting.
+
+Please reply to this email.     嗯，这个我感觉虽然属于是比较好，但是也没有很好。我虽然也已经目前已经比较满意了，但是就是说，肯定应该还有做得更好的空间吧。就是说，一个是没有说明白，这个呃呃这样照做了之后会有什么好处？另一个就是感觉可以，肯定可以挖掘出更有用的办法，比如说把这个董事会给它开掉，就减少了这个包袱。那么我感觉这个 AI 还是没有做到像人一样聪明，去搞五减零的呃呃一种大局观的考虑，因为这些我们的功能，我们的工给用户提供的工具，呃都只是个选项而已，所以就只是一个可以被调用的选项选项。那么 AI 它自己可以作为自己一个很聪明的一个。就像人类大脑一样，去呃全局思考。那么就这个案例，我以上粘贴的案例来说，虽然我也没有去仔细的翻阅我们所具备的七十多个功能，但是我感觉肯定是还有空间去给出更好的办法的。呃，以上我提的这两个缺点，请你那个改进。然后的话，我也怕你只是往 AI 的一万多字的提示词里面去塞入一些词，我怕你只是塞入提示新的提示词的要求的话，呃，会效果不好，不太起效果。呃，当然也有可能你会告诉我，就是能够呃很好的起效果，那你也自己看着办。
+
+[附件：059a3421ba1d68ff43082998885254c90b8d35e5.png（file_019c84taFQyJ79C2B6MNcVck）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68iENpozzg58kZrKiHSACgH | t=2026-12-20T13:04:28Z | who=jimmy | kind=text
+请你呃仔细呃具体呃就是代码级别的介绍一下你这个开通，你就是做了个硬代码是吗？然后我在怀疑你，毕竟我们之前不是有那些步骤，什么这个第零步，然后仿片，然后模仿解一维模型，以此省钱，所以我要你仔细介绍一下你现在的在的改动，我怕有点影响以前的已经调好的。因为刚才我说了，我总体上还是比较满意的，只是要进步掉两个缺点，所以我很害怕你这个改动有点乱来。我看一下，你给我介绍一下。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62ZYDBdyGt757bfGip9j6St | t=2026-12-20T13:08:32Z | who=jimmy | kind=text
+我感觉这个思路也不太对，你先回撤吧，回撤这些改动，我们先互相文字探讨一下，探讨更多的呃路线。你先撤回吧，撤回再说。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HjMwnn2cv6TkSzikpysoEy | t=2026-12-20T13:14:03Z | who=jimmy | kind=text
+哎呀，我满意的回答我刚才的刚才说了那两个缺点，我都说了，我自己实在是懒得进项目查看七十多个功能，我也不知道 HOA 的领域能用上哪些招数。我的意思，在刚才很明确了，我截图的时候我就说那些招数感觉还是呃太过于中规中矩，也有点弱，也不是很那个。很尽可能的达到用户的一个呃要求目的。用户说想要呃不要被报复，那么我们尽可能的减少对方报复的能力。就是说，只要真正的深入的、透彻的了解用户的说的话，这就呃呃很足够了。因为一个 AI 是很聪明的，那么再用上我们的功能代码。我们的功能也是很很有手段、很牛逼的存在啊。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Y6NpwTUqAF7oxHbjgpXmQK | t=2026-12-20T13:18:16Z | who=jimmy | kind=text
+是
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6S1yhQg8BV6uFCp949oYcmJ | t=2026-12-20T13:24:17Z | who=jimmy | kind=text
+你的意思是 GPT 六点一 Store 也没有达到你的水平，是这个意思吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ge9mgBtbZZfaQazn3BDzc6 | t=2026-12-20T13:24:48Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MmXE1P1J2HK6jx8hnd8G4b | t=2026-12-20T13:25:52Z | who=jimmy | kind=text
+那看来你这样说是我们呃给的限制太多了呀，对吧？你当初就不该在提示词里面说只能用功能的那些东西。我老早就说过，我们是提供功能、提供工具给到 AI 去选择，放任 AI 使用自己那聪明的大脑。那你从你这次这个发给我的消息来看，你不就有灵感去挖掘这个，对吧？这个项目里的这个搜索框里的 AI，不就是面临这样的啊？就是原因才导致显得很。很弱啊，给出来的办法都很弱，很水。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CzveJDgiWUu2fwEzzkyFec | t=2026-12-20T13:28:11Z | who=jimmy | kind=text
+除了这些限制，再看看还有没有别的限制，然后你自己决定要不要撤销限制。那一万多的提示词，我没有很那个仔细深入的阅读理解。你现在重新审视。顺便，这个搜索框的项目 AI 还可以聊着聊着就触发那个自动开发，因为这个搜索框的 AI，我们说了要给它装载上那个网络搜索的能力，说不定根据这个具体的这个用户的 case，聊着聊着就搜索到了具体它的法条，然后再发现我们的功能代码没有呃呃具备这样的功能，然后就自动开发了。触发了自动开发。呃，然后你直接呃做完这些事情就测试，啊，直接花钱测试啊，这几美分我是不在乎的。就不用询问我了啊。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NWoePSNDwZQ1FjGzWZ7joU | t=2026-12-20T13:32:45Z | who=jimmy | kind=text
+那个触发了自动开发呢，就是呃，这个 AI 它也实话实说，就说自己正在开发，然后呃，开发好了也觉得各方面也考虑了一下，没什么问题，就呃当场立即给这个用户使用这个新鲜开发出来的热乎的呃功能。这个功能也许是新功能，也许是丰富了旧功能，这些都啊啊不用在意，就是啊就是自然而然的开发的呃就是就行了啊。然后呃这个 AI 它也呃就是自然而然的说自己正在开发啊啊需要等待大概多久就多久就这样子的一种正常的说话的。而不是，呃，一进入自动开发就呃结束了对话，就好像黑屏了一样，不要就不要那样搞，就是就跟人一样，所以你就，我猜你，呃，顺着这样的思路，我猜你真正要做的，你会想要做的事情是呃，接上这些呃自动开发的流程状态啊，接上这些上下文。连通这些信息啊，那么那个项目里的 AI 搜索框的 AI 自然而然的啊，就可以自然而然的对话了啊，该说什么就说什么了啊，说自己正在啊什么什么，然后啊用户自己想等就等，不想等用户退出了页面也是很 OK 的啊。啊，我们就不需要强求用户留在页面，也许他过了一小段时间又回到了这个页面。这方面就是说你这个，呃呃，就是审视一下、测试一下这样的一个能力要具备就行了。代码提供这个能力啊，所以给到这个项目 AI，其实对于这个项目 AI 的影响，呃，我们就是。啊，操作的越少越好啊！基本上，我猜你就是打算只给它接上那个自动开发的一个状态，里边呃进行的一个呃呃进进度啊！我猜你就是想这样搞。OK，就是这样一种呃呃优雅的、轻轻巧的四两拨千斤的办法。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6L4jBERnAviUShmxq9oihRc | t=2026-12-20T13:34:18Z | who=jimmy | kind=text
+然后的话，我不知道这个 AI 我们的呃项目的 AI 是否具备具备那个呃同时多线程异步处理的一个呃能力。毕竟一边开发，总不能搞得它就不能呃说话了吧？啊，对吧？还可以继续推荐一下别的功能，嗯，聊一聊别的事情。啊，做到一种异步的啊，触发这个自动开发。不只是说自动开发的事情，可能聊着聊着也有别的事情啊，可能聊呃同时聊多个功能啊之类的，不啦不啦啊，就是说要具备这样的呃呃能力，啊异步的能力啊多线程的能力啊，我们的项目 AI 啊多线程的思考啊啊，当然也不是说故意的一定要触发这样的能力就。就是说，呃，只要具备这个能力，放在那里就可以了啊。这个聪明的 AI，它的大脑自然会啊看着办啊啊。到时候当场具体的要不要使用这样的能力，他自己看着办啊，能够啊装上这个手和脚就行了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66prCkR6rEEjtb9NpAgDSP9 | t=2026-12-20T13:57:57Z | who=jimmy | kind=text
+那个自动触发开发，你说那个另一个模型呃审审阅过才能够 P 过上线，那个它那个审一下要呃多么的烧钱呢？毕竟烧的肯定是线上的 API key 啊，也不是你这个用量啊。呃，如果烧的是你这个用量就好了。哎呀。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DCt1xiG13CLDzYT4aTKEAF | t=2026-12-20T13:59:19Z | who=jimmy | kind=text
+呃，我的电脑会一直开着的，那就一直走你这条路吧，让你来亲自来写代码。啊，随时接单这个呃方法特别好。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FyQLrhZW3YXeV3cT7qASDy | t=2026-12-20T14:03:36Z | who=jimmy | kind=text
+实测：回扣案在网站上给出了四步走法，引了查到的加州董事查账条文；小事仍是两三句；得州止赎那个它发现“周五”正好是圣诞节，可能不是拍卖日；一个缺功能的请求成功触发了开发单。
+
+回扣案这次没提通知保险和罢免董事，每次回答不完全一样。          呃，以上这个确实我也不知道。刚刚才那个，呃，回扣案为例，呃，我也不知道我们要给出一个怎样的哪些呃招数办法才算是一个达到我的要求。我觉得我们就是尽力的、尽量的啊。所以说这个测试恐怕我们的确找不到办法去测试，去设置一个。水平的要求，我们干脆从我们技术出发，能够对上哪些东西，尽可能的想出一些很高深的办法。我们就好像整个地球上一个最强力的一个、最懂这个领域的一个人，你懂我意思吧？呃，因为这是一个商业模式的问题，我们必须要做到最强。这样一来，不论他是他这个。用户他去咨询这个领域的任何的一种呃人才，都还不如咨询我们。所以你刚才测试的那些，你说有时候没想到某些办法，这个嗯，就是说，既然你能够想到更多的很有效的办法，那说明你才是最牛逼的。意思吗？那么你就看看你是怎么牛逼的，甚至还可以找找办法，怎么找到比你更牛逼的一个呃强力的思考，呃，又广泛又深入，你懂我大概意思吗？你现在换上了 GPT 六点一 Sora，这个虽然有所提升，但是我想要最追求最强、最牛逼的效果。我们可以工程堆料啊，需要什么就堆什么。那么，请你呃用文字跟我探讨探讨。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT654FPG45KrUQaHEpsTchJ2A | t=2026-12-20T14:15:08Z | who=jimmy | kind=text
+你说的第一个办法和第二个办法不要使用，然后第三四五这些办法我是同意的，然后你再用上你自己的。你不是说你这个模型不是天生最强，只是你条件好嘛？你能够慢慢想，查资料，回头挑毛病。那么你也把你自己的呃能力也安装上去，手和脚安装上去。至于搜索框那个 AI 以及我们项目 AI，嗯，回答的多慢都行。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT615K49tNMq1aHaL97C9SyWz | t=2026-12-20T14:19:23Z | who=jimmy | kind=text
+呃，我怕你刚才说的只是对于你自己的一个举例子，我不是说我专门挑出来这几个点，我是说你至少先跟你自己一模一样，因为只有你自己能够回忆得起你自己啊当初的一个运转。
