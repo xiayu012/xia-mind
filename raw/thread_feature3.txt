@@ -1455,3 +1455,131 @@ OK，我已经搞完了，那好像没有什么要搞的事情了，对吧？是
 呃，先互相聊一下你要干嘛，然后你也可以询问我。我感觉你是列出了很多选项，没有一整套的东西，然后所以我们才需要互相讨论下去，搞出一个呃成品的方案，整套的。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NhxLPQCwb5sjvpdGdNjHd9 | t=2026-12-21T03:35:04Z | who=jimmy | kind=text
 哎，你的第一点、第二点我都同意，但是第三点我就不同意，因为有的人他是这个核心愿。我顺便给你介绍一下我们的项目好了。之前我虽然说是模仿抖音，但其实我只是算法上模仿抖音。我这个产品逻辑呢，它是点赞一下就是会记住这个他看中的一个作品的，算是制作方法，所以他的每一次点赞都是有价值的。这个你写进那个项目文件的项目介绍。呃，所以你说的那个第三点，你让他先刷着，这个是不行的，因为他万一点赞了，他就白点赞了。那个 Face ID 可以用，他只要用户同意的话，对吧？你弹出个要不要 Face ID，确定你是你，然后用户同意就开始做 Face ID 了。邮箱密码不要搞。啊，隐私说明第八点，这个随便你怎么做。第五点是可以做的，但是你注意措辞，啊，你把前因后果都说明白就行了。你要我定的两件，第一个找回的那个事情，我。同意。然后你说的第二点，第二点，你这是什么理由呢？他点赞的少，为什么就不让他找回他的账号呢？哦，你是说没有办法出题呀？那你也可以问别的东西啊。我刚才也只是举例。你问他这个手机型号，你问他这个所在的一个县，不拉不拉的，对吧？点赞少，为什么要区别对待？为什么要歧视呢？甚至你也可以问他浏览记录呀，他可能。有的刷到的图片看的比较久，你也可以拿来做密保问题。我几乎现在就要做收钱的功能，我只是没有设计好这个钱的一个流动。我本来是打算我只自己只收那个连接费，然后让用户之间去互相流动这个钱。你现在先跟我互相讨论着吧，先别急着动手。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GY1ooYkFpuQcdXw1M9hMVm | t=2026-12-21T12:30:09Z | who=jimmy | kind=text
+你要我干嘛呢？你怎么卡住卡着不干活了？你先运转你的呀，你把你能运转的都运转。我刚才叫你干嘛你就干嘛就是了。你碰到问题你就解决呀。我看到你弹出一个东西叫我登录cash APP，我感觉这肯定不对劲。你想干你自己的活吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6C5T42j4wuZfduFEekPsuZ3 | t=2026-12-21T13:04:19Z | who=jimmy | kind=text
+预演找到几处真会出问题的，电脑那边正在改：刷脸可能弹不出来（点了先去问服务器再弹，iPhone 可能不认）；切去 Cash App 再回来网页可能重开，钱到了没人收；付款等两三秒会让 iPhone 不肯弹"存储图像"；刚付完数字可能先变小又跳回去；Pimlico 只试过通不通，还没试过它肯不肯真垫钱。改完它自己先测，能不麻烦你的都不麻烦你。你先别试，等我叫你。     你动手。然后循环预演
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT637SCaBgKDqJ2EGP6oQBe4R | t=2026-12-21T13:11:56Z | who=jimmy | kind=text
+如果说最后无论如何都要 Coinbase 审查通过之后，整套东西才能跑得起来，那我肯定搞这个 PIMLICO 并不方便的，对吧？如果 Coinbase 可以搞那个网络 gas 费，然后也可以负责那个充值，那我肯定只用 Coinbase 啊，因为我们这是整套东西的上线啊
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QfMYqaqnHWhcZvGxh9WaCu | t=2026-12-21T13:13:56Z | who=jimmy | kind=text
+话说你干嘛选择 P O L Y G O N？你有没有想过美国用户？美国人大部分用什么呢？你的意思是说网络费是反正是我们自己一个人付支付，所以挑什么都行是吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KEmJ8zANBoAT4qDpyN2vfa | t=2026-12-21T13:21:40Z | who=jimmy | kind=text
+你可能没太懂我什么意思，我是说我们的时空本来就是要一整套的时空，你懂我意思吧？如果考一辈子审查没有通过，那么充值也就做不了，充值也做不了上线，那就很没有意义啊，都跑不通，对吧？那么还是只用 Coinbase 这一家比较的方便。啊，要保留cash APP 充值，毕竟还是有几千万的用户呢，用户数量还是对于我们只有好处没有坏处的。再增加一个按钮的支付方式，就是 Robinhood。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64Se8D2i8YfFWKWQkhhbnAL | t=2026-12-21T13:23:48Z | who=jimmy | kind=text
+啊，我现在就搞那个 P I M L I C O，我同意你说的，同时搞coinbase和 P I M L I C O。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69qE2DD4RGphszi2QKhn5AH | t=2026-12-21T13:24:58Z | who=jimmy | kind=text
+我已经充值了五块钱，给到了 P I M L I C O。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Jm1eLimHtSm2uE4i2SZAUc | t=2026-12-21T11:55:32Z | who=jimmy | kind=text
+pimlico.io 好了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65jGZzwSNiXovcqhgbn3B9a | t=2026-12-21T11:56:55Z | who=jimmy | kind=text
+你操作浏览器
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FTsYecHRUCUVmkgbNSeEB4 | t=2026-12-21T11:59:36Z | who=jimmy | kind=text
+我好了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68drCUXLbec3aK3A3hcJ6GN | t=2026-12-21T12:00:30Z | who=jimmy | kind=text
+为什么还是要考 Inbase 呢？当初需要考 Inbase 不是因为它支付那个网络 gas 费吗？现在不是已经用上了现在这个新的东西吗？然后代码也是用的 Coinbase 公开的代码仓库，那现在还有什么地方需要 Coinbase 呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QiCKec1dt9QsHCDVqNbWsa | t=2026-12-21T12:04:18Z | who=jimmy | kind=text
+呃，你就光凭思考把你把我叫去做实验，我感觉大概率会有哪些地方有问题。我觉得你先试着思考，提前思考出来，就省得我去费这个力气了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62Gns4LraWjZ1pfcpfeSDjS | t=2026-12-21T11:23:59Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AwDxiSrUY4upD8Ms77gaie | t=2026-12-21T11:35:05Z | who=jimmy | kind=text
+0x79f7dA1D7E0762F68E3A2F7C10dE9f45dD1271Ca
+
+This is a Polygon network address. Do not send USDC over any other network to this address or your funds may be lost.
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64u6uPEw6QA3pJNW7gQsFiF | t=2026-12-21T11:43:39Z | who=jimmy | kind=text
+我要买的时候就买不了了。你看看别人有没有这样的情况？哎，你做的操作跟我做的操作，你都知道。我们两个刚才做了什么？哎呀，
+
+[附件：1e5b1d576b254b106d072c63445789971b442b45.png（file_015NeZGrCcGoTQYSdRCmt75m）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61qgpeg8kShyuRTe17oAAF4 | t=2026-12-21T11:44:32Z | who=jimmy | kind=text
+我不睡觉，你接着施工
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NvYeTWq83GsFC9XxM4fAWR | t=2026-12-21T11:05:24Z | who=jimmy | kind=text
+我登录了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AwkVQuxczStkCLhaDyBaxk | t=2026-12-21T11:01:33Z | who=jimmy | kind=text
+我portal.cdp.coinbase.com 找不到入口。 你控制我电脑浏览器去弄。我进去点最后一下
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HidAJdEhGTubQUJ6g89pEk | t=2026-12-21T10:58:14Z | who=jimmy | kind=text
+同意。 增加一个信用卡按钮能吗。 好像买稳定币 确实无法退款就不能信用卡吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68abjkpUR5E3vYuwEDqBYxr | t=2026-12-21T10:53:05Z | who=jimmy | kind=text
+呃，Coinbase 还有那个 Cash APP，我们干脆一起同时都提供，不分大小，呃，同样的大小的按钮。然后你再搜索下还有没有别的呃方式。全都写上去按钮。  越流行的越写。  或者说重点应该变成我们把一些本来就流行的付款方式，比如Apple Pay Google pay bank off America，我们应该把按钮写成这个样子，然后再自动调转到对应的，也许叫做coninbase，也许叫做cash App
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69wA9JeYy1jNCLrEVRTieaZ | t=2026-12-21T10:50:56Z | who=jimmy | kind=text
+接近，但不是"假钱包"：他一发布，手机里自动有一个真的收款地址，别人下载的钱就是真的进这个地址。区别只是还没"锁"：它的钥匙暂时只在他浏览器里，没有被 Face ID 保护。他第二个动作（刷脸）就是把它锁进他自己的钱包，之后永远不丢。
+
+风险只在锁之前：他清了浏览器，里面的钱就取不出来了。所以我建议第一次赚钱时弹一句"刷脸收下"。一直不刷脸的人丢几毛钱，你能接受吗？    同意。 没想到竟然能行。  一开始的那个地址 难搞吗？基本上你说的这些都是我们网站平台全自动给他安排是吗？而且几乎无感。  不需要用户做什么动作。 直到最后用户决定收钱 自愿扫face id
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CkaitvBNT8Vy9Q5eBYJk2R | t=2026-12-21T10:49:13Z | who=jimmy | kind=text
+那个为什么你推荐是 Coinbase 而不是呃引导用户去用 Cash APP 拿美金现金去换成稳定币呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VwtZytUDmrpPCsqKgrahfd | t=2026-12-21T10:48:32Z | who=jimmy | kind=text
+好消息：电脑那边已用假钱试通了两件事。点下载真的不弹窗，刷一次脸后连点几次都不用再刷，两笔同时到账（创作者 $0.10、你 $0.10），超过额度扣不走一分。创作者没钱包也行：他一发布，手机里就悄悄备好一个收款地址，别人下载钱直接到那里，之后他刷脸才进自己钱包，公司不保管。
+
+要你定一个业务问题：刷脸之前，这个地址的钥匙只在他手机浏览器里。他清了浏览器，或 iPhone 的 Safari 七天没来过网站被自动清，那几毛钱就没人拿得到了。建议：他赚到第一个 $0.10 时弹一句"你赚了 $0.10，刷脸收下"，之后就不会丢。一直不刷脸的人丢那几毛钱，你能接受吗？能的话就这么做。      以上没阅读懂。 意思是自动有他自己的假钱包但是做第二个动作才能激活他自己的真钱包是吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GfrWj9arjYnfmZbGS48xhr | t=2026-12-21T10:46:56Z | who=jimmy | kind=text
+这个开学 APP 以及 Coinbase 也是挺多人使用的。另外，请你介绍是不是法律要求这个美金现金变成稳定币，就是可能要做某个呃动作呢？填写呃个人地址、什么个人信息之类的，是不是因为这个原理才要过一下 Coinbase？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61TDP9HtxuS9JjgrAScosUb | t=2026-12-21T10:45:56Z | who=jimmy | kind=text
+一个业务问题要你定：别人下载了某个创作者的图，可是他还没有钱包，那 $0.10 往哪放？公司不能替他保管。
+
+我的建议：他发布作品时请他刷一下脸，钱包就有了；他不肯刷也能发布，但他的图被下载时只收 $0.10 连接费，他不赚钱。这样可以吗？      这个事情我们多方面想一下吧，你看一下搜索一下有没有就是发送在空中暂存的一个地方，然后再通知这个创作者就说他创建一下钱包就能够领钱。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63WZpsfAMQQSJ1ufoBEC5Tc | t=2026-12-21T10:44:37Z | who=jimmy | kind=text
+为什么要注册开发者账户？你不是说它是一个公开的代码仓库吗？那你意思岂不是那个用户他使用起来还是要经过一下 Coinbase？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63bytisrTYzCax2HeuQooLs | t=2026-12-21T10:42:29Z | who=jimmy | kind=text
+你回顾一下聊天记录，我们转折到这个 Coinbase，之前是那个电脑开机，电脑开机之前就是那个转折点，然后我们讨论完了这个 Coinbase 的转账问题之后，其他的啊，其他的点都是我所同意的、确定的，就是你只要回顾聊天记录，你就知道我同意了哪些点。然后现在就是一整套的施工就可以开始了，直接开始吧。      有什么细节上做决定的稍有疑问就问我。 不要自作主张。 我随时在线商业 产品 业务问我。 技术代码别问我。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65mmnHZfqAh8tzig8X9qXWQ | t=2026-12-21T10:37:38Z | who=jimmy | kind=text
+呃，那个东西不要那么容易的看到。你放在右上角那三条杠里面，三条杠里面点进去，再放那个条款页。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EzNY6nsY7tWupDZL11xrhx | t=2026-12-21T10:29:14Z | who=jimmy | kind=text
+你翻一下聊天记录，以前你好像还还把那个已经做了，把个人简介里面放了一个，好像是条款之类的东西。反正你好像是放了一个什么东西，用来好像是类似免责还是说明的一个一段一一一句文字放在了哪里，我不太记得了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T4Gqb9UY4HZouzMSjPXQqQ | t=2026-12-21T10:28:27Z | who=jimmy | kind=text
+你怎么还是在提要求呢？我是说，天然的、天生的，不就是用户自己有自己的钱包、有自己的钥匙吗？你怎么还要在一个个人主页导出一个东西给他呢？为什么要做这个动作？不做的话，难道天然的不是他自己有自己的东钱包吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DJ9KfLBGd141hErxPtebC1 | t=2026-12-21T10:27:37Z | who=jimmy | kind=text
+啊，总之，你说钥匙的事情最终最终怎么办呢？然后的话，你为什么说我在收钱呢？我没有在收钱呢，我的手里没有经过呀。下载的下载东西的用户直接把钱给到了创作者，然后给了第二笔钱给了我，同时给了两笔钱。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Wv2HDkStkqqSsCRpZuCNVv | t=2026-12-21T10:23:31Z | who=jimmy | kind=text
+对呀，我总觉得还是担心那个法律风险。你稍微的搜索一下吧。不过想了一下，Coinbase 既然都公开代码了，应该还是能做的。所以确实也是处于呃啊不上不下的一种可能性。关于第一点，我有个问题，这个啊区块链技术、加密货币的技术，难道不是说天然天然的那个钱包在用户的自己的手里吗？怎么会很依赖那个网站呢？难道比特币诞生的时候也依赖网站吗？这个钥匙？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HjJG5gg4gRZ671dLJfY4R4 | t=2026-12-21T10:20:50Z | who=jimmy | kind=text
+那么这么一来的话，刚才你提到那个 P R I V Y 的时候，你说有三点那个呃坏处要担心的。那么现在我们相当于是自己用代码自己呃搞，我们自己在充当这个 P R I V Y，那这么一来有哪些坏坏处要考虑？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT636Lmkhgwi9LJXhWsWnRFTW | t=2026-12-21T10:16:25Z | who=jimmy | kind=text
+呃，我没太懂。你说那个 Coinbase 它公开的是代码仓库，还是公开的是他自己的一个产品服务？我不太懂。你都说公开这个词，你在说什么呀？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65nT6Bv841EXKUnLn2mLyCY | t=2026-12-21T10:15:31Z | who=jimmy | kind=text
+我开始太头疼，太烧脑了。我们不是从那个 P R I V Y 呃找别的选项吗？你现在的意思就是要我自己写代码是吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RghvNxcKtaSLDZVtKYEMcx | t=2026-12-21T10:11:09Z | who=jimmy | kind=text
+我不愿意做这个尝试。你先网络搜索，各方面都先比较的确定再去尝试。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61pNptWmWemEKsmbCeCVeBW | t=2026-12-21T10:10:53Z | who=jimmy | kind=text
+这个你确定？就是点击一下下载，不会弹出一个付款的页面是吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66QFgfocjwuMcYcAee65Lth | t=2026-12-21T10:04:55Z | who=jimmy | kind=text
+哎呀，还有没有更好的选择呢？我总觉得太贵了，他这个收费。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RkaBLz6RDn9EbcizFkeDQP | t=2026-12-21T10:03:48Z | who=jimmy | kind=text
+不是不是，我是问他有什么理由对我收费呢？比如说我给他拉了新用户，新用户，比如说他是一个银行卡 APP，我作为一个中间的介绍人，为什么为什么还要出钱呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BqLF24jJicTymdbdLYCMkP | t=2026-12-21T10:02:47Z | who=jimmy | kind=text
+呃，我虽然挺喜欢这个 P R I V Y 的，我还是想搞懂它为什么要计算用户数量的。这个节点来说，我应该在这里没有充当任何的节点了。然后的话，呃，用户数量越来越多的话，它要收费多少呢？超过五百的用户数量，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KeLPuZJNWvq9mbaXZ5sUzJ | t=2026-12-21T10:01:26Z | who=jimmy | kind=text
+呃，我也奇怪这个 P R I V Y 它为什么要在意我经手的用户数量呢？它明明是对那个用户自己负责的一个钱包呀。那个钥匙，呃，钥匙就放在用户的自己的手机里呀。你说的刷脸加密保存，它是呃有多么的一种呃不好的体验呢？它相对来说。那个转账啊，手续费了，网络出错了，按理来说，呃，区块链技术应该能天然的就很好的就解决了呀，为什么还跟传统银行一样要考虑这些呃出错？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63hcEmo34YhWVhqfo9WWGFM | t=2026-12-21T09:59:53Z | who=jimmy | kind=text
+那为什么既然不需要合规创建加密货币钱包，为什么还要用 P R I V Y，而不是我们自己做出一个呃代码为我们的用户创建？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64W252L5cSQWNtcQMV7ZaRf | t=2026-12-21T09:59:24Z | who=jimmy | kind=text
+我不介意它是哪一家旗下的，我只在乎这个方便程度。你的文字我虽然阅读了，但是我没个概念。啊，哎呀，我读阅阅读的，哎呀，阅读的不想理解。啊，你的文字实在是，哎呀，太绕了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N9hPH37NVA24GcWSQqmQMj | t=2026-12-21T09:58:10Z | who=jimmy | kind=text
+privy 呃，为什么选择这个呢？为什么不用 Coinbase 呢？呃，钱包这个东西，你是说法律已经要求要呃合规是吗？就是说不能够随随便便任何一个人就创建自己的加密货币钱包，是这个意思吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QPfMhiu9h4UrRyAt5q15a6 | t=2026-12-21T09:49:11Z | who=jimmy | kind=text
+做
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DdbPiNRD9zofBMk5JR94vf | t=2026-12-21T09:48:09Z | who=jimmy | kind=text
+啊，电脑已经开机了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MLLTkQfCR3BcVNoQ8M3UxU | t=2026-12-21T09:42:32Z | who=jimmy | kind=text
+你忘了你是纯云端的东西了。你做什么事情都是云端的，你又不需要用到我电脑。关于第十一点。 其实现在还没施工 识别图片。只能是先施工 全都能付费下载任何作品内容。  以后我再施工 识别露骨的作品内容
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ERkAy2dngRkLKU58GxdQQ6 | t=2026-12-21T09:40:40Z | who=jimmy | kind=text
+感觉你这个没有必要另外做这么个动作呀，一定是天然会有记录的呀。这十二第十二点又不要做，不要搞。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G8zpWZ9W4imgEHCZnS6HVs | t=2026-12-21T09:28:57Z | who=jimmy | kind=text
+呃，第九点和那个第十二点跟我谈论一下，我不记得我有说这些事情了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VerRVkQufa3be7hVfd6NM5 | t=2026-12-21T09:23:58Z | who=jimmy | kind=text
+啊，也不是这么古老的。算了，你干脆按照你刚才说的那个第一段、第二段、第三段、第四段，就是，哎，呃，谈论谈论吧。不对不对，你还是在网上翻一下，我有说过，呃，MVP 一整套这样的关键词，你来搜。我当时是说要你施工的话，我当时说出于优雅的考虑，我问你优雅的，然后跟你互相探讨，然后你好像是说了八个点还是几个点，就大概这样搜一下聊天记录，就是那一套的东西。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AT3XwGJTXAPstRcHWstp9U | t=2026-12-21T09:19:37Z | who=jimmy | kind=text
+不对不对，不止这个，是更古老的。啊，你再多往上翻一下聊天记录就能翻到了。不只是说收钱的事情。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67e5qfEQ7ngGregrf1W4ZGL | t=2026-12-21T09:18:46Z | who=jimmy | kind=text
+嗯，可以。然后结合我其他的一个呃安排交代，你往上翻，大概可能呃呃几十轮的聊天记录，我有一直我们一直都谈论过来了，就是刚才的刚才我们确定了大部分。然后后面才谈论小部分的事情，一直在探讨，反复的探讨。那么现在结合起来，你看一下这个啊，接下来的呃一整套的施工啊，你介绍一下。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Rpx8TeP7xJfEdKrbQjr9WY | t=2026-12-21T09:16:59Z | who=jimmy | kind=text
+那个手机邮箱的验证应该不是在我们网站上吧？对吧？他自己搞自己的钱包，对吧？我们顶多有 Face，用那个 Face ID 帮他注册一下钱包的私钥，仅此而已，对吧？怎么轻量化呢？呃，话说你为什么要求那个呃擦边的图那个创作者不收钱呢？明明那个银行、Stripe 之类的都没有在这里参与。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G7B2JnWtsXNe7wMvDmqrvt | t=2026-12-21T09:14:07Z | who=jimmy | kind=text
+哦，对，我忘记了，呃，有了加密货币就可以两条路线，用户用户给创作者，然后我再收个连接费，分成两笔交易，是这么理解对吧？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Jvo2X8kQEr6rVELdxYAdMT | t=2026-12-21T09:09:48Z | who=jimmy | kind=text
+啊，我变得又能够接受那个验证手机邮箱了。刚才你不是说那个加密货币的账户可以做别人提供的吗？P R Y V Y P R I V Y，就是你刚才说的那套，所以也没有很很重吧。我只是变得手里经过了钱，仅此而已。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EKD5kLWvz7JSzn7gTd2Put | t=2026-12-21T08:39:00Z | who=jimmy | kind=text
+那这个也不好。我想了一下，我干脆，我公司还是收钱，只是不再是那个创作者跟用户之间的直接的交易。我公司还是，呃，作为一个中间经手这个钱。呃，然后还是按呃纯纯加密货币，我们整个网站平台都还是加密货币那一套搞。啊，看看这意味着什么？我想的是呢，这个呃下载的人他呃就相当于在使用积分，然后呃创作者呢就相当于收到了积分，然后创作者可以把他的积分呃呃做一个提现的动作，但是门槛是要高于那个美金一块钱。啊，然后他无论如何都还是省一块钱在这里面的积分。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AyhbrReKoiP5AJAcx8draw | t=2026-12-21T08:32:48Z | who=jimmy | kind=text
+介绍reddit这套办法
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FC9dCxrMUdcWmdGqaiJaGw | t=2026-12-21T08:31:59Z | who=jimmy | kind=text
+reddit也和推特一样有自己的银行吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Wejpz1QbJZ1oSNhZrxrAur | t=2026-12-21T08:27:10Z | who=jimmy | kind=text
+有一个最重要的事情就是这个花钱能不能够，就好像我去外面的一个便利店，就是拿这个 NFC，就是我按两下扫个脸就直接花钱了。你说的那个，你说的那个手机邮箱，那个是绝对不能接受的。我为了这个事情，我可以舍弃其他所有的东西，就只为了这个，呃，Apple Pay、Google Pay，就是直接就是消费。

@@ -1,0 +1,15 @@
+#source=thread
+#title=在云端查全美法条
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N1DNs81DE5yNo1TVVkEvKV
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6E6cHjSxmF2e9iUwY8DFde4 | t=2026-12-21T09:17:06Z | who=jimmy | kind=decision
+[决策卡片] 云端环境里没有网关密钥,从 Vercel 项目里读出来用可以吗? → 选：读 Vercel 里的密钥来用
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RSoGiTTM9xtGM8bipED8gh | t=2026-12-21T09:22:50Z | who=jimmy | kind=decision
+[决策卡片] 自动安全检查拦了合并法条重跑结果(PR 817),要合并吗? → 选：合并 PR 817
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UcxttsTwFBF3HXQpnvVSC6 | t=2026-12-21T09:26:58Z | who=jimmy | kind=decision
+[决策卡片] 第三方网站整页的法条库,要不要建一个私有仓库来放? → 选：建私有仓库 willinglink-lawdb
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FJctBpPFYksRDQUDboC1k4 | t=2026-12-21T09:27:02Z | who=jimmy | kind=decision
+[决策卡片] 两类信补州(PR 818)合并吗?安全检查又拦了 → 选：合并 PR 818
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YSoLCkv5pggitoC37u7dGz | t=2026-12-21T09:46:50Z | who=jimmy | kind=decision
+[决策卡片] 法条库改成加密存放(PR 819),合并吗? → 选：合并 PR 819
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WbJhLeWaGJc1VukNJ4f6Yk | t=2026-12-21T10:10:31Z | who=jimmy | kind=decision
+[决策卡片] 给法条扫描加上花钱闸(PR 823),合并吗? → 选：合并 PR 823
