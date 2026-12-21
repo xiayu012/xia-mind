@@ -1583,3 +1583,5 @@ privy 呃，为什么选择这个呢？为什么不用 Coinbase 呢？呃，钱�
 reddit也和推特一样有自己的银行吗？
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Wejpz1QbJZ1oSNhZrxrAur | t=2026-12-21T08:27:10Z | who=jimmy | kind=text
 有一个最重要的事情就是这个花钱能不能够，就好像我去外面的一个便利店，就是拿这个 NFC，就是我按两下扫个脸就直接花钱了。你说的那个，你说的那个手机邮箱，那个是绝对不能接受的。我为了这个事情，我可以舍弃其他所有的东西，就只为了这个，呃，Apple Pay、Google Pay，就是直接就是消费。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6U5bhxu3iAX8QRpi9tpbKo9 | t=2026-12-21T15:51:17Z | who=jimmy | kind=text
+那个场记版那个就是不是那个呃输入提示词然后生成吗？就是那里不是有个语音转文字的按钮吗？就是那个按钮它，请你用上跟那个现在 Chat GPT 同款的语音转文字同样的，我不知道是叫呃 Real Time API 还是叫什么，你自己搜一下，反正就是跟现在这种。在线的 Chat GPT APP 同款的，或者说实在不行接近的也行。

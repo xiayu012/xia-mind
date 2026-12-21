@@ -2058,3 +2058,97 @@ OK，那你接着运转吧。我们转折过来之前，你还在搞那些事情
 好像没蓝屏
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MfCzG2d2RZYAzYgN1B1JHA | t=2026-12-21T08:55:38Z | who=jimmy | kind=text
 电脑蓝屏。 扛不住了。 估计开太多路了。云端思路想想。 从我电脑换过去
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64SdFpa6bAYsoKC4SwKCasF | t=2026-12-21T20:22:20Z | who=jimmy | kind=text
+同意。  另外的话，你不想跑个循环测试吗？你说的收尾就好像什么都没做呀。然后你说的那个第二点，接下来做导购的私话，我同意。你现在动手施工，施工吧。你说的点开始之后的事情，你施工吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HNJs126nXWBcGhvjjxpWf9 | t=2026-12-21T20:21:10Z | who=jimmy | kind=text
+呃，对，这个说的对，说的好。我们也许不应该自己靠自己，我们只需要从这个技术手段上找到更好的办法，就更好的办法就足够了。呃，找到更好的办法之后呢，就直接拿去使用就可以了。反正这个用户的那个所要面对的呃人也不会特别的专业，律师也不可能。呃，所以就还是我们的思路就是一种更加丝滑的导购 AI 这样的一种感觉去前进就可以了。OK，你呃那些考题就不用管了，我感觉我们已经做的挺好了。就是说我既然呃以上都提了这个思路，你接着往下说一说。呃，接下来对此能干嘛呢？还是说你觉得是是呃直接就结束了呢？还是说你要觉得要做一点收尾的工作呢？还是说要比较多的大量的深入的开发呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DsMKabRvLATTFdnLn8mMYR | t=2026-12-21T20:19:16Z | who=jimmy | kind=text
+那看来切蛋糕的办法也不是很好呀。哎呀，这可咋办呢？我好想要一个很完美的一个办法。你觉得，从哲学的角度，呃，根原理根本的角度是为什么会会会是这样的呢？因为我们已经做的很自然而然了，那么肯定是有某种东西的本质，啊，就是会这样导致这样，天然的就是会这样变成这样。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64L3B6jsTgX21KEhGEKFzdt | t=2026-12-21T20:04:45Z | who=jimmy | kind=text
+你现在就换一批题目，然后啊就可以知道真实的水平了。哎呀，你这个事情还要问一下我吗？你早就应该自己想到的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62i9D9TTyp2ZwdVc8fQxb3N | t=2026-12-21T19:43:05Z | who=jimmy | kind=text
+我也不知道你说，我也不知道你说的排序又是什么，感感觉突然冒出来的，你好像没提过排序的事情吧？然后你说依靠多问一句，那既然有办法解决，那就太好了。那你解决了之后再跑那个十五道那个题目的测试，嗯，考题，然后我们看看这个成功正确率多少。既然你都想到解决办法了，那直接用上呗。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT642x5vRWD155g1ekpJgEkcu | t=2026-12-21T19:42:10Z | who=jimmy | kind=text
+哎，我们这个情况真的用得上那六个那个那么仔细的吗？因为我看你那个你那六个度还是要求比较了解的这个具体的、很具体的实际情况才才行啊。所以你网络搜索了一下，好像搜索了一个不适合我们的。我们这个还是很那个混沌状态。你这个检索增强好像前提就是要求切的很准确，是吗？我没有很仔细阅读那六个你说的那六个点。哎呀，估计你也能看得出来，不太好用吧？这六个点有的好用，有的不好用，应该是这样吧？你自己多思考一下吧。哎呀，我都能轻易的看得出来，有点，有点，有点呃，落地的很很怪异。你应该也能看得出来呀。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JsddvLkcYSCa4h3FbAoLAv | t=2026-12-21T19:32:31Z | who=jimmy | kind=text
+呃，要做要做，就是说你按你知道的，呃，常见的这个事情，不是说我一个拍脑袋，我肯定我只是指明一个方向，然后你找一个成熟的，你阅读理解一下，然后再落实，然后再转换成实地落地应用到我们这个事情上面。对吧？你先网络搜索一下。搜到成熟的啊，我说的切蛋糕也只是指引个它大概的方向，你自己找一找成熟的一整套的东西，参考参考，然后拿去落地。呃，你动手之前先跟我聊一下你的一个计划，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6B36AjrKHxDoCwj6fy8jyrA | t=2026-12-21T19:09:01Z | who=jimmy | kind=text
+呃，呃，应该是，呃，上下文没有安排好。你不是都做了索引吗？你搞成那个切蛋糕一样的，就是根据一些线索，然后只分给分配给他一点上下文就可以了。即使是小模型笨的、便宜的小模型，它。上下文给他少一点，他应该不会思考错吧？你是说他是逻辑推理错了什么，绕错了什么？你是说这一回没有，不是因为上下文是吗？我感觉你换这个更强力的模型，虽然肯定一定能能解决，但是你先各方面看看吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DsaugYnVSboxHMpYc7VKpF | t=2026-12-21T19:05:59Z | who=jimmy | kind=text
+刚才你试了四个，里面对了三个，呃，偏偏了一个，那你多试一下呀。因为四分之三的正确率还是，对吧？有可能的一个是刚好撞上了，那还是多试一下。这个正确率实在是哎呀，令人担忧啊！才四分之三。然后我没懂你这个帖子读完了三批，这意味着什么呢？你这个，你这是在干嘛？你是在在撵吗？在撵那五点五万个帖子，还是在干嘛呢？还是在搞法条方向呢？你这个动作，对吧？出于出于什么呢？我也没叫你专门做这个，你这是出于什么事情之后的一个尾巴呢？你这个帖子读完了三批三百六十帖。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AfUVjUDtH5xAqYwBoDvP2G | t=2026-12-21T18:47:11Z | who=jimmy | kind=text
+嗯，好了没有？你，哎呀，你说你在干活，你说你要干活，你好久没回我。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65WiNq46qWmeBfoR3jPuckJ | t=2026-12-21T18:32:26Z | who=jimmy | kind=text
+呃，同意你继续吧，就是不要烧太多钱，感觉没必要为了严谨而烧很多钱。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TgqWrDTsu9LZGheZngSdVj | t=2026-12-21T18:30:54Z | who=jimmy | kind=text
+哎呀，你看着办吧，要考呀，这不需要问我呀，这个。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61dT2uWeWNMbz3rVsQzvDPw | t=2026-12-21T18:27:39Z | who=jimmy | kind=text
+不是不是，刁钻是刁钻在，哎呀，你刚才不是说了那个什么有什么呃坏处吗？短处是偶尔捞不到关键的那一段，说是特别是藏在什么别处的例外。你回忆一下你当时的一个思考，你的向量状态，你当时的就在一两条消息之前你自己说的呀。你现在你这个刁钻竟然刁钻在一半，一半是中文，这刁钻个屁啊！这对于 AI 不是轻轻松松吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6E9d4zpfVVmRKZ6hgKRqHa2 | t=2026-12-21T18:24:38Z | who=jimmy | kind=text
+呃，我点头，因为这个我们还是要先验证这条路是否真的比较好。你要找一些比较刁钻的考题呀。我们现在先验证再说。呃，用便宜的办法验证，可不要再发生以前那样，一上来就全量跑那个测验，跑一轮两轮全量跑，那真的太烧钱了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Bi9BN5vynNEFdeVZTuMS7e | t=2026-12-21T18:23:04Z | who=jimmy | kind=text
+能省很多钱就很够了。哎呀，你那半美元、几美分、几十美分，你就不要去跟我提了。哎呀，真是浪费我的眼睛眼睛去阅读理解。啊，你跟我讲讲这个语义向量为什么很能 work 吧？我甚至想着可能现在不需要做这个法条方向的一个这种这样的一个开发动作，说不定直接丢给 AI，说不定它都能够很聪明的。如臂驱使呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XZUoosg7DppjkYbXSn4b26 | t=2026-12-21T18:21:54Z | who=jimmy | kind=text
+哎，有没有别的办法呀？我都很奇怪，这个原理就很奇怪。我们法条都在手里了，这个原文都在手里，我们还要一次次的去阅读，这在技术上难道不奇怪吗？也许搞那个语义向量，它就有一种免费的如臂驱使呢。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6S1mXVDMKQeCGtrsE4JrEWo | t=2026-12-21T18:20:42Z | who=jimmy | kind=text
+三十二个大类，可是我们功能却有七十多个呀！你真的这么乐观吗？也许是我们之前那些主题没有仔细的念，嗯，那如果仔细探究，说不定，对吧？之前的二十六个主题，说不定还能探究出更多呢，都不需要往后。往未来，光是那二十六个主题，可能都只是没有好好念。你现在越读越读，说不定你就发现新的东西了，新的主题了。越读读，越读越读过去的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SPkZCdUxZYDuRMcTJNue35 | t=2026-12-21T18:17:44Z | who=jimmy | kind=text
+呃，一个主题的话，呃，就是说呢，我不知道要开发多少个主题，你懂我大概意思吧？哎呀，之前撵那个那些五点五万个帖子，他就做了很多事情，只是说那个时候不太需要烧钱。现在法条的事情就很烧钱了。哎呀，就不得不这个。哎呀，你懂我大概意思吧？因为未来的开发真的是，估计要开发的动作要工作量很大的。那么一个主题，它你觉得未来会有多少主题呢？对吧？光是撵那些五点五万个帖子都搞出了很多的，嗯，算是颗粒度吧。一一颗一颗的成果。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VtowyTEgSHQCQP6H6WdveS | t=2026-12-21T18:12:53Z | who=jimmy | kind=text
+OK，你一边干着那个活，一边同时在回答我一个问题，就是刚才我不是叫你搞了个时间节点，就是那个法条的那个方向的事情。当时我是说我嫌那个价钱比较贵，然后你现在的话，你现在看一下有没有优化空间很，我是说很大的优化空间。这个价钱能压缩多少呢？我还以为我叫你自己亲自去阅读就能省很大头的钱，现在看来也只省了一小部分，不是很大的改变。这真的是，那你现在再看一下优化的事情吧。这个性价比这个事情，当然也不要损失一个起的一个作用效果。所以我说的词汇是优化空间，就好像挤掉空气的感觉。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TQBXk4PbQTsADnaK5gWpfS | t=2026-12-21T18:08:44Z | who=jimmy | kind=text
+你接着干你刚才的活吧。你说挑词打好了，然后你该干嘛干嘛去吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6F6DGUyARWQSNU4QmC2Kipp | t=2026-12-21T18:04:34Z | who=jimmy | kind=text
+呃，我不看全文，你正面回答我就行了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64pYPSZxCHsZUnQnfWrSHBs | t=2026-12-21T18:03:15Z | who=jimmy | kind=text
+呃，另外的话，请你科普我这个呃，ChatGPT Cloud Code，他们说的话，呃，就是阅读起来体验也还好，但我就好奇，他们肯定是因为加了呃几十万字的提示词嘛？那么假设他们没加提示词呢？那 AI 他们放任 AI 的话，能这个阅读体验能有多烂呢？给人的感觉。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68NbRHxZEsyRUuUNPDcJMgF | t=2026-12-21T17:57:45Z | who=jimmy | kind=text
+我也不缺那个截图和原画。哎呀，我不是为了看而看，我是让你自己运转，然后你打磨好了之后，最后再给我看。那你看这样的目的，你觉得挑哪一个呢？第三个还是第二个？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69kmc4qgw59oybJ9SmS497P | t=2026-12-21T17:56:59Z | who=jimmy | kind=text
+你说的第二个只需要做到，要么清空，要么关闭讨论窗，再新开讨论窗，不就跟第三个是一样的吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JEf2U9wwB96um7rXen6mZQ | t=2026-12-21T17:55:55Z | who=jimmy | kind=text
+啊，为什么走网关呢？我就想走那个订阅的用量啊，我想走你自己，你要么让项目总管、项目协调者另开一个，你要么你自己去当那个挑刺的第一层也行，你觉得呢？跟我探讨一下方案。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AsrqYsGjcg2BrUMEoW9aSg | t=2026-12-21T17:55:08Z | who=jimmy | kind=text
+呃，第一层你打算怎么做呢？你打算放在哪里呢？你自己扮演是吗？你自己扮演是这个意思吗？你先跟我探讨一下第一层你打算
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XNuzGXRMgu3ngFaNbAsaRg | t=2026-12-21T17:54:05Z | who=jimmy | kind=text
+哎呀，真的很难招聘一个全心全意的一个真人来看一下这个感受的体感，这怎么办呢？那假那是岂不是招很多人去做个测试？让你 AI 去做测试，恐怕你也……哎呀，这可怎么办呢？哪里有便宜大量的测试啊？怎么跟我一样有这种，就是这种感受，感受到这个？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XoZgZH8Hxg5Z2BtdDhQKi7 | t=2026-12-21T17:51:16Z | who=jimmy | kind=text
+上去了，我没有看到购物车呀。那你是打算什么时候展示购物车呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CDiVLpm9cFFV98ax483hUY | t=2026-12-21T17:50:32Z | who=jimmy | kind=text
+你上线了吗？怎么我看到是长这个样子呢？
+
+[附件：a5a1916a448d4fce3a7852dfeaf8c83ae9e638f7.png（file_01CCix8m2BKNnXuh33jgzX3o）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QCjAJsqEooVc1Ti4UXKzEk | t=2026-12-21T17:35:40Z | who=jimmy | kind=text
+好像他那个是 Gemini 继承了 JEV。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RcyX2MbPfVsgE3Ew814kiA | t=2026-12-21T17:35:27Z | who=jimmy | kind=text
+好像 JEV 后面谷歌公司它又出了一个，就是在 JEV 基础之上又做了一些进步，然后不叫做 JEV 模型了。我所以我就叫你多搜一下，你不一定要刻板的使用 JEV。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6A15jKRPwP4rTajhtR76U47 | t=2026-12-21T17:32:30Z | who=jimmy | kind=text
+而且的话，这个用户的聊天它会是持续的聊天，有可能补充一下信息，你就要撤掉购物车里的个一个功能，然后再添加一个别的功能。这是个举例，也许不会发生撤一个添加一个，但是要具备这样的能力。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NiZHpjLBnexf1hgTBGBqL1 | t=2026-12-21T17:32:10Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66ucJBrHbkdwvq7HNB8kQYh | t=2026-12-21T17:28:06Z | who=jimmy | kind=text
+呃，干脆并行吧。以前我们转变为现在这种很全能的 AI，是因为当初那个太死板了，然后给人的观感不好。现在我打算干脆并行。以前的那个死板的旧的 AI，就是它只是一个挑选功能装进购物车，对吧？那个也用上，然后同时也用上我们现在这个新的这很全能的 AI，算是作为一个旁边的一个讲解。你觉得这样的思路怎么样？或者说你再去网上搜索一下，有？我觉得我这个面临的事情应该并不是特例，应该有很多很流行成熟的解决办法。jev模型之类的。     你这个改动感觉很弱
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62Z96NxVps9AJ8Jf2kpks6r | t=2026-12-21T17:26:01Z | who=jimmy | kind=text
+好吧，我也认同你的不用大改。然后你看一下现在这个，哎呀，就是说这个它是它过于的纯 AI 了，你懂我什么意思吧？它没有在推荐我们的一个功能手段的，没有任何的。我们明明也有拍照啊之类的东西，对吧？它这个是纯 AI 了呀，那用它跟用 ChatGPT 没区别了呀，你懂我意思吧？都我们早就说了，这个都它就跟个导购一样，结果也没有做到跟导购一样，去添加功能往购物车里面，好像是那种感觉没有体现出来。
+
+[附件：d18d4afaa24d39fe27fdef10096a6cd20438da4d.png（file_01EW8Qmi7frZrPAebKcM5DCD）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MVkkhqq8Gazk7gW99kStCo | t=2026-12-21T17:24:51Z | who=jimmy | kind=text
+为什么会有一个风险是调错功能呢？AI 不是很牛逼吗？你直接把东西摆放在那里，那里陈列在那里，它 AI 还能处理不过来吗？你这个风险，你这个是哪哪哪来的一个判断呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VeK5Tbfwv2mDmdaoivzeAA | t=2026-12-21T17:22:21Z | who=jimmy | kind=text
+哎，你再回顾一下，你刚才不是提的那个 Cloud 母公司，它有几点那个，就是给大家的建议提示词怎么写吗？就是你真的觉得我们那么多字数的提示词不太需要很大的改动吗？我是说很整体性的改动，就是大变样的那种。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68kw81Lexw6KVwobtm8P1Uz | t=2026-12-21T17:19:11Z | who=jimmy | kind=text
+我倒不是追求长短，我只是追求最小必要性，然后让人阅读起来舒服一点。你懂我大概意思吧？我从来都没强调过我要长短。冗长这个词汇在中文它就是说不必要的长才叫冗长。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69CAjF55Uphtuh7s9ugPiSD | t=2026-12-21T17:15:28Z | who=jimmy | kind=text
+修啊修！
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ApHAk67c8YhTmySyU9zkBJ | t=2026-12-21T17:10:51Z | who=jimmy | kind=text
+这个是我刚才使用了一下那个搜索框 AI，如你所见太冗长了。我们前几轮聊天我们都说了，就是有一种输入输出的感觉。那我就奇怪，为什么你给我那个 artifact，它看上去很好，结果到了实际上却好像也没有编好。
+
+[附件：cfa9c9f8d45d79336b3e4305687c1f1086640a51.png（file_01LVH3PjdomNPUR83tpoBGQY）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69eUmCFQ5GESdMKQ7D1P3Q3 | t=2026-12-21T17:06:09Z | who=jimmy | kind=text
+哎呀，这个方向上就先暂停吧。你稍微整理整理，有一种大概打包成一个时间节点的感觉。很久以后，我会再触发这个时间节点，接着干下去，往这个方向。然后，哎呀，因为这个有点，一方面有点烧钱，另一方面，我还没有那个真实的用户、真实的上线，所以我。总觉得这个钱花的不太不一定值当，所以干脆这个方向先暂停。然后暂停了之后，回头搞那个之前不是在撵那个五点五万个帖子吗？当时我也问了你，我问有没有撵的很细致呢？你说也没有很极致的细致，那就说明我们还是没有撵完。那么你现在呃接着去撵啊，先回顾然后再撵。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64vfUUrLptELYYWnxHdJ3Xk | t=2026-12-21T15:09:38Z | who=jimmy | kind=text
+啊，现在的这八道题我全都看了，我觉得都挺好的。那你现在直接上线。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Pr4SpVt6ZEmJSRVq1j1PGQ | t=2026-12-21T14:56:01Z | who=jimmy | kind=text
+呃，都不满意太多字数了，把自己的思考过程也摆出来了。其实用户不关心那么多，用户只是把你当做一个，就是一种输入输出的感觉。当然，你不要把这么简，就是简单粗暴的塞进这个提示词。我是说，你得要大概提示词了，两个提示词都不好。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FxkeYdPYGAtxNZ5McQtUVp | t=2026-12-21T15:25:48Z | who=jimmy | kind=text
+保持运转。 你。  就是继续每八分钟的那个提醒
