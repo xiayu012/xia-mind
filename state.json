@@ -48,7 +48,7 @@
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6RAirBv1zdWihSTE2G45mLC": {
    "file": "raw/thread_reddit_cases.txt",
    "title": "Build features from Reddit HOA cases",
-   "last_t": "2026-12-22T07:43:10Z"
+   "last_t": "2026-12-22T14:22:18Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6QnjnVvzAHKhkJSbD6QD9Le": {
    "file": "raw/thread_fine_dispute.txt",
@@ -71,5 +71,5 @@
    "last_t": "2026-12-21T18:14:09Z"
   }
  },
- "last_run": "2026-12-22T08:25:45Z"
+ "last_run": "2026-12-22T14:25:52Z"
 }
