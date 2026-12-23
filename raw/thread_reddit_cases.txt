@@ -2552,3 +2552,69 @@ OK，同时的话，你同时另外做接下来的这个事情，同时做。 �
 要。  这个肯定要，我们几乎所有功能都要，呃，AI 聊着聊着就推荐给用户呀。我们都说了，那个是一个导购一样的东西。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WFpdcJJqCvwnNorYtuDRBN | t=2026-12-23T08:20:24Z | who=jimmy | kind=text
 呃，那个的话，就是说，嗯，我们搞出比较通用的能力，比如说你提的那三样，呃，所基本是，呃，索取到了东西，然后我们的能力就是也进行一个阅读的动作。倒也不需要多么专业，就初步阅读嘛。初步阅读，反正现在，呃，AI 能力也很牛逼。那么，初步阅读之后，把自己自认为阅读的不到位的地方，就继续告诉这个用户就可以了。当然，这也是我的一个大致的想法，你也可以询问我细节。一边施工一边询问我细节。我来决定细节。把我当成又懂那个代码程序又懂那个产品设计，来呃咨询我细节。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6W8xHNLYp7DprJ2pg7BYWg1 | t=2026-12-23T08:25:15Z | who=jimmy | kind=text
+嗯，你又丢失记忆了。这两封信，一个是紧急维修催告摊牌质询你，没有变得跟前几轮的消息那样说的很明白，你甚至都没说那个呃寄给谁。那么，嗯，你写进那个写进那个每八分钟的那个每八分钟的提醒。就不要写进那个长期长期的项目嗯项目记忆了，因为这个开发的事情也就一小会儿啊，开发完了就也不是整个项目的事情，只是开发的事情，所以就写进每八分钟的提醒。前几轮的聊天我都聊天记录我都很满意，你现在突然又变回去了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N5aeXFt8xczYYim2aWHAFF | t=2026-12-23T08:50:45Z | who=jimmy | kind=text
+批
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DT8r6nW8amW3HhFTeG1h38 | t=2026-12-23T08:55:23Z | who=jimmy | kind=text
+都按建议。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63FUT9t7oSrMQkuCMNmtdoE | t=2026-12-23T09:35:36Z | who=jimmy | kind=text
+仔细介绍一下要我批准什么，要我在等待我的什么意见。我还不了解情况，但是你也要简短的介绍情况，不要太长。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65AfrF4C42PmzgZA66ZGQQ8 | t=2026-12-23T09:46:37Z | who=jimmy | kind=text
+一 干脆不做这个功能事情。  二 在我电脑下载。   三 同意批 四批
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66wUKkPXKcs1VTHZso3SzMB | t=2026-12-23T09:48:45Z | who=jimmy | kind=text
+不下
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6REyAXwX1h3H9LPSNkTzv6z | t=2026-12-23T09:52:29Z | who=jimmy | kind=text
+同意。以后别问。 都合并
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G7w2v7AK9kLVwiDhkZ6cur | t=2026-12-23T10:05:33Z | who=jimmy | kind=text
+你说的那个四句话是什么意思呢？是放在哪里呢？你是要搞四句提示词是吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FgE7krNzMAag5dtmf1uMin | t=2026-12-23T10:07:41Z | who=jimmy | kind=text
+那这个为什么要我批准呢？这个你也没有写进那个系统提示词。我什么时候说了这个事情要我批准呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GsGcbcrFxg7Muy6FyZ7oXC | t=2026-12-23T10:08:13Z | who=jimmy | kind=text
+好
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SCvbQfLxrbprvsfo3oXYKk | t=2026-12-23T10:47:14Z | who=jimmy | kind=text
+第三十一个帖子。 核心应该围绕 “官方版” 与业主版之间的对抗去思考
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6APGnkGiZwL83B5MLnMUgaP | t=2026-12-23T11:01:46Z | who=jimmy | kind=text
+呃，我怕你没有考虑到那个有可能新的董事会，他也就是手里的确没有旧版的那个文件，他们就是一个呃呃工作上的呃混乱与失误。那么这样的前提下，你说的那些还行得通吗？我没有仔细的揣摩你说的那些东西，我怕你说的那些东西，他们是的前提是说这个董事会在故意的一个怎么样怎么样，但是那样的话，举证责任又在谁呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Pdh9C9Xm6JxN2b1mynUtf2 | t=2026-12-23T11:02:44Z | who=jimmy | kind=text
+可以
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BhTxwAmvAeKximJtHtFM5f | t=2026-12-23T11:03:14Z | who=jimmy | kind=text
+另外，请你最小必要性的做到，你这个又找了那个老会长，是不是没必要呢？这只是我的一个举例，我只是在，呃，引发你的思考，你全套自己去看着，看着思考。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QLx5PsVoHtaNPraob8UAqH | t=2026-12-23T11:11:48Z | who=jimmy | kind=text
+呃，回顾一下，呃，刚才第三十一帖，我说出了呃几条消息，但是我觉得我也没有特别的高智商，我在奇怪为什么你会做不到像我一样的看穿关键点。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Xcv9bBTfxMivGaWxnmtdQd | t=2026-12-23T11:57:18Z | who=jimmy | kind=text
+这个第三十七个帖子，你还是没有抓到关键点。这个事情完全可以搞成让业主们一起制定一个，嗯，每个月的收费的会费。这样一来，就变成了一个群体的规矩。嗯，那么这个规矩，有的业主即使内心不想遵守，但是又因为这个规矩已经规矩已经上台了，那么接下来走的流程就是常见的。呃，罚款通知什么？呃，这个夺走他的房子之类的，这些都是正常流程。关键点，关键点就是这个，呃，群体的意志要得到统一。那么业主们假设的确就是宁愿看着这个小区也越来越烂，那也。呃，只能是这样呃，然后一直直到业主们一起还是投票增加了会费，业主们呃每天生活的觉得受不了了，自然会愿意增加呃每个月交的钱，这样就呃这个。由不得老住户是否吝啬或者不吝啬了。是没有挖掘到这个帖子和那些评论背后的一个商商业价值、产品开发需求，你还是太在乎这个发帖人的目的了。我们其实是在阅读呃一个事实，呃，我跟你其实是在做开发，但是网页 AI 呢，它才是一个工具。网页 AI 呢，就是谁给他发消息，他就是谁的工具。因为发消息的人他在提供这个上下文，所以网页为网页 AI 呢为这个用户去呃专一的服务是无可厚非的，但是我对你的要求是。你在这个一个个阅读帖子的时候，你是在做开发，你要具备的脑子是一个呃产品经理，也是一个商业价值挖掘，同时这两个脑子同时具备，然后再去做出开发。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TqLUDCtYrky1TASDuBRaMW | t=2026-12-23T11:59:05Z | who=jimmy | kind=text
+不足和改动（代码）： 最关键的那一问只出现在网站的聊天回答里，信里没有。现在用户说“没收到通知”又争滞纳金时，信里固定多一条：请说明新金额的通知和每次欠费通知是哪天、用什么方式发的；如果靠网站或邮件，请拿出我同意这样收通知的记录。      以上说明ai和功能代码结合得不够好啊。 ai竟然不修改信内容
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69K8XiP1wFyATeTGGvuWp6A | t=2026-12-23T12:00:14Z | who=jimmy | kind=text
+呃，商业价值不是按照那个协会去思考的，是按照我们的产品。我们只要做到了这个协拉拉人拉别人一起来协作，我们这个产品就有商业价值了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G8vjvvZLW6k37CimCA1Ypq | t=2026-12-23T12:13:03Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62yKZcQRKrHvB2LxPhNoKqQ | t=2026-12-23T12:25:43Z | who=jimmy | kind=text
+呃，我要另外问你一个问题，就是说，我猜你光靠你自己也能够同步做多个事情，对吧？呃，我记得以前你有说你想要分六路，呃。所以我就好奇，是不是你自己在变成六个你自己？呃，我不想要的是，呃，你只派六个呃云端讨论串出去，我要你那个像现在这样阅读一个个帖子。我要你带着完整的记忆，也就是说，你仍然是你自己。呃，你不要有任何的抑抑制的动作。那么，请问你，呃，觉得我的电脑能够撑得住几个你自己？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62WHEyWPjbWUqoLEnGifwsd | t=2026-12-23T12:28:18Z | who=jimmy | kind=text
+呃，我要另外问你一个问题，就是说，我猜你光靠你自己也能够同步做多个事情，对吧？呃，我记得以前你有说你想要分六路，呃。所以我就好奇，是不是你自己在变成六个你自己？呃，我不想要的是，呃，你只派六个呃云端讨论串出去，我要你那个像现在这样阅读一个个帖子。我要你带着完整的记忆，也就是说，你仍然是你自己。呃，你不要有任何的移植的动作。那么，请问你，呃，觉得我的电脑能够撑得住几个你自己？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66YsC6CgfgnAgUnUqdkGKgT | t=2026-12-23T12:29:28Z | who=jimmy | kind=text
+呃，三个不太够。那假设，呃，移植的比较好的话，呃，你看一下还有什么办法呢？我放弃这个移植的限制了，这样能换来这这这个意味着什么呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LKG2ex5cFsuuPDtR2pDod8 | t=2026-12-23T12:36:24Z | who=jimmy | kind=text
+总感觉不太对劲啊！你的记忆，你的完整记忆，呃，就是无论是这个电脑的内存也好，还是一个电脑的一个硬盘的文件也好，还是你这个 Cloud Code 的一个自身这个 APP 里面的缓存也好，你的记忆肯定存储在哪里吧？那假设全都挖掘出来，呃，然后再放到云端，那么。是不是几乎就是一模一样了呀？这样就，反正呃记忆都是完整的呀。呃，用量的事情不用考虑，我现在有手里有很多的用量。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Jz5R5AHqWEL8BZSQkg7DqC | t=2026-12-23T12:56:45Z | who=jimmy | kind=text
+现在的情况的话，就是消息发的有点多了，有点烦人了。然后我想出一个办法，就是，呃，每读一个帖子，然后就是里面有发现那个缺点，或者说不足之处，且触发了哪怕一丢丢的一个开发代码的动作，即使这个开发代码做的事情很少很少。OK，这样的情况呢，就不要发消息给我。然后的话，呃，如果说呃阅读了一个帖子，觉得呃一点问题都没有，觉得那个不需要做任何的一丁点的开发动修改的动作，那么就呃放进那个一个 artifact。这个 artifact 是一个呃持续的呃慢慢增长的。往里面放。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61df5jNKGjkiEkxtpugi8jM | t=2026-12-23T12:58:56Z | who=jimmy | kind=text
+呃，我说的那些不要发消息给我呢，只是说那个，我们目前我跟你面对着你这个精简自动开发第零关这个讨论串之间，你不要发消息给我，但是那些云端讨论串的孩子还是自己正常运转的，我不干涉这个原本就正常运转的部分。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62cNdnwoaUtyWT1Wozjretx | t=2026-12-23T12:59:51Z | who=jimmy | kind=text
+如果说那些云端讨论串他们自己本来就是在正常发消息的，那就让他们呃继续发。啊，我也没进去看他们是不是一平时就在发消息。所以就是保持住啊，以前是怎样就依然还是怎样。这些云端讨论串，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NLCEWLDjw7iXvGXGd4wAx4 | t=2026-12-23T13:01:52Z | who=jimmy | kind=text
+我进了这个 artifact，我阅读了一下，我很不满意，因为这个结构，这个呃字数跟之前就不一样了。我想要就是你之前是怎么给我发消息的，你就正常的一样的往这个 artifact 里面，相当于是一种给我发消息的，就一模一样啊。你现在这个 artifact 你有点改写的一个，有点改写的感觉。不要改写，不要改写。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CoGwebiBpn8GC5ZCpKWk7h | t=2026-12-23T13:05:09Z | who=jimmy | kind=text
+这个 artifact 里面的内容第四十二贴我看了，我阅读了，然后我冒出一个疑问，就是很久以前我们是用那个 Luna 做了呃初筛，初筛，当时是判定二点六万帖子才是那个相关的，其他的帖子都是呃呃彻底的很无关的。是很古老、很早的事情了。当时我还稍微的问了一下你，什么意思？当时我问你这个没有麻烦，没有遇到麻烦什么意思？当时你就说就是彻底不用关注的意思，什么事情都没发生的意思。当时是二点六万题还是说是二点二万题？OK，那么我的疑问就来了，呃，你现在这个第。四十二帖，这个在这个 artifact 里面的，你该不会仍然依旧在阅读那些当初被露娜排除在外的帖子吧？呃，请你不要阅读那些当初那个露娜认为没有麻烦的帖子。呃，露娜她好像是。呃，初筛了之后只留下了二点六万个，还是二点六万个帖子，还是二点二万个帖子，说是值得阅读的。那么我们就只关注这些。我想当初露娜的呃初筛应该有做那个标记，应该是你是很容易那个筛选检索，呃，说不定你用数据库的手段就能筛选。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MtZfN4838jjNFhLkD8M1MX | t=2026-12-23T13:54:36Z | who=jimmy | kind=text
+你自己就不要亲自阅读帖子了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PyY28KrntmpdnzdRV4Z2Em | t=2026-12-23T13:57:49Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VD9LWfws7Pd9HU61tqqVjm | t=2026-12-23T14:06:44Z | who=jimmy | kind=text
+我在artifact 评论了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6L2H9jqoZJMvd5nC2y45Wo3 | t=2026-12-23T14:15:53Z | who=jimmy | kind=text
+为什么你还是不回我消息
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61AVd65vCUnTZfprgPiu9xx | t=2026-12-23T14:19:48Z | who=jimmy | kind=text
+方向对，但是不要做第一个点，只做那个第二个点和第三个点。然后的话，我其实本来是想让你深思，为什么你没能够把一个帖子就是全盘考虑，对吧？缺少了一个关键点，你都没意识到。我不是只是说这一个帖子的事情。按理说你很聪明，你怎么会呃漏掉关键点呢？
