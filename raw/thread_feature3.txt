@@ -1667,3 +1667,45 @@ reddit也和推特一样有自己的银行吗？
 [附件：15bf90dcb03c3d6f9642fd75519ada65b6e6f662.png（file_01RtzDNZDouenKFDzLxsvesS）]
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LKfWE7QFgo8wNXAjzLd2eE | t=2026-12-22T16:04:06Z | who=jimmy | kind=text
 需要你做：电脑那边停在一个命令（Bash）的权限提示上，只有你能回答；请在电脑或手机的提示里看一下并回答，答完它会接着干活。   呃，你你发的这条消息的前几轮消息你也看一下，就是我们从那里开始。你发这条消息之前，你好像发了得有五条消息了，就是说那个时候我当时没打，他当时没搭理你来着，然后我们接着做。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QywsprWJtAmcbJ7mpu4Y22 | t=2026-12-22T22:11:34Z | who=jimmy | kind=text
+露骨识别的事情口头聊聊打算在哪个环节流程做
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YMC6MxCRcfUukN1RG9uQah | t=2026-12-22T22:13:11Z | who=jimmy | kind=text
+都虚拟货币了，都躲不掉吗？哎呀，Coinbase 它真把自己当银行了呀！哎呀，这什么原理呀？哎呀，这个事情真是对我，真是很奇怪。哎。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GMumDEchF4zeBstJx1yKpB | t=2026-12-22T22:17:24Z | who=jimmy | kind=text
+那原理上，这个就是怎么使用很纯粹的虚拟货币呢？就必须要 Coinbase 这种银行节点才行，是吗？就法律就是这样要求，是吗？美元真正的美元现金，无论如何跟这个加密货币的世界打通的话，就只能是这样搞，是吧？但是在过去，只是因为法律没有落地，是吧？反正现在法律落地了，就只能是这样了，是吧？在过去才自由，是吧？加密货币、稳定币跟美金之间的流通。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N7r24PjqNtsjn5iQGYh9X7 | t=2026-12-22T22:18:09Z | who=jimmy | kind=text
+那你搜下新闻，Coinbase 真的有查处过吗？封杀过谁吗？成人露骨色情的
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FvpXBrSmV7vPRvB5JDrgbx | t=2026-12-22T22:19:45Z | who=jimmy | kind=text
+spicyapi合作的。 它这个我上它网站看了，它也是可以那个 Apple Pay，然后购买加密货币。它怎么好好的呢？一直在运转呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DM16BXZKhLiauyL1VqrxKC | t=2026-12-22T22:21:11Z | who=jimmy | kind=text
+呃，你现在写一写一个写写代码，就是那个，哎呀，有个按钮点那个全屏观看，就是变成了横屏。我也没想好怎么去检测这个图片是不是需要横屏，你自己看着办吧。就是像现在我这个呃截图里面的那个按钮一样，就写成这样。
+
+[附件：9332f82db5646b7744256481cb0f731ed1176029.png（file_01BNq5dmc47QSyHfvFURSBJq）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67YgFFDP1jeqfNgkV5R98VL | t=2026-12-22T22:21:38Z | who=jimmy | kind=text
+呃，另外的话，所有的按钮都稍微改一下外观，但是不要改风格，因为的话，我不确定有没有版权问题，所以你算是稍微的重新设计一下，改动不大的那种，能规避版权就行了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT619Ba9WxaR8fH3bReZSUUfP | t=2026-12-22T22:32:15Z | who=jimmy | kind=text
+然后爱心那个按钮底下不要写那个点赞，写那个 remember。另外，请问你觉得 remember 这个单词怎么样？还是说起名叫做 memory 呢？因为我最终是有一种那个，你知道，呃呃，艺术家他们是有审美，然后就会看到一个作品，就会想要去，嗯，记住这个作品，觉得自己被这个作品惊艳到了，然后就想要记记在自己的脑子里。那么就是这样的一个动作，你挑一个单词，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6W25BiJV4pi6x88XyJo1FZR | t=2026-12-22T22:33:30Z | who=jimmy | kind=text
+呃，刚才提的那个 Coinbase 条款的话，它是针对的网站呢，还是针对的一个收款方呢？因为我们刚才我们之前说了，我们是搞成那个两笔钱，一笔连接费，一笔给那个创作者的钱。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UP59rpX6Np4ag4H48HPBZ4 | t=2026-12-22T23:15:43Z | who=jimmy | kind=text
+呃，那个之前以前我说删除网站上所有的图片。现在当时你是自动生成了三百个还是两百个？呃，现在你再做一次，也是完全的删除现在平台网站上的所有的图片。但是再也不要生成了，我是认真的，真的不要再生成了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VAFKB877uhsVfpvoSeVuLU | t=2026-12-22T23:16:10Z | who=jimmy | kind=decision
+[决策卡片] 确认永久删除网站上现有的全部图片?删了找不回 → 选：全删,下架原图照旧留存
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6H6DorURQZ8jGA83WJDWt8h | t=2026-12-22T23:20:31Z | who=jimmy | kind=text
+然后也测掉那个小模型，也就是 FLUX 模型，它呃就是整条产业链的代码都撤掉，以后再也不用它生成任何东西了。当初我们也只是做个实验，对吧？现在我们已经从简单到复杂阶段用上了工作流，以后就不用它那个小模型了，因为我就是想要自动的走工作流了，以后就。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66GJNroMAqXQD5dCEQFEJwD | t=2026-12-23T00:11:39Z | who=jimmy | kind=text
+假设我发给你一个 txt 文件，你能不能够做到里面的内容只阅读那个？因为里面是那个其实是 JSON 形式的，然后你那个键值对你只阅读那个左边的键，不要阅读冒号右边的值，你能做到吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TQrbLUoUp5hyjfnAzWMVZ9 | t=2026-12-23T00:14:38Z | who=jimmy | kind=text
+只看键
+
+[附件：最终成品_热门提示词3185条_清洗版.jsonl（file_01LyXVTkp4hNHiRo9XDJUggk）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JdgorxBub8hYHgSpPYMJ2k | t=2026-12-23T00:16:05Z | who=jimmy | kind=text
+呃，我是打算放进我们的工作流。呃，但是节点方面的一个匹配，我不知道，呃，能否很做得很好？因为我最终打算批量的生成。这里三千一百八十五个都是呃，算是作品的提示词，也就意味着这里会这样会能够生成三千一百八十五个作品。然后我那个工作流，呃，你能不能做到不进去阅读那个具体的内容，就是只阅读那个算是，呃，节点，就是匹配最小必要性的去阅读就行了。看看我们，我们这个工作流跟我现在发的这个文件能不能就是成功的组合匹配，然后最终大批量的生成。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT662EnXBUomvpjNGZaHnKUm4 | t=2026-12-23T00:25:05Z | who=jimmy | kind=text
+好的。 现在是pg的。 呃，然后的话，你就是呃不用关心匹配的事情了，你直接就是插入节点就直接开始运转，然后生成那个从第一个作品到第两百个作品，直接开始那个生成，生成完了就关机 run pod。只看键
+
+[附件：最终成品_热门提示词3185条_清洗版.jsonl 2（file_01RpFZt2rNH1PEuPmKJbnSHq）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AxR9MVkKoUAhprkbErFy2p | t=2026-12-23T00:37:37Z | who=jimmy | kind=text
+嗯，好的。那以后我怎么长期的给你这样的 TXT 呢？我不是说我跟你聊天，我毕竟是长期的一个长期的项目。我平时我也不好自己亲手打字，那个提示词，我也不好，就是说先开机那个 RunPod 再打字进去。你想一下，你做出一个网页网址链接，呃，做出来然后发我，然后就是说我我在这个网页网址我自己平时那个手动大批量的输入那些。节点需要的东西，然后注意是大批量的。然后我点一下生成就可以生成大批量的，上千个作品的那种级别的大批量。毕竟是长期的项目，我一直跟你聊天，也不能够做到很规模化、很快速。肯定得要这样搞才行。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65jFaVWrE8qmKpVZbmCqb2U | t=2026-12-23T00:38:12Z | who=jimmy | kind=text
+呃，这个网页网址链接先别做了。
