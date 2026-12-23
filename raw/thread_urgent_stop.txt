@@ -1,0 +1,6 @@
+#source=thread
+#title=紧急叫停
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AxZLhN2sszaTfw2sEhCS63
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UyDpoKxDfcgqEVf5XrWLjR | t=2026-12-23T06:07:00Z | who=jimmy | kind=decision
+[决策卡片] 决定紧急叫停要不要开工,起诉状由谁写 → 选：开工,起诉状交律师
