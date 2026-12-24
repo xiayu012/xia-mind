@@ -28,7 +28,7 @@
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6JSeTRxMrosAXswF6ZB66HQ": {
    "file": "raw/thread_feature3.txt",
    "title": "功能讨论三",
-   "last_t": "2026-12-23T22:51:40Z"
+   "last_t": "2026-12-24T14:17:26Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT67r2PdHFimSUDbfwgZsowb4": {
    "file": "raw/thread_feature4.txt",
@@ -48,7 +48,7 @@
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6RAirBv1zdWihSTE2G45mLC": {
    "file": "raw/thread_reddit_cases.txt",
    "title": "Build features from Reddit HOA cases",
-   "last_t": "2026-12-24T08:15:33Z"
+   "last_t": "2026-12-24T14:21:09Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6QnjnVvzAHKhkJSbD6QD9Le": {
    "file": "raw/thread_fine_dispute.txt",
@@ -86,5 +86,5 @@
    "last_t": "2026-12-23T07:53:15Z"
   }
  },
- "last_run": "2026-12-24T08:24:10Z"
+ "last_run": "2026-12-24T14:27:05Z"
 }

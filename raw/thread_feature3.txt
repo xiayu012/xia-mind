@@ -1838,3 +1838,42 @@ D:\pagefile.sys
 呃，那个指纹那个代码，我想看看长什么样子，你给我介绍一下，以及那个文件夹路径啊之类的，我想学习学习，长长见识。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61h9C75YRKuE1r9WxssQyn7 | t=2026-12-23T19:23:01Z | who=jimmy | kind=text
 我点赞的消息，请你动手。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65WfgnUbXtwaUHUxxkA5z6o | t=2026-12-24T11:29:49Z | who=jimmy | kind=text
+https://willinglink.com/stream-import/07b178670be98f0330f98f8dae8b0af7bbab6690e539c04f
+
+[附件：523c12d50fe57150b7eae9022f5447a819e515e5.png（file_01QnvSunieYRWky3TQ1Q6Qy1）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62QcmBjNvTCAhrd8bzkE3fi | t=2026-12-24T11:45:15Z | who=jimmy | kind=text
+刚才，呃，我搞了批量生成十张图，然后拦截下架了三张图。我只奇怪为什么七张图没有进入公共信息流呢？我根本刷不到呀！我在那个网站的首页，我刷不到任何的图片。你看看，是你的批量导入是不是没有成功的一个接入的动作？就是没有塞进公共信息流。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6B8aLDaPwpfs4QqoCT47Gme | t=2026-12-24T11:46:23Z | who=jimmy | kind=text
+恢复
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PvmvGMSvTrtt4zeVAhNJBb | t=2026-12-24T11:55:07Z | who=jimmy | kind=text
+合并
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67zJ5A5kcQaQwJDHKVEaiva | t=2026-12-24T11:59:20Z | who=jimmy | kind=text
+呃，为什么会说库里没有呢？刚才你不是说七个图片通过了审核没被下架的几个图片会进入公共信息流吗？呃，回答完这个我这个问题之后，你再动手去批量生成五张呃图片，随便什么样的，你自己随便呃写那个呃提示词，能够生成成功生成就行了。最终我要在那个首页能够刷到，然后到时候我会呃手动的测试那个场记板去改写这五个图片。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63jijf89at4pdRb11jS3Pvo | t=2026-12-24T12:02:37Z | who=jimmy | kind=text
+进首页还要过文字检查。 这个是说画图前的screen prompt拦住的吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KUDF7rDCtT5qHigAUzGfNQ | t=2026-12-24T12:11:35Z | who=jimmy | kind=text
+我尝试了一下生成，呃，有两个毛病，一方面它没有阅读懂，我要的是那个这个图片里面的这一个人去那个呃，直接就是悬浮在半空中，但是生成出来的是呃变成了两个人悬浮在半空中，这个他没阅读懂。不过至少他可还是阅读懂了，我的确是要在目前眼前这个图片做改变。然后我还有个疑问，就是生成出来的一个改变，那个图片的改变还挺大的，那个风景啊，那些树啊，都跟原来的那个视角也不一样了。嗯，我就在怀疑，可能我们的制作方法没有呃采用上的，你觉得呢？我本来想象的是点一下这个长期版生成之后是，呃，根据这个图片的一个制作方法，然后再给它略微修改，这样就可以呃改动的比较呃稳定，因为这样一来不是一个完全的重新的生成。我本来是想着根据原本就具备的呃改动方法，这个才改动的会比较好。结果现在我不知道为什么改动的偏差比较大。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63ycnmS8m754MUXperLJ21F | t=2026-12-24T12:15:08Z | who=jimmy | kind=text
+我们先罗列各种办法，怎么去给它做一个稳定的、微小的改动吧。就比如刚才我说把一个人悬浮起来，我希望的是这个人首先他不要变成背对着我，就是说不要变得变化呃很大到呃我没说的事情他都有变化。你网络搜索一下，你也自己思考一下。我们先罗列各种一个呃办法，然后待会儿再一个个去测试。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PJrvGDRzZDd6HUdVv7o9aq | t=2026-12-24T12:17:23Z | who=jimmy | kind=text
+呃，我倒没有严格规定不用那个呃成品图作为参考，我倒没有严格的这个一个限制。那么不考虑任何的限制，我们去追求刚才我说的目的。OK，那么，嗯，我们现在直接做测试吧。你这个，你这个测试顺序。直接去执行吧，然后你不要全部执行。你碰到那个效果好的，你直接就停下，后面就不用执行了。然后你的测试顺序，你按照你自认为的、你猜想的、猜测的，从最可能到最不可能，一个个开始啊测试。测试的手段呢，请你想办法轻量化，就是说不要造成一个呃落地的改动，或者说你可以先改动，然后再撤回回去，因为我不想为了测试搞得这个很引来更多的要处理的麻烦。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KAEc6UMWXW7yEBxt9pyr4Y | t=2026-12-24T12:48:20Z | who=jimmy | kind=text
+这个路线比这个缓停止令的该图模型，我觉得这个动作还是太重太重了，而且也没办法去验证它是不是真的很有效。你有没有办法在网络上，就是可能哪里谁提供了，让我们呃使用使用一下？你这个路线笔，我觉得至少不要很重的动手，你只能是想办法轻量化的测试，就像我刚才说的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66qnmS7Sxce9cH9a6KWoxzQ | t=2026-12-24T12:53:31Z | who=jimmy | kind=text
+啊，我看了改的，呃，就连性别都变了，哎呀，都变了一个人了，这个很不好。包括那些枫叶，那变化就更大了。你这个前文这个东西特别烂，我看了，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69MDRpB5ghzmQzwbvm5juQV | t=2026-12-24T12:54:01Z | who=jimmy | kind=text
+我再换其他的也差不多，因为都是原理都是一样，所以你不用卡在这里跳来跳去了。我们整个路线都砍掉，不要再研究这个路线。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6S97Ak9Uv7KvNGfnLo2MiV7 | t=2026-12-24T12:54:31Z | who=jimmy | kind=text
+你网络搜索一下，我们这个需求应该还是很常见的，对吧？我只是万万没想到，我们拿着工作流的制作方法都没什么大用，这太意想不到了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BpbYMEEn5Qn6ChDPsNSgY1 | t=2026-12-24T12:56:24Z | who=jimmy | kind=text
+我想了一下，应该这个目前就是做不到的，大概等很久以后，第十次丰富了，啊，拥有的东西丰富了才能做到。你生成的风景图的提示词肯定很简短，这是根本上的问题，所以我们现阶段是没有解决办法的，所以呃，暂时放弃现在的这样的一个开发需求。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FQTC6aFFZxgKxodfeKGaYU | t=2026-12-24T13:21:56Z | who=jimmy | kind=text
+tag-based prompt。
+再具体一点，叫 Danbooru 标签风，也叫 booru tags。
+因为这种标签最早是 Danbooru 这种图片站给图片打的分类标签。
+    以上是那个我想要你写的一个呃提示词，呃，我们试图验证验证一下提示词的呃呃比较长的话能否那个就是改写的就很稳定了，然后就是说你像刚才一样再生成两张风景图片，你像刚才刚才我猜测你的提示词写的比较短。然后以上是我想要的那种提示词的，也算是一个写的风格吧。我猜你之前生成五张风景图的时候，是用人类的自然语言去写的提示词，而且很短。现在你只管啊生成两张风景图就行了，制作，然后提示词就是按我以上以上说的那种，然后你写比较长的呃。字数的提示词来生成两个风景图片就行了，不用多做其他的动作了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KXQnjZ95spXZzTADawm3RJ | t=2026-12-24T14:17:26Z | who=jimmy | kind=text
+试了两次了。 我说让路中间悬浮一个人
+
+[附件：4e29105f71b709b7098abf6cb174ba90ae2ad4dd.png（file_01WzEB3zjo9KYYWL5s3U8Pci）]
