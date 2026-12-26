@@ -1942,3 +1942,25 @@ OK，你同时搞这个事情的时候，刚才的事情你也记得同时搞。
 [决策卡片] 同意给改图 AI 的说明加一句话吗? → 选：同意,加这一句
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NvhZrjhdqDkgNXjm3qhfH2 | t=2026-12-24T19:55:41Z | who=jimmy | kind=decision
 [决策卡片] 同意给改图 AI 再加一句话吗? → 选：同意,加上
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FCTTcxJ6EXwBktf3VWxHm4 | t=2026-12-24T20:27:24Z | who=jimmy | kind=text
+啊，你自己在干活没有？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PDkXHA9DK4LkmTY74ahKiy | t=2026-12-24T20:47:11Z | who=jimmy | kind=decision
+[决策卡片] 给 Luna 加一句:东西变形时,框要盖住它原来的位置? → 选：同意,加上
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63vXpvLdefWRfPpcH1jqhtW | t=2026-12-24T20:47:38Z | who=jimmy | kind=text
+不同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Nu5roZor9WtQujTQ4vG91p | t=2026-12-24T20:48:45Z | who=jimmy | kind=text
+分开。分成两部分。 之前的两条限制 和今天开发的这些追求稳定修改的
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BJiozdmerZj7n4bikoKwUD | t=2026-12-24T20:49:29Z | who=jimmy | kind=text
+代码级分开。 不要带来坏处的分开。 为了容易找到和看出来
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BUhHB5oBKi9EtPTFaEJ71w | t=2026-12-24T20:51:53Z | who=jimmy | kind=text
+好。 继续工作
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BwZD9oUCpnstf5rHmM1S7P | t=2026-12-24T21:08:31Z | who=jimmy | kind=decision
+[决策卡片] 给 Luna 加一段:整张换成晚上时,报出画面的几大块? → 选：同意,加上
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QKh4fn67AkXzYjcf6oat6B | t=2026-12-24T21:57:18Z | who=jimmy | kind=text
+这两个小毛病。 会不会是预示着技术架构选错了。 或者我们生产工作流搭的应该改变
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64mDpEGvB1QTxWu4zZrfxhX | t=2026-12-24T22:10:19Z | who=jimmy | kind=text
+试
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68w8AtymbKiBGvkauE1ayvo | t=2026-12-24T22:10:51Z | who=jimmy | kind=text
+试
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DcpvAheh3HLy6TGmaw6Ph9 | t=2026-12-25T11:33:49Z | who=jimmy | kind=text
+十八岁进入。 搞成半透明的浮层。 背景模糊
