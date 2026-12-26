@@ -1964,3 +1964,21 @@ OK，你同时搞这个事情的时候，刚才的事情你也记得同时搞。
 试
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DcpvAheh3HLy6TGmaw6Ph9 | t=2026-12-25T11:33:49Z | who=jimmy | kind=text
 十八岁进入。 搞成半透明的浮层。 背景模糊
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6F3tz6FJsisq2Qgc52rGzep | t=2026-12-26T00:26:13Z | who=jimmy | kind=text
+我看了你那个对比页，它那个好像也不是很那个稳定的一致啊。比如说那个白天半成变成晚上，那个树叶都变化很大。我没太懂，叫我换这个性画笔是个什么概念？你先介绍一下吧。我还没跟上你的这个进度，我还没理解过来。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT695EMuuHQu4EMXw9xjg4Zdb | t=2026-12-26T00:27:56Z | who=jimmy | kind=text
+一个你这个肯定是治标呀，我们就是先尝试各种技术路线，然后你就告诉我就可能是我的开发需求太超越市场了，你就告诉我就行了。我只想研究一下现实，对吧？你把一些路线都尝试一下就行了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Nm4FsN8k7W7mSH2ewNPJs9 | t=2026-12-26T00:29:12Z | who=jimmy | kind=text
+呃，我没太懂你说的这个租是什么意思？我们不是一直在租吗？你是叫我加钱充值余额的意思是吗？你还是说你要另外租一个东西呢？而且为什么要两个小时呢？我的天呐，你为什么要整整两个小时呢？以前不是这那种使用一下就等个冷启动吗？为什么不能我们就是我们项目这样正常的给它使用着呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UssvpztrnKuc55GEct2DvG | t=2026-12-26T00:30:50Z | who=jimmy | kind=text
+呃，同时的话，你另外做一个事情就是，呃，现在的那个首页，呃，底下底部你其实能看到比较的丑陋那个安排的位置，就是把它这两个比较的居中，就是那个 Profile 跟那个 Home 首页那两个按钮。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Y2s7LCFVANJ4Lj1rgMHQg5 | t=2026-12-26T00:32:22Z | who=jimmy | kind=text
+呃，话说你现在尝试呃路线的话，你应该是从最有可能、最有把握的一个开始尝试的，对吧？然后你觉得最有可能呃就是效果好的，你现在试了一下，我们看了一下，也不是很那个什么很很极端的效果好。那恐怕。呃，可能接下来你稍微试试两三个路线，你就会比较的呃，就是不太抱有希望了吧，对吧？呃，这个可能性小的，希望小的，你也不会去尝试了吧？我刚才说叫你尝试各种路线，我倒也没有什么很严谨、很严格的呃，去一种固定的要求你，就是说你自己也看着办，然后最后汇报给我。然后你可能大概率会说，呃，我是我的要求太高了。然后我可能再退而求其次，选一个效果还过得去的，也有可能我彻底放弃这个呃开发需求。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Dmmwgdew1qxwA9wmQEd1QP | t=2026-12-26T00:39:13Z | who=jimmy | kind=text
+我没太懂 nano banana 这个概念，就是说它像个 API 一样是吧？我还得要看它公司脸色是吧？它不能像一个死板的工具植入到我的工作流里面是吧？那什么能够呢？就好像那个 ControlNet 那种东西，我就觉得很适合，因为的话，哎呀，不受控真的是一种很不优雅的一个选择。对吧？一个东西，一个工具，它不受我们的控制，那我们以后长期开发还要考虑它，这就尽量的试图试图避免一下吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JHUA2uSvkpV7SCepYmLRkQ | t=2026-12-26T00:45:08Z | who=jimmy | kind=text
+嗯，那个先问就先问吧。那前问有什么限制呢？比如说刚才你说那个谷歌 Nano Banana，你说会拦截某些东西来着露骨图
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FQTp6GAvzuqEBbKKyGZ2KM | t=2026-12-26T00:45:38Z | who=jimmy | kind=text
+呃，怎么要一美元呢？三十 GB，你那个不是云盘吗？你怎么装进千问要要花钱的，对吧？运转 GPU 不是要画图才需要收钱吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6F3Q3UJGDG37ZjdZtMjqMfm | t=2026-12-26T00:51:08Z | who=jimmy | kind=decision
+[决策卡片] 给 Luna 加一段:改图时多写一句给千问的话? → 选：同意,加上
