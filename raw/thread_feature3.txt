@@ -2032,3 +2032,63 @@ OK，你同时搞这个事情的时候，刚才的事情你也记得同时搞。
 千问换别的呢。 反正做到的事情也就 一个物体 然后范围。罗列很多选择和特点
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT612QFE4C8mhizYWvFqLezwn | t=2026-12-26T14:21:58Z | who=jimmy | kind=text
 firered 呃，采用这个，把用这个替换掉千问
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69dh1Jy2Wmp1YYCVfHiVWPq | t=2026-12-26T14:25:04Z | who=jimmy | kind=text
+话说我们的工作流是提供哪两个底层模型来着？你一边干活一边回答我。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Tc6tBN4gAoUPAxYHsyrbLh | t=2026-12-26T14:32:18Z | who=jimmy | kind=text
+呃，打包完了没有？记得告诉我。你在做的事情要告诉我进度呀。虽然不至于每一个小动作，但是你已经等了很久了。不大不小的动作，你还是告诉我你的进度呀。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63fZ9WrzcdRccHHUWWy6SqT | t=2026-12-26T15:10:11Z | who=jimmy | kind=text
+以后平时也要花这么久吗？我刚才使用体验千问，感觉等的没有很久啊。我印象中可能两分钟不到三分钟，前文就呃该写画好了，甚至理论上还走了一遍工作流才改写的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63VFqWUpEjtYZ3PF9Lg21Pz | t=2026-12-26T15:15:09Z | who=jimmy | kind=text
+话说刚才搞那些版权 IP，我不记得我们是在哪个环节搞的了，该不会是那个呃工作流画图结束的时候，在图片识别上露娜搞的吧？我们应该是那个场记版那个提示词那里去呃识别这个版权 IP。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66oVBNvJwMk7p6gwWVaA4Zx | t=2026-12-26T15:41:11Z | who=jimmy | kind=text
+我满意了，开始收尾工作，收工。比如说删除掉千问，在云盘云端的存储等，呃，收尾的工作，请你呃开始。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62eWGRwPZ8XzFcjiTsag3eG | t=2026-12-26T16:05:06Z | who=jimmy | kind=text
+对呀，为什么会没有听准呢？我之所以换千问，也是因为有一次千问没有听准，我还以为是这个千问自身的问题。你先查一查吧，只查看代码。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LzVjYQNzy2WE5Zm73mFnPx | t=2026-12-26T16:08:16Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61mMv9FuYS9K2o4kGLmDodK | t=2026-12-26T16:30:28Z | who=jimmy | kind=text
+我感觉是技术原理和架构上的问题。我们好像选定范围就搭配那个提示词，就给它呃覆覆盖了原有的原有的提示词。你教我的做的这个尝试，我不喜欢做尝试，我想要先稳定的推理之后再做尝试。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NnBQxCWpoNNH1bqZFQeM5u | t=2026-12-26T16:32:19Z | who=jimmy | kind=text
+我不是想要跟你一对一的，呃，互相辩驳。我是教你朝着我点醒的方向去思考，把你思考的结论告诉我。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CVfCDHmRYFFSkQheTXnNht | t=2026-12-26T16:37:09Z | who=jimmy | kind=text
+呃，你自己思考核对一下吧，我也不知道你说的这条路对不对劲。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68AiNbX1bPSssG3wQqCdumd | t=2026-12-26T16:38:40Z | who=jimmy | kind=text
+哎呀，你先讨论出解决办法吧，你别急着施工了。你这现在不是说还有问题没有讨论、思考、给出解决办法吗？你这不是现在的意思，不是这样吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62ZRURhWmD1mb4Xeby5HS8q | t=2026-12-26T16:49:26Z | who=jimmy | kind=text
+同时用两个。 第二个是 FLUX.3 Klein。      根据最开始第一次生成第一版图片还没改图的时候用的提示词猜测是动漫还是写实来切换。    打印章 动漫或写实
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AaFNfMPfXc8Fe2Txga5FZj | t=2026-12-26T16:51:41Z | who=jimmy | kind=text
+这番话写给哪个环节的ai
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63BQqB9zXrxLCrq7EDief7Y | t=2026-12-26T16:52:38Z | who=jimmy | kind=text
+话说英文描述是啥。 为啥需要这个。提示词 是 danrobu风格还会写英文描述吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LdzymdtASRVDXLzFxwJ97E | t=2026-12-26T16:56:21Z | who=jimmy | kind=text
+你浏览器打开好
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RddEkRzm93BCRz9v3AkvR2 | t=2026-12-26T17:03:05Z | who=jimmy | kind=text
+好了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65N9ZAhCo6uPXHbd55V9sab | t=2026-12-26T17:16:39Z | who=jimmy | kind=text
+好了吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GwXmTeXe3LLdqjY5U9cahf | t=2026-12-26T17:46:11Z | who=jimmy | kind=text
+进展怎么样了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6648zFTSNmVir6b48hxLRbt | t=2026-12-26T17:52:09Z | who=jimmy | kind=text
+满意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QBsXxRCwXNrNx3ibbZqPbW | t=2026-12-26T18:09:47Z | who=jimmy | kind=text
+进展
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LwnnRDBiQ1esuxxWKDTFQb | t=2026-12-26T18:25:43Z | who=jimmy | kind=text
+啊，做呀，这个能提速肯定提速呀，就跟那个签问的时候一样，对吧？什么东西都准备好，到时候开机一下子就用最快的速度尽快的开机了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HqnPYGwYLYd1APp1u2j5nw | t=2026-12-26T18:42:06Z | who=jimmy | kind=text
+进展
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68GKHc3s8XDvFDwJbCNcQHb | t=2026-12-26T18:58:54Z | who=jimmy | kind=text
+进展
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6B752QBgrVGxcPQzSoK81L2 | t=2026-12-26T19:23:11Z | who=jimmy | kind=text
+到目前看来已经搞完了，告一段落了。然后你稍微回顾一下，看看有什么要收尾的代码，是不是要写的？啊，收工了，做些准备收工的工作。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Df1uKDNqWcJ8otwQm4YyJ4 | t=2026-12-26T19:48:43Z | who=jimmy | kind=text
+呃，就在刚才我试了一下，然后生成了之后，生成出来的就是也没有任何的报错，也是生成出来了。但是你看，就是长这个样子，生成出来就就成这样了。
+
+[附件：30aa27867631baae21acd224d02806b9a33316ed.png（file_015rB5Rm4DUWFW5r61tr1LUY）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NWnxtSuGTFoCXZW9kGPxrT | t=2026-12-26T19:52:45Z | who=jimmy | kind=text
+你是说这个环节它是先走了一遍那个改图模型，然后又去了一遍工作流，然后工作流出来的那一瞬间就到了 Luna 那个图片识别是吗？那你这个算是生成失败了，那你这个要退钱啊！你这个代码。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6S3SGgEeWNRS1u1VeQTf4Nc | t=2026-12-26T20:12:47Z | who=jimmy | kind=text
+我不知道什么意思，这两个选项什么意思呢？什么放回呀，什么撤下呀，什么的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WYRQndK2RGMo99Y6YoxSZR | t=2026-12-26T20:13:36Z | who=jimmy | kind=text
+呃，这个不要放回啊，露娜它是一个最低的底线。反正用户不要看到。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VRCDwGKsitUFQEid5LreyP | t=2026-12-26T20:19:52Z | who=jimmy | kind=text
+这个环境 luna。 限制。原文
