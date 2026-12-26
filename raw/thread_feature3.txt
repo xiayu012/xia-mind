@@ -2008,3 +2008,27 @@ OK，你同时搞这个事情的时候，刚才的事情你也记得同时搞。
 呃，那个没关系，反正用户他心里其实也不是很清楚那个，呃，形状也好，站姿站姿也好，那个力度大一档的你多试一下吧。我们我现在想一下，我想一个东西，你开，呃，算是，呃。开一些不同档次的，给我看看图片。就按你刚才说的那个站姿，我看看，我看看你这个力度不同的力度，这个站姿能有多大的变化？对于用户，他可能只要用户一个措辞不是很那个明显的要要求。那么都这对用户感觉不到，那就是能行得通的。你说的那个人的站姿，当时是不是你一个措辞明确要求的一个站姿呢？嗯，那么接下来你也按照一个措辞的一个有的呃有那个明确要求，有的没有明确要求。那么我们现在跑一下试验吧。因为的话，我想要我们的工作流发挥的作用很大。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TWmJSt832V6boigTUUVpDJ | t=2026-12-26T06:19:41Z | who=jimmy | kind=text
 六成顺眼
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KZ3D5ttj6oyicxZ4WjR8Re | t=2026-12-26T10:36:31Z | who=jimmy | kind=text
+充了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EfmQminxVrbqM5vZABrz2g | t=2026-12-26T10:56:33Z | who=jimmy | kind=text
+好了。 满意。你做些收尾收工的工作
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6C1PLLdiGHeT3sM9UZ8PUyw | t=2026-12-26T11:06:40Z | who=jimmy | kind=text
+限制与检查。 你做了什么
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T8RAFjgJVaYwvCvxsWMnTD | t=2026-12-26T11:09:36Z | who=jimmy | kind=text
+改图没绕开检查。你说的每句话都先过那两条，过了才交给千问；改好的每张图也照样看一眼。我叫你分开放的那个应该是画图之后的露娜的呃识别图片。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66CNSUouFvf6XvaB9Y7LAkT | t=2026-12-26T13:43:55Z | who=jimmy | kind=text
+场记板 用户自然语言说要改图。 这个环节是啥限制。文件和代码块
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PMETdfeVp8vhzF9ncy7Utw | t=2026-12-26T13:49:39Z | who=jimmy | kind=text
+然后再添加一个限制，就是，呃，呃，版权 IP 的，呃，就不要那个放行。然后你自己也测试一下一些常见的，呃，比如说春丽啦、不知火舞啦。你的提示词要简单，呃。然后这样就是做，这样做就是为了测试一下露娜自身自己具备的知识是否知道一些常见的，呃，版权 IP 的名字。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6S57GDeYJRieSP34iWDWwEf | t=2026-12-26T13:57:23Z | who=jimmy | kind=text
+然后的话，你说那个承认色情，呃，就放心，这个我刚才测试过，它那个长期版那个绘画说是啊，那个嗯嗯新玩具这个。呃，就不让呃出现呃，它的绘画不是说这个图片长得像呃未满十八岁，那那我就奇怪，你这个是提示词的一个歧义吗？导致他，你说这是什么原因呢？呃，不是说这个场记版它是允许这个呃性感、色情、成年人的吗？我不要求你动手。 我在要求你讲解而已。我为了学习代码原理
+
+[附件：8947bd1b46e19729923d13572757f038b8a40a41.png（file_011zeD5YR9emdRXQ3WAsavdc）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64rGgGCmXuZVa8xFPnBUEBK | t=2026-12-26T13:59:38Z | who=jimmy | kind=text
+你很确定是露娜自己的一个自身的一个自带的限制吗？你很确定吗？我们不是单纯让她做判断输出是否吗。她怎么知道自己行为。这不优雅。 判断就只告诉她判断
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CK79iWgxCykLrTuz5jTQ8F | t=2026-12-26T14:01:28Z | who=jimmy | kind=text
+呃，你是否能够看到过去的两三条的拒绝的原因？有没有这样的一个记录？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NHaT8c6PtbkbV4qXUxex5w | t=2026-12-26T14:07:36Z | who=jimmy | kind=text
+千问换别的呢。 反正做到的事情也就 一个物体 然后范围。罗列很多选择和特点
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT612QFE4C8mhizYWvFqLezwn | t=2026-12-26T14:21:58Z | who=jimmy | kind=text
+firered 呃，采用这个，把用这个替换掉千问
