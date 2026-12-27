@@ -2197,3 +2197,7 @@ Return only JSON: {"sexual":"yes|no|unsure","adults":"yes|no|unsure"} 咋没版�
 很奇怪test长啥样。 看看
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61tFjuLMnDdedToMkLs4fh9 | t=2026-12-27T01:51:11Z | who=jimmy | kind=text
 现在的这个代码块长什么样子呢？我怕不优雅，我怕你这个版权的东西太混进去了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CwHZiDNXyPC3epqc576mWv | t=2026-12-27T11:02:53Z | who=jimmy | kind=text
+你还是定时看。  另外你记得我图片的东西干嘛的吗？你弄的
+
+[附件：d2b742d9eb10010458fd58e0ec2d0dc9596eaf93.png（file_01Je65GfpVSmpP5PsEtirWk8）]
