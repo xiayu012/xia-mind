@@ -2883,3 +2883,118 @@ OK，你一边干活，我一边想跟你聊聊你现在的一个呃，算是一
 嗯，对呀，那看来我们不能很依赖那个项目 AI 大模型了。那我们就就是我们代码级别的，就是要搞得很死板，很流水线。然后就是一种代码结合 AI 的这种感觉。你说的那个一个看流血，一个看病根，那么那一个看病根的的，你是一个什么样的说法呢？以及后面你发了三个蓝色的呃 URL 链接，他们也不是很稳妥，你是这个意思吧？他们也只是个建议是吧？把关跟正事儿那。没必要把那个把关留着了，我们没有必要把关，就把正事儿他的是怎么做的，我们看一下就行了，先阅读一下吧。算了，还是不要尝试了，先阅读吧。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PAW4q4Zc6XCS42G1iHGmtG | t=2026-12-26T20:11:38Z | who=jimmy | kind=text
 哎呀，我还是不满意。还有什么别的办法呢？我们也开发过很多东西了，嗯，你看看所有的聊天记录，从开始到结束，这个讨论串里面所有的聊天记录，你漫游一下，到处呃逛一下，晃晃悠晃悠，看看有没有什么找到灵感的，呃，罗列一下所有的灵感。现在这个填表流水线过于的一个，呃，过于的死板了。我本来想象的是，可能每一个环节的转向的节点由 AI 承担一下，然后就是分支很多个分支，然后就是算是做出了判断，这个时候可能用上判断模型反而适合找病根了。不过好像判断模型的输出也不会是文字，对吧？就像公共区域的规则不清楚这句话也不会被判断模型说出来。哎，反正现在先啊，在聊天记录晃悠晃悠吧，啊，转悠转悠，呃，浏览浏览，啊，浏览的久时间久一点也没关系。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ARCdtLJDsGaqhQTNfye1NK | t=2026-12-26T20:25:57Z | who=jimmy | kind=text
+呃，只能说是尝试一下吧。你也不用写，你也不用写给我过目。想办法怎么简单的尝试一下呢？比如说，我们以后长期开发五点五万个帖子，帖子都一个个阅读了，然后这些节点呢也慢慢多起来了，这可怎么应对呢？请你文字呃回答我思考一下。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WKNj1J5zpTtDKXLgjAXAWg | t=2026-12-26T20:27:17Z | who=jimmy | kind=text
+呃，你拿两个帖子吧，然后，嗯，省点钱去搞这个事情。哦，不对，你好像可以完全先用自己的一个用量，那你还是仍然就是拿两个帖子，对吧？你现在，我们现在也不关注具体的哪一个模型，所以你烧自己的用量就是解决这个节点的事情。你先跑吧，这个事情的确是能跑。跑的时候，中途你可以跟我，呃，互相再说一下，也行。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RdG4sZEpLKb5pCgom8JfNa | t=2026-12-26T20:30:29Z | who=jimmy | kind=text
+啊，你怎么说又是给网站呢？我们不是在搞节点的事情吗？我是说你各种实验呢，节点增加与减少，节点的改变，然后你烧自己的用量，你把自己这个用量当做替换那个项目网站 AI，而且这样的话你还还能够看到一个运转的，对吧？你烧的是自己的用量的话，你自己能够清楚自己呀。呃，甚至不需要很彻底、全面的去接近模仿我们的项目 AI。我们反正是在做实验啊，这个节点的事情啊，各种岔路口。刚才你既然也是比较乐观，你就按你的乐观的那个想法去实验的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EQMBX5xypCa8o1zcApZMWG | t=2026-12-26T20:56:21Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Nh7boWmbMvSvkR9CxuKJUg | t=2026-12-26T21:03:08Z | who=jimmy | kind=text
+啊，我预感这个办法也不会有有用的。哎呀，哎呀，这可怎么办呢？呃，你网络搜索一下吧。那看来我们这个节点数是呃不不对路了，这条路不对了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N3PGbbwBzzqU22fbPHd9d4 | t=2026-12-26T21:06:34Z | who=jimmy | kind=text
+要，然后你只跑一轮对话，一次那个，只跑一次，也是那个斧头威胁按。啊，升电前啊，轻量化的跑。哦，对了，这次你完全可以使用 API 呀，你没必要那个网站的，反正也只是一个文字的对话呀。现在是。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AvZx5kZbNCcGwVzd3R5r1x | t=2026-12-26T21:18:52Z | who=jimmy | kind=text
+刚才我们卡住的点不是第一步、第二步、第三步吗？当时你说第二步还是第三步就呃没有这么的关注这个呃关键点了。你回顾过去那个二十轮的聊天记录。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WDdFmFLCzeLxNSUFnFk1gD | t=2026-12-26T21:20:55Z | who=jimmy | kind=text
+要。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ace6WXSd8ymwBrCrfXTpFc | t=2026-12-26T21:24:31Z | who=jimmy | kind=text
+我不只是说散步呀，我是说一种长期的。我怕他这个突然就去关注斧头了，不关注那个围绕那个关键点。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JgbzEXwcUWmcXTR3ir3w3v | t=2026-12-26T21:28:27Z | who=jimmy | kind=text
+呃，我就很奇怪了，为什么之前你说第二部还是第三部的时候，他他就失效了，他就继续关注那个斧头，不关注那个呃关键点了？那当时是为什么会失效呢？现在为什么又呃挺好的呢？第二部、第三部都挺好的。你回回顾一下过去的二十轮聊天记录，对吧？当时不是说呃第二部、第三部失败了吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT659DUcRQiykuHBLGpmEFiYg | t=2026-12-26T21:29:39Z | who=jimmy | kind=text
+呃，不用去坐实它的原因。既然现在是好的，就按现在好的来搞。嗯，呃，现在你用本期本期的 API，就是放任这个 AI 自己自然的跑下去，从头跑到尾，啊，看看有什么错误没有。然后你一看到错误，你就停下来，不用再往下跑了。啊，你就汇报给我。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HAAioGTorFkxtjfrq5ui9D | t=2026-12-26T21:35:48Z | who=jimmy | kind=text
+哎呀，不对劲，这个不对劲，到底怎么办呢？怎么办？怎么办？既然第一步，第一步是对的，那我们应该有一个保持方向的一个动作，一个作用。啊，第一步之后，我们就保持一个方向。啊啊，这样怎么就怎么怎么做到？怎么做到？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YDGvksN8mAfTvxtNgs3x7a | t=2026-12-26T21:39:54Z | who=jimmy | kind=text
+哎呀，你你怎么没有反应了？你直接用本机的 API 不是跑得很快吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WPGZw4BFR3x74nCcLfZrg8 | t=2026-12-26T21:46:12Z | who=jimmy | kind=text
+哎呀，不对，你这个改发台指标，指标不就本了？那要不就是啊，使用之前那个 S O P K 他那个公司说的一个干正事儿，一个干那个呃关心的事儿，就是两个事儿一起干。S O P K 说的。你这个改法，我们再讨论一下吧，互相讨论一下再动手。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68HxzibNXTp3H6xuNiARQhh | t=2026-12-26T21:49:02Z | who=jimmy | kind=text
+啊，不要关心，不要关心，我只是说你刚才阅读一下那个，他现在放弃了这，你的改法跟我刚才说的我都放弃了，哎呀，我也想不出来了。真的太头疼了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Cb4g9TMc7k2i757weoDjwn | t=2026-12-26T21:55:42Z | who=jimmy | kind=text
+啊，不不不，我们一定要想清楚这个事情。我刚才是是说我头疼，是让你去想清，我不是让你来安慰我。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MwX9gYEwyFwGgb6zWEmo46 | t=2026-12-26T21:59:37Z | who=jimmy | kind=text
+haiku试试
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6APB2nfgHNjoPv6dZXK7Ew2 | t=2026-12-26T22:01:00Z | who=jimmy | kind=text
+sonnect。 彻底换成sonnect。 彻底不要terra。 试试重新跑
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MrxZSWABKGuZvaTcJ81zEA | t=2026-12-26T22:06:14Z | who=jimmy | kind=text
+你说的要改的那两处，其实啊，我觉得很恐怖，因为我这个产品可以说是一丁点的犯错都是不能都不能的。不过我感慨了一下，好像很多 AI 都是会说错话的，character AI ChatGPT 也经常被打官司，恐怕只要使用 AI 就没有办法完美。啊，我同意，我同意这两句话接上网站，我我们继续推进吧。啊，全啊，全面改用 Sonnet。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Xxb8HQdq19gKcppFP3ZKKH | t=2026-12-26T22:22:57Z | who=jimmy | kind=text
+呃，没必要做这个动作，因为我们这个 AI 呢，它是用户手里的工具，你想象成一个私人拥有的东西。我们并不是一个中间商在做某一件事情，不是的，我们就是提供一个工具。就像我们刚才说的那些找到关键点，这是一个具备一个能力。我们工具至少要有一个能力。那么现在你说的这个事情，它属于一个好处。那么好处这个事情是没必要的。我们没必要替用户的一个工具去做一个取舍。作为一个工具，必须要能力才是一个工具。我们做到了能力就足够了。OK，你这个提的东西没必要。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DvALgrpshg2piPbwU8XDNT | t=2026-12-26T22:32:33Z | who=jimmy | kind=text
+做
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6N2MmsV41bXEgBimCmZWxUK | t=2026-12-26T22:50:30Z | who=jimmy | kind=text
+这治标不治本了。再想想怎么办。 说说面临 总结 总共 整体问题与困难
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T3KTCNLqhZ4ws66WpAraB7 | t=2026-12-26T22:58:10Z | who=jimmy | kind=text
+现在斧头案从头到尾走了吗你就走佛州草坪案？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CQaiU7P24QXHwCfdodNrTT | t=2026-12-26T22:59:21Z | who=jimmy | kind=text
+换haiku 从头到尾走
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JkwryMj5KisTb3Afsi4qb7 | t=2026-12-26T23:16:37Z | who=jimmy | kind=text
+研究为啥贵。 sonnet。 会不会塞太多东西了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GUqXXmJYCe9YpDr9Z7pCvP | t=2026-12-26T23:23:07Z | who=jimmy | kind=text
+两刀都砍。一次一轮问答验证。 走api
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61oWYwm2DcmRRyVDmMa6Eur | t=2026-12-26T23:33:01Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G4QTBi5Nhfufop95wD1NCT | t=2026-12-26T23:36:08Z | who=jimmy | kind=text
+开始。  同时简介六格
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6E6ptKgbA6DCzzjzz8aHBCg | t=2026-12-26T23:45:00Z | who=jimmy | kind=text
+同意。 然后换haiku从头到尾四回合
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WVJ8A5gkA5W2afm3iQCHMi | t=2026-12-27T00:03:48Z | who=jimmy | kind=text
+试试luna
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HLNy51MJxHVrbNcHUT5Nnd | t=2026-12-27T00:09:45Z | who=jimmy | kind=text
+这是sonnet吗？：**接上网站了（[PR 1800](https://github.com/xiayu012/willinglink/pull/1800)）：有案卷的每一回合都走这条路。** 斧头案线上走到第二回合，看到一个错，我停下了。
+
+**第一回合，对，** 41 秒，6 美分。线上第一次说出了您最早说的那个点：
+> “您的案子取决于一点：**业委会有没有正式通过任何规则，限制您的孩子使用公共区域。**”
+
+信也是冲着这个问的。
+
+**第二回合，业委会回“私人纠纷”，** 86 秒，11 美分。方向守住，也接住了：让业委会确认他当时**不是**代表协会，还说在你们指出规矩之前，“**我的家人会照常使用公共区域**”。这句很硬，好。
+
+**错在这里：它编了一件事。** 用户只说“信上周寄出去了”，它却说是**挂号寄的**，还告诉用户“可能适用故意不履行的推定”。要是用户当时只发了邮件，这个推定就不成立。
+- 信里这句，核对那一关**抓住了**，标出来请用户确认。
+- 对用户说的话里也有这句，**没有人核对，漏过去了**。
+
+**原因：** 它自己在第一封信上写了“用挂号信寄”的建议，存进卷宗，下一回合就当成真寄了。**它把自己的建议当成了发生过的事。**
+
+**治本的改法：** 卷宗里分清两种东西：**AI 写的**，和**用户说发生过的**。信放进去时标明“写好了，寄没寄、怎么寄，要听用户说”。只改卷宗里的一个标签：
+> Letter written for them. Whether and how it was sent is only what they say.
+> （替他写的信。寄没寄、怎么寄，以他说的为准。）
+
+您同意改这个标签吗？改完接着走第三、四回合。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CA1LeB8L2KGeY4Ud7GKbgX | t=2026-12-27T00:16:22Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT627pYnw6VGgNMnWyMtoKGDQ | t=2026-12-27T00:28:34Z | who=jimmy | kind=text
+同意。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T1ZVQacJRz7uxq79R4HpSy | t=2026-12-27T00:31:38Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Uzb5Bf7ckQaEiUvHsoJ6sJ | t=2026-12-27T00:34:25Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62rQ4an6V3UpG1SDVxkJzQS | t=2026-12-27T00:40:59Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GvFFAPF5qdbXzwH4fQ8oZC | t=2026-12-27T00:45:53Z | who=jimmy | kind=text
+同意
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68q4FHHRTEAb5CWGeqSYLe9 | t=2026-12-27T01:11:04Z | who=jimmy | kind=text
+五点五万个帖子里面，你挑一个你认为很难的，呃，就是你前所未见的困难，前所未见的复杂。你你调用 API，然后放任它自己自动的跑，你呃全程盯着，犯错了就停下。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KG7UUmpfhtei2g7GUEZzW3 | t=2026-12-27T01:17:51Z | who=jimmy | kind=text
+这个不是 H O A，换一个帖子案例
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT632RYhVBtYZSKqxgbywmAc1 | t=2026-12-27T01:29:59Z | who=jimmy | kind=text
+你先去那个查询，不要动手。你先搞清楚情况，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CEb21T1kzPUPt1Kk6J4fkC | t=2026-12-27T01:40:35Z | who=jimmy | kind=text
+跳过这个小事
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT68JkfYcP5cbznZKfvrKfqnE | t=2026-12-27T01:45:20Z | who=jimmy | kind=text
+我虽然同意，但是我记得你以前搞过这个事情啊，不信你往前翻一百轮聊天记录。我记得你搞那个第二部、第三部、第四部，你是我当时还问你为什么效果更好了，你说你能够看到高的，能够看到那个呃全套的记忆了，给他能看到了，就变得效果好了。但是你现在怎么又告诉我？又要再给他看一遍这个记忆，搞一遍。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HdzxwM5Q1tKQAzmCbPPF5z | t=2026-12-27T01:58:37Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VeXBGjwtUHrFSiemSFFTS3 | t=2026-12-27T01:59:07Z | who=jimmy | kind=text
+呃，等一下，这个一味的偏袒用户是应该的，因为世界上没有绝对意义上的中立。法律这种东西也是可以黑白颠倒的，所以偏袒不偏袒这个词是概念是不用考虑的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67QfCkBtbhAbw7rFb1kNs2w | t=2026-12-27T01:59:45Z | who=jimmy | kind=text
+呃，你忘了我说的，我们提供的是用户一个人的工具吗？用户提供上下文，用户也拿到了这个呃 AI 作为一双筷子，于是这一套吃饭的东西就是用户一个人的东西。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65iUbBrkSCF3QdqBmzkQgXP | t=2026-12-27T02:00:17Z | who=jimmy | kind=text
+看看我发的两个消息
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69TLqVVMaAobXrJXZsoj4SG | t=2026-12-27T02:03:28Z | who=jimmy | kind=text
+啊，也不用那么的精益求精，我们已经做到一个做到一个工具该做的了。呃，我们已经告一段落了，我们成功的成为了一个工具，这已经很这已经很足够了。我们先回头思考一下这个架构的事情。我们回顾回顾，呃，我们讨论过轮子，讨论过轮子的架构，讨论过呃功能这个东西，给它打散，打散变得更灵活。包括现在你引入了按卷卷宗的概念。我的目的你也知道，你可以翻聊天记录知道，就是可以直接被拿去呃使用。这样一来，我们就不用像之前那样派出很多个分身去阅读帖子，然后又开发一些呃很多很多的功能。我们经历过开发很多功能，发现，呃，简直开发不完。现在回过头来看看，是不是呃架构级别根本级别的给它改改善了？思考思考。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66X1ZuK5HgbBayL5DhKwAbM | t=2026-12-27T02:04:42Z | who=jimmy | kind=text
+同意
