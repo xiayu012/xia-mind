@@ -2201,3 +2201,21 @@ Return only JSON: {"sexual":"yes|no|unsure","adults":"yes|no|unsure"} 咋没版�
 你还是定时看。  另外你记得我图片的东西干嘛的吗？你弄的
 
 [附件：d2b742d9eb10010458fd58e0ec2d0dc9596eaf93.png（file_01Je65GfpVSmpP5PsEtirWk8）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PCuqFcYnfjcYZeB1vBEv3o | t=2026-12-27T16:58:17Z | who=jimmy | kind=text
+你查一下谷歌的批准，呃，通过审核通过了没有？我一定要直接使用两个新的那个模型，旧的两个模型我是一定不使用的。你直接删除好了，该干嘛干嘛，我是彻底抛弃了。我哪怕我哪怕是，呃，完全回到最原本的，只用一个工作流，我也不会使用那两个工作流的，就是跟前文一样的那两个改图的。在前文之后，我搞的两个模型，你彻底的给它删除掉、撤销掉。现在搞的这两个 Z Image，还有另一个在等那个谷歌审批的，呃，这两个才是我想要用的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BDdYRNXmxRCP4BCP2aafd4 | t=2026-12-27T17:10:09Z | who=jimmy | kind=text
+怎么查这么久
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AbUMzHWtq6imhDbw8ND6rC | t=2026-12-27T17:12:25Z | who=jimmy | kind=text
+你网络搜索下他那个审批要等多久？会不会别人用了别的操作？就审批通过了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69ftb5fhXcNkP5KbbAapv2T | t=2026-12-27T17:36:02Z | who=jimmy | kind=text
+[附件：229594765f277144a1f01bae002d533739274c1b.png（file_01KNcPbfknduqpY6qrg7aPgu）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HTvirybXLnng7Ae6QfdxBZ | t=2026-12-27T17:38:52Z | who=jimmy | kind=text
+啊，我点击了，然后到了一个复杂的页面，你来替我这个点继续点下去。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67jdTyiw9FHL9ybmFojXHUq | t=2026-12-27T17:45:40Z | who=jimmy | kind=decision
+[决策卡片] 用 “Yu Xia” 这个名字,替你同意谷歌条款并提交吗? → 选：同意,用 Yu Xia 提交
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GvcPQo8bbryfzgmRERwdeL | t=2026-12-27T17:51:23Z | who=jimmy | kind=text
+你现在搜索下这个东西，最近普遍大家要等多久呢？我已经等了三天了。
+
+[附件：c16ffa3b56dc8e95e83b771b3d1ccc8c2e932bfa.png（file_01WxxhbkhbMTz2KPuwk4jBWc）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ahonf16iUpBDYXYR6oWeA7 | t=2026-12-27T18:15:55Z | who=jimmy | kind=text
+呃，感觉安装了刚才那两个模型也还是阅读不太懂啊。呃，我说我的原话是说出现一个人，呃，按摩她。结果变成了，呃，出现一个人，然后被按摩。它这个，如果说是一般的大语言模型是不会这么理解的。我肯定是先看到了这个图片，然后才说出的她呀。
