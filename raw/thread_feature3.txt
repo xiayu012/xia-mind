@@ -2219,3 +2219,33 @@ Return only JSON: {"sexual":"yes|no|unsure","adults":"yes|no|unsure"} 咋没版�
 [附件：c16ffa3b56dc8e95e83b771b3d1ccc8c2e932bfa.png（file_01WxxhbkhbMTz2KPuwk4jBWc）]
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ahonf16iUpBDYXYR6oWeA7 | t=2026-12-27T18:15:55Z | who=jimmy | kind=text
 呃，感觉安装了刚才那两个模型也还是阅读不太懂啊。呃，我说我的原话是说出现一个人，呃，按摩她。结果变成了，呃，出现一个人，然后被按摩。它这个，如果说是一般的大语言模型是不会这么理解的。我肯定是先看到了这个图片，然后才说出的她呀。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XfKcTRMy4MVpcHMH3gnbK8 | t=2026-12-27T23:27:42Z | who=jimmy | kind=text
+呃，就在换上了两个新的模型之后，我又重新生成了新的东西，然后我又去那个呃场记板自然语言试图给它修改。啊，但是这一下他就更差了，更差了。哎呀，真是太头疼了。呃，那么大家成成熟的都是怎么搞的呢？我感觉呀，哎呀，自然语言给它改图实在是太困难了，就连业内、行业内专业的他们都得要，呃，经历一番那个折腾呃和学习才敢。所以说这是一个比较专业的事情，我猜是。你网络搜索一下，然后也看一下项目代码是不是哪里有什么问题没跑通啊之类的，效果特别的差。我刚才尝试了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PBJmF8Fc3wgKrioTZPSEJ7 | t=2026-12-27T23:33:55Z | who=jimmy | kind=text
+啊，不要划圈，不要划圈，这个呃用户的交互从来没有体验过。不要做划圈，这个很很不很不优雅。呃，批量导入你肯定要用上我们新的两个大模型了，你呃就是呃把代码写好，呃，因为以后长期也要，说不定更换模型啊之类的，你懂我意思吧？你把你把代码弄得优雅，你不要显得很分开，你懂我意思吧？就是呃接上去接的对劲。呃，现在你动手吧，我要搞那个批量生成导入了，我试一下两个新的模型，可能对于改图的确会比较有帮助。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QLti1SSx9XRHz5kCvru56B | t=2026-12-27T23:37:53Z | who=jimmy | kind=text
+恢复。     另外，新模型只管画新图，换上以后改图不会跟着变好。改图那一步要另外改。这个我记得是对改图也有好处的，因为用了新的模型，当时画了草稿，就更容易能够听得懂。这两个模型，一个负责听，一个负责听，一个负责画草稿，是这个原理对吧？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DN6j6nviQAySAHWnFCDkEU | t=2026-12-27T23:51:28Z | who=jimmy | kind=text
+我还是不懂你什么意思。你意思是很失败了什么？我的目的达不到什么？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Qr49MQSyNasaVCqm3kZDRW | t=2026-12-27T23:52:17Z | who=jimmy | kind=text
+有一点不能不一样是能够接受的。你应该很了解那两个新的模型的一个作用。如果说不起作用，那不就没用了吗？你这个意思，它就是一个失败呀！我的目的没有达到呀。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6YYnkHg96ZM65juRKz7Jqxn | t=2026-12-28T00:14:52Z | who=jimmy | kind=text
+你也尝试你提示词 做到 试试 动漫风格 现实风格 都试试。 效果怎么样。 然后告诉我就行。不用动手改进
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EtVB3WD1xoynPW8fgCppnJ | t=2026-12-28T00:28:08Z | who=jimmy | kind=text
+改图这一步，写实和动漫都是 Z-Image 在听、在画，你的模型再修一遍。动漫那个 T5Gemma 只管新图。   呃，以上你说的这些我都不懂啊。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69DJUSi8nXwFDXL27cc3Eov | t=2026-12-28T00:40:39Z | who=jimmy | kind=text
+luna不要圈。 会不会更好。反正都听得懂。 或者luna辅助新模型 按新模型听懂的去详细圈？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61rB3eaUXcRQ2HW5kTm7tui | t=2026-12-28T00:42:09Z | who=jimmy | kind=text
+我是说。T5gemma模型先听懂。 然后luna听命gemma模型luna仔细圈范围
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TrRLR3bzg93ZsBFiRoNvnk | t=2026-12-28T00:45:09Z | who=jimmy | kind=text
+你这个计划的话 gemma你认为发挥啥作用呢？我总觉得luna画的范围太大了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QmKTuVwNb4dyQWyxQCpABH | t=2026-12-28T00:47:14Z | who=jimmy | kind=text
+如果彻底撤掉luna画范围呢？既然 gemma帮助 能听懂
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Ltg3mTaPMhsriG49cnKxKK | t=2026-12-28T00:57:52Z | who=jimmy | kind=text
+改图听懂话靠的是 Z-Image，不是 Gemma。   什么意思。   轻重是什么
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RMtgbnFFE1LCz2qFnDNThQ | t=2026-12-28T01:00:25Z | who=jimmy | kind=text
+gemma作用
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6656GZnwgAvk1WMuqWRdQBi | t=2026-12-28T01:01:43Z | who=jimmy | kind=text
+都不搞
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LZqn9t9GfCrqML5eexoorN | t=2026-12-28T01:02:41Z | who=jimmy | kind=text
+不是不是。 都不搞那条消息是满意了。不是叫你撤回git改动
