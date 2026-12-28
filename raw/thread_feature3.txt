@@ -2249,3 +2249,7 @@ gemma作用
 都不搞
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LZqn9t9GfCrqML5eexoorN | t=2026-12-28T01:02:41Z | who=jimmy | kind=text
 不是不是。 都不搞那条消息是满意了。不是叫你撤回git改动
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JBLyPBbkCg9XFQY4V4aZmW | t=2026-12-28T13:53:02Z | who=jimmy | kind=text
+我尝试了两次那个批量导入都是失败的，而且没有报错。告诉我是为什么失败？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UytvForFQntkTSsrjmP1f5 | t=2026-12-28T14:02:05Z | who=jimmy | kind=text
+[附件：ac513c0fc71ae1fcfb0b8a332a90dc73d2da34dc.jpeg（file_01FFYUiEMW2jWGA8PYV9nYqR）]
