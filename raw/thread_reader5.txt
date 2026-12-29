@@ -1,0 +1,30 @@
+#source=thread
+#title=读帖 五号
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CpeurSSnrSymzzx7txUs5N
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6ERUCDrqNe6VjDVqzjd5VkG | t=2026-12-29T15:26:50Z | who=jimmy | kind=text
+muse你觉得和我们这个项目。它cover我们吗？它能力超越我们吗
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TdpYPYc8cti41xLRbh7J5v | t=2026-12-29T15:28:27Z | who=jimmy | kind=text
+但是我们的项目，我其实从心里是把它想象成给到用户一个人的工具。那我们跟 Muse 拉开的差距是什么呢？你说的那些，其实 Muse 也能做到，对吧？这个发个电子邮件啊之类的。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KwXX8oVNdJdKHsdhKCXCi8 | t=2026-12-29T15:29:13Z | who=jimmy | kind=text
+呃，对呀，我就是想要知道这个差距多大。你说很薄，你有什么依据呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SrAfGK67jhbCZ7M1eM6yxu | t=2026-12-29T16:22:56Z | who=jimmy | kind=text
+结论：另一个董事更接近对的。
+
+德州 Property Code 里没有一条说 HOA 能管公共街道停车。
+
+管公共街道的是市政府。Transportation Code §311.001、§311.002 写市对公共街道有专属管辖权，§542.202 写地方政府才能管停车。
+
+但有个灰区：如果你们 CC&R 明文写业主不得街边停车，HOA 可能按合同罚业主本人。这和管街道是两回事，能不能执行看原文措辞。
+
+2026 年 Shores at Lake Ray Hubbard 案就卡在这里，法院没一刀切，发回重审。
+
+所以：不能像交警一样贴条拖车。想罚业主，先让 HOA 律师看 CC&R 原文，罚款还要走 §209.006 通知和听证程序。
+
+你要回帖的话，这段可以直接发：
+
+> Short answer: the other board member is closer. No section of the Texas Property Code gives an HOA governmental authority over a public street — Transportation Code §§311.001–311.002 give the municipality exclusive control, and §542.202 lets the local authority regulate parking. The gray area is your declaration: a clear covenant may bind the owner contractually even on a public street, but enforceability turns on the exact wording, and the 2026 *Shores at Lake Ray Hubbard v. Lutz* decision left that unresolved. Don't ticket or tow; get association counsel to review the declaration before fining, and follow §209.006 notice/hearing either way.
+
+中文意思就是上面那几句。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PmY1ufb5iwn5Kt2XY5c7cc | t=2026-12-29T16:37:29Z | who=jimmy | kind=text
+不用了 放弃。 打住
