@@ -1,0 +1,16 @@
+#source=thread
+#title=写 Reddit 评论
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KPdVivoVqfB9Uxu1AYLVdd
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Qsjw4w6j7JAYgCgQ3DqhM4 | t=2026-12-30T02:10:58Z | who=jimmy | kind=text
+[附件：aac970026a8a379b25dcce9531de35d144fd031d.jpeg（file_012atbNNhiNEWynMPT5rjpY6）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61pkWN9EznvWXzMrvrZ4s1q | t=2026-12-30T02:15:06Z | who=jimmy | kind=text
+我好奇你的依据是什么呢？是不是我们这个项目一样的五个步骤？你，呃，请问你是不是一定程度上的运转了呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69P2Kd9dBGks4ERM456iVfs | t=2026-12-30T02:16:55Z | who=jimmy | kind=text
+呃，你少，你只要你少的是订阅用量，你可以使用的五步的。呃，你可以拆解使用，你可以调一调整某些步骤使用。因为的话，哎呀，我这个是一种商业，我们就是。说这五个步骤会使用的工具啦、调用的啦，都啊表明出来、提出来，都提出来，然后我就可以才有可能去告诉对方，我可以帮助对方，代替对方做出做出某某动作，比如说写某封信啦，比如说寄出代号信啦，比如说拍照了，对吧？我觉得工具调用还是要扯上的。刚才的话，你好像一种呃纯粹的一种 ChatGPT，那这样的话没什么实际的一个动手级别的帮助。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TgiyGs3YpxwwAsqtq24vLb | t=2026-12-30T02:19:00Z | who=jimmy | kind=text
+看一下中文的翻译，发一下。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VpBLzuH53myBD5CVbQSBNd | t=2026-12-30T02:21:56Z | who=jimmy | kind=text
+如果你们 HOA 是佐治亚州的非营利公司，而大会拖过了“财年结束后 6 个月”或“上次大会后 15 个月”（以先到的为准）还没开。  这个前半句话你考虑下大多数情况吧，你你看对方的语境，你可以你是可以去默认的，因为好像也没有什么引力性的一个 H O A 吧。然后的话，你后面半句话你扯的太那个法律条文了，没必要。对方也不是一个什么专业人士，你尽量的缩短，保留关键信息。呃，然后你改写好了之后，你再整理一下，去改写那个规则。你上面不是发了一个 rule 文件吗？那么我跟你之间的一个规则，以后就更新在那里面了。以后也是遵守那个规则，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Hw5b8sgHMME4GeAWBtgf6D | t=2026-12-30T02:23:23Z | who=jimmy | kind=text
+你最后几句话只有那么多能力，干嘛呢？你肯定是说出一个最小必要性的一个步骤去达到目的就行了，你不需要把自己介绍的那么详细，对吧？如果你用最短的路径达到了一个达到了一个作用，那多好呀，多吸引吸引人呢，也写进那个规则。
