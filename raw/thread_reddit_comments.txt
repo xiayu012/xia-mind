@@ -14,3 +14,101 @@
 如果你们 HOA 是佐治亚州的非营利公司，而大会拖过了“财年结束后 6 个月”或“上次大会后 15 个月”（以先到的为准）还没开。  这个前半句话你考虑下大多数情况吧，你你看对方的语境，你可以你是可以去默认的，因为好像也没有什么引力性的一个 H O A 吧。然后的话，你后面半句话你扯的太那个法律条文了，没必要。对方也不是一个什么专业人士，你尽量的缩短，保留关键信息。呃，然后你改写好了之后，你再整理一下，去改写那个规则。你上面不是发了一个 rule 文件吗？那么我跟你之间的一个规则，以后就更新在那里面了。以后也是遵守那个规则，
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Hw5b8sgHMME4GeAWBtgf6D | t=2026-12-30T02:23:23Z | who=jimmy | kind=text
 你最后几句话只有那么多能力，干嘛呢？你肯定是说出一个最小必要性的一个步骤去达到目的就行了，你不需要把自己介绍的那么详细，对吧？如果你用最短的路径达到了一个达到了一个作用，那多好呀，多吸引吸引人呢，也写进那个规则。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66CMmVUhcNQYQTrijnJyUnG | t=2026-12-30T02:24:18Z | who=jimmy | kind=text
+哎呀，这个费用不要说可能，就说通常。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6WVyBw1ZjTZya5sFH56e5Wo | t=2026-12-30T02:24:54Z | who=jimmy | kind=text
+那你就按法律的原文就说可以，因为这个事情的本质，大家都觉得是应该 H O A 出钱。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FkEZxiRSmgp9XrrKVYXyCZ | t=2026-12-30T02:25:57Z | who=jimmy | kind=text
+呃，你的规则里面也写一下中英中英文都要配套发给我看。然后的话，你还是没有扯到一个具体的干的事情啊！我最开始说了，我们研究的是一个工具调用的事情，对吧？你至少指出一个动作呀，比如说写一封电子邮件，
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69rViTzpdgkAqCQo97XxbAh | t=2026-12-30T02:26:23Z | who=jimmy | kind=text
+这个事情的话，你有没有调用的五个步骤，确定这个采取的动作措施？就是，请问是必须要求那个挂号信，还是电子邮件也可以呢？你有没有触发五个动作，五个步骤？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EjAV98QUsnCcK6huBk9Kwy | t=2026-12-30T02:26:58Z | who=jimmy | kind=text
+哎呀，也不能说是法院可以让 HOA 支付你的费用，因为并不算是你的费用，这个理论上它就是 HOA 本身的费用。哎呀，这个思维观念的事情，我真不知道要怎么纠正了，这是都脱离事实了。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66o4eHAUh3Sb2Cxo79neiKN | t=2026-12-30T02:27:38Z | who=jimmy | kind=text
+我倒不是强求你一定要跑那五个步骤，我是说你最开始你提了很多个步骤都能行，然后你后面又变得彻底一个步一个手段都不提，你甚至没提电子邮件。我不是为了让你跑慢五个步骤，现在我没有，我现在我现在没有更新一个新的改变给你，强求给你。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Wc6kRuVPU8QszDrmKDbqRB | t=2026-12-30T02:29:40Z | who=jimmy | kind=text
+呃，话说的话，这个找的办办法会不会太？就是说，哎呀，这个办法实在是太太没有全面的搜索过了，对吧？那个季度，比如说三个月没有开会，这个就没有办法补许了吗？那五个步骤，你难道不想挑挑一些步骤去给他啊使用的五个步骤看看？也不是说跑满五个步骤，是说五个步骤里面你挑一些，这样比你自己的一个判断估计会更准确，对吧？难道季度三个月没开会就不能去补许了吗？你这还要求十五个月才能有机会去补许，你这个不是一个更，对吧？更更啊次次选次要的一个选择吗？嗯，你为什么没有具备一个意意识，就是完全的便利搜索，找到的最好的办法？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XM8wePxxdf9MEMz4QvkTib | t=2026-12-30T02:31:22Z | who=jimmy | kind=text
+请问你找到这个路是不是运转了那五个步骤中的步骤，还是全靠你自己找到的？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FsxPfuDhhDx4ZjApS9K7Ho | t=2026-12-30T02:33:00Z | who=jimmy | kind=text
+唉，还是要使用五个步骤中的步挑选挑着用步骤这个事情，你写进规则。因为我想体验的体现的是我们这个产品本身，对吧？如果将来用户使用了我们的产品，结果呃发现不太一样，那至少我觉得不优雅。这个开发的角度觉得不优雅。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KwRSpxBhaFK8BH2AtZ535q | t=2026-12-30T02:34:31Z | who=jimmy | kind=text
+要
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UFCr8S1CctyyoM8CBaZzma | t=2026-12-30T02:35:10Z | who=jimmy | kind=text
+不要使用项目网站，你是收那个订阅用量。不行的话，你去那个讨论串进去翻看翻看，从来都是烧的是订阅用量。你可不要去项目网站去使用我的 AI 网关花钱。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XkmAievtGuGQsFQQF2ciPw | t=2026-12-30T02:39:52Z | who=jimmy | kind=text
+这个你谈论了后果，实在是把人的脑子里装了太多东西了。我可我倒是不反对你谈论后果，但是你展开的太详细了。这个情况你可以当成对方可能过段时间会再来找上我，所以没必要一下子把事情说的太详细。你懂我大概意思吧？就是，你的剧如果三十天内不发会议通知，法院就可以下令不拉不拉。这个你就还是给他简略，简略。抱琵琶半遮面的一个表达。OK，写进那个规则。呃，以上我大概的意思，你转转写成规则。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67cY3Ya7Ys3ZpvGie6gFPY2 | t=2026-12-30T02:41:21Z | who=jimmy | kind=text
+呃，我的截图里面写了是那个叫做 HOA 的一个 Reddit 子板块，你是否能够进去看得到它的一个规则呢？我不知道，我广告打到什么程度是可以的？你这里写了那个网址，我觉得有点悬。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6EpwP8tvuXbPgktMi19tqtz | t=2026-12-30T02:43:01Z | who=jimmy | kind=text
+[附件：582ccd4936b4c95942b1be29d32c6cb252ccfa35.jpeg（file_01S9M5U6hMpyBUCJMkBb4ysF）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6A3Zz48N4YNQGbSnrRdFPUB | t=2026-12-30T02:44:00Z | who=jimmy | kind=text
+[附件：ed02bd3e7db2c5e985e3e5b7df4cd2a6b2d08862.jpeg（file_017opKXAXJosHeGwCUDwdxQr）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64hEjxBxpQRHqYQhUJnRvZs | t=2026-12-30T02:45:09Z | who=jimmy | kind=text
+嗯，没事，我可以结合我的个人简介，所以我们大概说个大概办案事就行了。我可以说，呃，以上的事情都可以用工具很容易的做到，代替做到，不啦不啦，类似说出这样的话。当然，不要很死板、很固定，因为我们都聊着聊着，对吧？完全可以结合内容。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HxNFxUrnzk78gEFSvq7L5p | t=2026-12-30T02:46:08Z | who=jimmy | kind=text
+按你的常识来说，我个人简历里面放那个链接，对吧？你现在说有风险，你这个过分了吧？你这个会不会过于严谨了？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62CAYwo7zayPeVkvgnxXv4U | t=2026-12-30T02:50:41Z | who=jimmy | kind=text
+UPDATE: I will leave the carpet and padding we were required to install on top of the slate tile, in accordance with the legal agreement I signed years ago. I don’t have the bandwidth for a fight over it and it seems like the honorable thing to do. The agreement will be disclosed to the buyer.
+
+Around 10 years ago my now deceased ex husband put slate tile flooring in his/our upstairs condo in San Diego, despite knowing it was against HOA regulations. A neighbor ratted him out to the HOA and since I was still on the deed, we had to both sign a legal agreement that we would recover it in carpet and keep it that way, per CCRs. I have stayed at the condo for stretches of time over the last few years and discovered other owners have hardwood or tile in their upstairs unit, including the Treasurer on the HOA board.
+
+I now own the condo outright and might like to sell it. My questions, keeping in mind that this is all new to me, include:
+
+If, theoretically, I removed the carpet and enjoyed the beautiful slate floors, would I just face the capped $100 fine under CA law?
+
+Would the agreement I signed be part of the sales process? In other words, would the new owners be beholden to that agreement?
+
+It’s actually a pretty mellow HOA board, but it seems like there is definitely selective enforcement going on. I understand the rule is in place to reduce the impact of noise on the downstairs neighbor, but that unit is owned by a nearly deaf gentleman. Granted, he could move or sell his unit.
+
+I hate carpeting, but can accept my fate if removing it puts me in jeopardy beyond a $100 fine or endangers the sale of the condo.
+
+I appreciate any help you can give this HOA newbie.  加州condo
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66VtaJyP1iH7q7cUtqYQai3 | t=2026-12-30T02:56:05Z | who=jimmy | kind=text
+那个选择性执法的事情，可能真的有的有的去。再去钻研，因为有过一些法案，它是说那个 H O A 如果常年多年放任一个事情没去管，那么在事实上法律就认为默认他是做了一个放弃权利的一个动作。那么即使他的一个纸面上、书面上的章程写着，呃，禁止这个、禁止那个，也不奏效了，也就。啊，我就奇怪我你跑了那个我们网站的那些步骤，没想到竟然确定一丝一毫的都没考虑到吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QXDpXiriRXX5dZpSQ5ffnR | t=2026-12-30T02:58:28Z | who=jimmy | kind=text
+我现在只害怕为什么你会刚才那个那么烂的一个，现在这回就挺好的，是什么导致你这样的扭曲了一个网站步骤跑出来的东西？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66Yjo1E4US7K2rpvXUvi9BL | t=2026-12-30T02:58:55Z | who=jimmy | kind=text
+啊，除了这个治标不治本的办法，你再找一下根本的原因。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67A745rbCyHiSJQKVCXCW4M | t=2026-12-30T03:06:38Z | who=jimmy | kind=text
+呃，那你把我最开始粘贴的这同一个帖子，你再跑一次看一下，就是不携带你不携带你最近这几轮的聊天记录，就是说，呃，蒙着眼睛无脑的跑一次，看看效果会变成什么样子。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TzHDGSHmiu4FZew5LXtU7h | t=2026-12-30T03:07:06Z | who=jimmy | kind=text
+呃，倒也不是那个，是第二个。我粘贴的那个文字说是加州的 condo，就是说你现在的这同一个帖子。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JuM5xsEEunJT53AMsjMKyJ | t=2026-12-30T03:13:10Z | who=jimmy | kind=text
+呃，对呀，说明你刚才做的那些看似治本没有治成功啊，怎么办呢？怎么会这样呢？难道我们直接跑那五个步骤就好了吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6W7guqHKsePHpTmmAxKChTw | t=2026-12-30T03:19:06Z | who=jimmy | kind=text
+什么丢东西跟丢东西什么关系？我们刚才不是说那个，你不是一个转写的动作搞得丢失了关键信息吗？就是那个选择性执法的事情。当时你是我提了一下，你改了一下，然后改的我特别满意，然后我就奇怪，改之前怎么就很烂？所以你现在又又又跟我说一些别的东西，我实在是不知道你在说什么。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69xQMr8EbkCc8Uus2MmuFeS | t=2026-12-30T03:21:02Z | who=jimmy | kind=text
+哎，你说的我好头疼啊！总之，你的些意思是说，从始至终那五个步骤，他就是没有做到很好，对吧？那五个步骤没有意识到选择性执法的事情是吧？没有输出出来，然后是你自己思考了一下，才写的很好，是这个意思吧？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6STdxYNZzRnUzUvZ77VYEUi | t=2026-12-30T03:27:11Z | who=jimmy | kind=text
+啊，那算了，我不提这么高要求了，放弃了，放弃了。唉，一开始那个比较烂的我也是比较接受了。哎呀，就撤回到以前的状态吧。你改写的那些规则页啊之类的，你挑一些好的东西，然后挑一些其他的就撤回了。你挑一些好的改变留下，就大部分的改动都撤回。啊，我不做一个高要求了。那个改写之前，当时我说改写之后很满意，改写之前很烂的那个，就相当于退回那个退回到那个很烂的时间节点，然后你顺便留一些你自认为有价值的好东西，保保持着改变。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6SeMDFiv8gkaTPYzCdGKsAu | t=2026-12-30T03:46:58Z | who=jimmy | kind=text
+[附件：94c6ede7e9f1f1e69fc3e508168eed5f16903e63.jpeg（file_01QkzXzuLE55Kbo6mVBaiyR3）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6S6jX3XhtmKNyBk6UvWudWW | t=2026-12-30T04:01:32Z | who=jimmy | kind=text
+你自己的判断吗？你不要有你自己的判断的，你顶多起个润色的作用。我本来就是想测试我自己的产品，现在我都不知道你跑这两步跑出来是一个什么样的输出。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JCoU7RQTfktYdEu99bjbCH | t=2026-12-30T04:11:39Z | who=jimmy | kind=text
+那个中文发给我看一下，你这最后一个没有写中文。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Aywmhe1e7Xxtk7jZxN5MyB | t=2026-12-30T04:22:39Z | who=jimmy | kind=text
+呃，这个事情的话，哎呀，肯定是那五个步骤输出了一句话，就要用户去打听一下卖了多少套，这是一个。很一个蛮蛮横的一个心态去命令了用户，自己又没起到什么作用，而且即便也不是说不能命令用户，就是说，好歹也有理有据一点。这个他就是很短暂的，所以去干嘛干嘛，这个太短暂了。他要是对吧，把就是。详细的说服人，就是说，自然而然的说出一个短暂的命令是很 OK 的。还有一个事情就是，既然都已经谈到了改那些要百分之六十七的票，那怎么不使用工具调用呢？这个，我们的五个步骤不就是工具调用吗？呃，你看一下，就就你亲自看一下，你觉得是是因为你没有跑满五个步骤的原因吗？还是什么原因呢？算是有两个毛病了，这两个毛病你觉得啥原因呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KTQX7AZnjUNVtVUiLHXGVr | t=2026-12-30T04:23:28Z | who=jimmy | kind=text
+跑满
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KtP1M97KsL8oBPCUUw3rET | t=2026-12-30T04:27:57Z | who=jimmy | kind=text
+嗯，那个我稍微阅读了一下，感觉字数很多，但是我不确定这是否是坏事，因为有可能用户真的会关心。那么你觉得按用户的帖子内容，他会阅读这样的字数吗？或者说用户的心情，他是否一种急切的想要获得结果？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RTmh6P7H24X5hrj3eCo7h3 | t=2026-12-30T04:32:24Z | who=jimmy | kind=text
+那就是你润色的问题了。你这个规矩也改成就是字数少一点就行了。然后你现在的这个版本，这个你丢失了那种最后一句话，你说是说这种信很容易让工具代写（括号自己就在做）。这种你类似这样的话，我倒不是要求你一定要死板附加这一句死板的一句。我是说，你这个灵性你就丢失了呀，对吧？你现在发的这句话丢失了这个这个灵性了，最后一句话的灵性。然后你再把规矩里面就是字数少一点，谈论最小必要性，只答呃有效的事情，只谈论就是简洁干练的润色。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QuNSZnUeeJywkae5UY8eJb | t=2026-12-30T04:41:10Z | who=jimmy | kind=text
+嗯，我奇怪那句话“整齐的街面像宣传册，能保价格”，这个是五个步骤里面输出出来的吗？那这是一句很没有用的话耶。五个步骤会输出这种话吗？没必要去解释啊，对吧？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6FxJDtmEQZuJrqzr8bnAu1v | t=2026-12-30T05:03:37Z | who=jimmy | kind=text
+[附件：8b7ac42e65a33aa8902b2942de7e70e17f2475b8.jpeg（file_01KHD7QX7b53jF9L5fVycWSK）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UQJfRFN92NTmP2htM7sruY | t=2026-12-30T05:09:49Z | who=jimmy | kind=text
+哎呀，我感觉回答的不对劲啊！你有没有跑最新的五个步骤啊？刚刚更新了代码来着，我感觉并没有。就连用户的正面回答都没做到呀。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6P7jZSndDJwNiF59FPY2o5X | t=2026-12-30T05:12:19Z | who=jimmy | kind=text
+哎呀，这个难道是原文他没有理解对吗？我的理解，他原文是想投反对票，只是没有一个路径途径，连个理由都没有去发起一个投反对票。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UyXjWrPjP9ckQFScEr2JYG | t=2026-12-30T05:13:22Z | who=jimmy | kind=text
+啊，现在这个我就觉得很对劲了，但是这个的话，就是你自己弄出来的了呀，那就是不是那五步跑出来的呀？我刚才没有仔细阅读那个五五步跑出来的，你觉得是否跟你现在这个相差甚远呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT69JtqEvYW88AgypeWHL9hwY | t=2026-12-30T05:22:58Z | who=jimmy | kind=text
+[附件：04f442f44fe4431adfba5ed13b17e8a5fba70b59.jpeg（file_01URfMax6JH8ozM5KuvBeS9t）]
+
+[附件：139f8fab3ef28127ce0f04cd59974a606a993914.jpeg（file_016zebRQ2Zba1aeCB2vtZc3J）]
+
+[附件：8b576e01d73ec4b82830a0507dff5b0fa8f5203c.jpeg（file_01H85JDNNvuWfSM8h4W34CM4）]
