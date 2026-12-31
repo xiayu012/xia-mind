@@ -1,0 +1,6 @@
+#source=thread
+#title=备好预制菜提升回答速度
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT61vwFXsZbAL9H4fT19VYYrA
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61vwFXsZbAL9H4fT19VYYrA | t=2026-12-27T14:43:24Z | who=jimmy | kind=text
+你说的那个小开关后壳是什么东西呢？我总害怕会忘记啊，我又不是没试过这个项目记忆啊、长期啊之类的，我就想要有一个更死板的东西，感觉会更有效。

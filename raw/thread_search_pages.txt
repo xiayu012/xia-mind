@@ -10,3 +10,5 @@
 哎呀，你太让我去，哎，费劲了，你自己去搜索呀。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KNcWtANEGVaeN5TSSoZtz4 | t=2026-12-31T07:13:14Z | who=jimmy | kind=text
 验证了邮箱
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6DvVt27xH8a86LuBpDdoRJD | t=2026-12-31T08:45:10Z | who=jimmy | kind=decision
+[决策卡片] 批准把 PR 2003 合并进 main,上线到 fretgone.com 吗? → 选：合并 PR 2003
