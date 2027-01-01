@@ -1,0 +1,6 @@
+#source=thread
+#title=修好切出去回来对话消失
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PTw1ans6wa82Ldn7qZj1eE
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6PTw1ans6wa82Ldn7qZj1eE | t=2027-01-01T07:39:09Z | who=jimmy | kind=text
+还有个毛病，就是我点了发送消息之后，正在等待它运转的时候，我切出去，我搞别的东西，我再回来，就彻底消失了。
