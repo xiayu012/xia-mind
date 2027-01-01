@@ -3654,3 +3654,45 @@ ChatGPT claude咋做的
 然后干嘛来着？好像使用是的确能使用，对吧？好像剩下的事情是要考虑那个传播的事情，传播推广的事情。既要考虑我这个人发 Reddit 评论，也要考虑一个常见的那种用户发给另一个用户，做一个算是一个传播推广。不过我们这个有个好处就是，他汇报一个名字就可以了，就好像一个人用到了一个很好用的工具，就很自豪的就直接就告诉了啊，就可以显得自己好像很懂很牛逼。当然我们尽量的看看有没有什么至少方便一下，可能发个网址啊，或者优惠码那个推广码。然后这个事情搞完之后，过很久再去搞那个广告介入的事情，因为现在能让有用户数量就不错了。然后你再替我思考一下，我们这个烧钱这个成本有多大呢？因为我作为搜索引擎还是想要做成免费的因为大家的印象都认为搜索引擎它本身就是免费的。那么我们这个要扛住一个多严重的成本呢？请你估算估算。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66NAVLsRbT7svvgybo7jmJ2 | t=2026-12-31T16:54:45Z | who=jimmy | kind=text
 要。  而且一也做
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Hbo8vAMSc6EvSZU3D4k78B | t=2026-12-31T22:54:41Z | who=jimmy | kind=text
+点哪里？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64xFswqHHmX6Zo1ZUrQoahD | t=2026-12-31T22:59:06Z | who=jimmy | kind=text
+一做了吗。 先让名字搜
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Gic9a9QisBniWjDYRMqsBt | t=2026-12-31T23:38:12Z | who=jimmy | kind=text
+话说 SEO 这种事情怎么做？因为别人搜名字就是至少我要比较靠上吧。而且的话，再把那个就是那个网页往往不是显示那个左边一个名字，右边一个刚一个解释嘛？你写上那个 AI Search Engine for HOA。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6QGDaJUjG38wCFtsVxS5853 | t=2027-01-01T01:27:41Z | who=jimmy | kind=text
+这个黑色的 N 这个字，它是我记得这个图标是很难改掉，对吧？我记得好像要搞什么东西来着。
+
+[附件：20270101_012728.jpeg（file_01MrTH3VBEunoyAc8Wae3fPN）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6AoVY7jihge4ntd2a8PEe1g | t=2027-01-01T01:28:25Z | who=jimmy | kind=text
+然后的话，还有就是首页这个，这些包括很多字体的大小、排版，我都想要跟你互相探讨修改。就是说，有没有很动态的东西？我不想搞得一版又一版，4版的一个 artifact 文件不好用，因为我们是这个连续的打磨这个。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61a13mALqyoTXGuCCuuCotX | t=2027-01-01T01:30:33Z | who=jimmy | kind=text
+那个图标的话，你翻一下这个项目文件，看看有没有那个就是里面长得像是和平鸽一样的东西。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6W8P24CPWNGKESJ3BkBC2kA | t=2027-01-01T01:31:19Z | who=jimmy | kind=text
+[附件：dove.png（file_011VYAGKbBbxfF3dnSebzGQA）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6NgqwSBhmk8Wudewq9gRTS5 | t=2027-01-01T01:31:19Z | who=jimmy | kind=text
+我现在发了一个 PNG 给你，那就换上那个黑色的 N 的那个图标。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6HKZHcMfTmj3GVAT84BEBvB | t=2027-01-01T01:32:58Z | who=jimmy | kind=text
+那个太费劲了，哎呀，动作太重了。我以为你自生自带一个比较好的办法呢。那算了，我们就一版一版的搞吧。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6G1V9aeVgV9cnzQy6sgTARq | t=2027-01-01T01:36:06Z | who=jimmy | kind=text
+然后和平鸽的这个主页你也放进首页，这个图片放首页，就是说你模仿那个谷歌，你看看谷歌首页，这个图片也好，然后那个 fret gun 它那个字体太大了，而且比较的丑陋，没有任何的艺术性，请你改的跟谷歌首页一样好看一点这个字。然后那个 AI Search Engine for HOA 这个反而这个弄得比这个 fret gun 要更微略大一点，这个也比较好。然后最底下的那一整个栏都字体太大太明显了，你看一下很多常见的首页他们都是，对吧，都是比较小的，你跟他们一样小就行了。然后左下角的那个 fret gun 也不要写。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6TTDRxvvH89cBphVVLiQeoM | t=2027-01-01T01:38:37Z | who=jimmy | kind=text
+然后的话，主题色不要绿色的，这个没必要，我们就跟那个和平鸽的那个蓝色和白色是一样的，就这样搞。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6Xn94hLKaTcnTaXDMpgkCL3 | t=2027-01-01T01:39:09Z | who=jimmy | kind=text
+跟那个和平鸽的那个色号你要一模一样。我记得那个是一个是深海海军蓝。白色的话，你就跟苹果的那个苹果公司的那个白色一样，也就意味着那不是纯白。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VjJgPBRtukRELaCj92eaWY | t=2027-01-01T01:44:57Z | who=jimmy | kind=text
+tel:+16506862424 这个东西彻底的撤销掉。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XiebiqfKyfTnPhTTXTgzby | t=2027-01-01T01:45:11Z | who=jimmy | kind=text
+因为我们压根不提供紧急维修，不知道你为什么会犯这个错误。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66MB9TsCKS7b6pynzZeWm4q | t=2027-01-01T01:45:59Z | who=jimmy | kind=text
+不是说深蓝你不要拍脑袋，你自己抽取那个图片里面的那个蓝色好了，它其实是一种深海的蓝色，也叫做海军的蓝色。同时也是那个地球海洋的蓝色，也是地球的颜色。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT64sisKe8VoQBgYd3EcjcWPZ | t=2027-01-01T01:47:23Z | who=jimmy | kind=text
+然后的话，那个语音输入它竟然是发一整条消息，你应该把它搞得跟输入法一样。我刚才粘贴了一段字，然后又点了一些语音输入，结果只发了语音输入的东西。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT61fFZtSQwKE7KVsYnwaTUSZ | t=2027-01-01T01:48:19Z | who=jimmy | kind=text
+哦对，门口那个Haiku，我们当初不是搞那个半门禁吗？那个半门禁的，你想一下，现在如果是搜索引擎的话，那恐怕，对我们那个要开发一下代码了。你先跟我互相讨论一下。那你打算怎么做？只是文字的讨论，先不要动手。毕竟现在变成搜索引擎了。那么被挡在这个半门禁之外的东西，打算，因为有各种类型的事情嘛，你打算弄去走怎样的一些流程呢？当然要考虑性价比、省钱之类的事情。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GZqrd9akc3e13ubcGfhaVh | t=2027-01-01T02:02:11Z | who=jimmy | kind=text
+买房租房的确不要急，干脆按照那个4.9万个案例帖子，看看，就是说，你现在这个消息我还是没太阅读懂，就提醒你看一下4.9万个帖子吧。不是叫你真正的进去阅读，每个帖子都阅读，是说你大概看一看。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KLokYA1H4q1iofthcwSG1v | t=2027-01-01T02:02:44Z | who=jimmy | kind=text
+你直接用那个 Luna 的分类，还有那个语义向量的分堆看看，不要自己亲自看大概。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT65ZZ5ZFfP3BYYgaiSNGRwPc | t=2027-01-01T02:04:42Z | who=jimmy | kind=text
+你说的我全都认同，我全都同意，你全都动手。注意省着点用量动手。OK， 现在去施工吧。

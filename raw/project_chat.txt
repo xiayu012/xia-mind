@@ -517,3 +517,33 @@ agentmail 这个不是搞了免费党的吗？这个怎么老是拿我自己的�
 呃，那呃，提示词的事情不要，还是遵循我的原话，提示词要我批准才能写改写提示词。
 @@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67sb8s3HRAeCaJUonqAEnnb | t=2026-12-23T07:57:17Z | who=jimmy | kind=text
 嗯，那些以上你提的那些不得不找上我的，你还是发给那个讨论串，叫做精简。自动开发为第零关，因为平时我都是在那个讨论串待着，所以才能够呃方便我随时看到。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6UGjKZ9PhdAkZ1kBxVJwn1n | t=2026-12-23T12:52:09Z | who=jimmy | kind=decision
+[决策卡片] main 现在构建不过,怎么修好让大家能继续上线? → 选：恢复筛查器
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MecS7TGSDPQmrQn89DWcQ5 | t=2026-12-24T21:19:15Z | who=jimmy | kind=text
+呃，有没有办法就是呃，大部分讨论串呃都不要弹手机通知给我，就是只有两个讨论串的呃消息才弹通知。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6X1QjJq7VuoBdT3XipVpdzm | t=2026-12-24T19:30:10Z | who=jimmy | kind=decision
+[决策卡片] 同意给改图 AI 的说明加一句话吗? → 选：同意,加这一句
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6KzGDYzMZraWbcxMYt7KwWV | t=2026-12-24T19:55:41Z | who=jimmy | kind=decision
+[决策卡片] 同意给改图 AI 再加一句话吗? → 选：同意,加上
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6H3H8Eo48fhaTJDGVmfq7Df | t=2026-12-24T20:47:11Z | who=jimmy | kind=decision
+[决策卡片] 给 Luna 加一句:东西变形时,框要盖住它原来的位置? → 选：同意,加上
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6JGCGyB5MhH2hUekWMxSyqy | t=2026-12-24T21:08:31Z | who=jimmy | kind=decision
+[决策卡片] 给 Luna 加一段:整张换成晚上时,报出画面的几大块? → 选：同意,加上
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62nRAsv5PxVv3mjKBXRsKEU | t=2026-12-26T00:23:55Z | who=jimmy | kind=text
+好了
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6MXyGGkb88sSfMnJnebNAdZ | t=2026-12-26T00:45:20Z | who=jimmy | kind=decision
+[决策卡片] 把千问装进你的场记板工作流吗? → 选：装
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT66bdGPuc1V14Qh2n9Gw9spF | t=2026-12-26T20:13:44Z | who=jimmy | kind=decision
+[决策卡片] 要不要去掉“性感又像未成年”这类撤下图的“放回”按钮? → 选：去掉,只能删除
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6LzBBTqty42LsxnLakiSiFg | t=2026-12-26T22:51:46Z | who=jimmy | kind=decision
+[决策卡片] 同意给 Luna 加一句,让它报出撞了哪一条吗? → 选：先不加
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67ht44prPRMpS7SRsd7QFZi | t=2026-12-27T14:42:25Z | who=jimmy | kind=text
+呃，我想我发出的每句话都携带固定的一些话，就类似 skill 一样，因为我总想提醒一些东西。那么，怎么安插这样的东西？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63ZZ4qie6yZdJpuftdA8YC4 | t=2027-01-01T02:05:04Z | who=jimmy | kind=text
+我以前经常在一个讨论串里面有很多聊天记录，我打算换到你这个项目总管，以后我经常来你这里聊。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6VDknZjQfeyadaAQTU9Hvub | t=2027-01-01T02:05:27Z | who=jimmy | kind=text
+那个就是你是否要主动的去那个讨论串里面才能够获取那个聊天记录呢？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GurwohcJvysJtjSrusYXAV | t=2027-01-01T02:06:05Z | who=jimmy | kind=text
+另外我想告诉你我的观点改变了，因为那个讨论串变得携带了很多上下文。我以前说是把所有聊天记录都压缩然后再携带，我现在变得没那么要求上下文要一种时刻的记忆了。我就是告诉你我这个观点。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6BDxJ74BKAiJqmKNrhfHFsz | t=2027-01-01T02:06:40Z | who=jimmy | kind=text
+你难道不想要修改个什么吗？难道以前我的交代没有变成一个长期的记忆吗？对吧？难道你不需要手动撤销这个长期的记忆吗？既然我的关点都改变了。
