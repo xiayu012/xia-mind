@@ -1,0 +1,8 @@
+#source=thread
+#title=修好一进网站出现老首页
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT639DUbA5HdRgJ7kRbf2ivGW
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT639DUbA5HdRgJ7kRbf2ivGW | t=2027-01-02T10:06:12Z | who=jimmy | kind=text
+我最近3天都经常是一进来就是这样子，我希望只是因为我手机内存的原因，不是你这个网站、你这个项目文件路径的问题。你看看项目代码吧，我希望的是那个老旧的那个首页的页面，它只是一个文件代码放在那里，不要有一个路径，不要有一个耦合，就只是将是一样的实体一样存放着。
+
+[附件：9f89493b46882438bf40b62c28df52e0b6a1e1ce.jpeg（file_01WW5qqN8CeE2UUNqCoMusxY）]
