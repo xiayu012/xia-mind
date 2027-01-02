@@ -1,0 +1,6 @@
+#source=thread
+#title=每天自动看网站对话原文
+#thread_id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T5W2AjKQ6fXCev7pnkNLHE
+
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T5W2AjKQ6fXCev7pnkNLHE | t=2027-01-02T04:09:25Z | who=jimmy | kind=text
+行

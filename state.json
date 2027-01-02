@@ -3,7 +3,7 @@
  "files": {
   "project_chat": {
    "file": "raw/project_chat.txt",
-   "last_t": "2027-01-01T09:28:38Z"
+   "last_t": "2027-01-02T08:17:41Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6G5Yee4iXzyUyKu1XDd8tCN": {
    "file": "raw/thread_feature1.txt",
@@ -48,7 +48,7 @@
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6RAirBv1zdWihSTE2G45mLC": {
    "file": "raw/thread_reddit_cases.txt",
    "title": "Build features from Reddit HOA cases",
-   "last_t": "2027-01-01T02:04:42Z"
+   "last_t": "2027-01-02T05:29:42Z"
   },
   "cmsg_01Lu5Bbti46jP7yfdi4aufT6QnjnVvzAHKhkJSbD6QD9Le": {
    "file": "raw/thread_fine_dispute.txt",
@@ -108,7 +108,17 @@
    "file": "raw/thread_fix_vanish.txt",
    "title": "修好切出去回来对话消失",
    "last_t": "2027-01-01T07:39:09Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6T5W2AjKQ6fXCev7pnkNLHE": {
+   "file": "raw/thread_daily_chat_review.txt",
+   "title": "每天自动看网站对话原文",
+   "last_t": "2027-01-02T04:09:25Z"
+  },
+  "cmsg_01Lu5Bbti46jP7yfdi4aufT6TvJuX9XaWuzAbKydBDFAtq": {
+   "file": "raw/thread_search_comments.txt",
+   "title": "让搜索用上帖子评论",
+   "last_t": "2027-01-02T05:55:24Z"
   }
  },
- "last_run": "2027-01-02T00:04:31Z"
+ "last_run": "2027-01-02T08:26:08Z"
 }
