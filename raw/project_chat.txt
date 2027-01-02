@@ -615,3 +615,19 @@ hoa ai 搜索引擎这个名字好像会不会有歧义？就好像在说在搜�
 还是不行了，我现在回来了，还是这个样子。我刚才是把消息点了发送，我看到在他那个都在显示，他说他正在阅读法律，然后我切出去了，然后回来还是一模一样的症状，跟刚才一样。
 
 [附件：fe2e08c4b245718d4929ea6d462561dec3dec561.jpeg（file_01XS66CfVLpBYoRm678XTVfQ）]
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT62cbSsZ3EHVbUiYz6uCa3Sd | t=2027-01-01T08:25:39Z | who=jimmy | kind=text
+有2个事情点分享链接要等很久，请你只看代码，试图解决。点分享链接显示那个 one moment， 要等了很久才能点击那个分享链接。我只是想点一个复制链接，没想到要等这么久。第2个事情就是我现在发给你看这个对话，它走的应该是5个步骤，但是我想不通为什么字数这么多，因为以前我调教那5个步骤的时候，我觉得出来的字数很恰到好处，不多也不少。你现在这个字数太多了请你跟我文字跟我讨论，这是第2个事情，这是第2个事情。第1个事情你直接动手。https://fretgone.com/s/3b325371b64eed11b9f1deff
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6T4y5M94xDAjCskvb9E2Vz8 | t=2027-01-01T08:32:10Z | who=jimmy | kind=text
+你猜测就是把提示词只是删掉怎么样？因为我打算看看光凭这个 AI 的本性来回应会是一种什么样的回应。我觉得我们还是尽量的不要提要求比较好。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT67C2keW8JLM92m4JRxu1W76 | t=2027-01-01T08:39:31Z | who=jimmy | kind=text
+同意。动手跑一
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT63Y1eyPv4u5cjbVKUDFHMUp | t=2027-01-01T08:48:29Z | who=jimmy | kind=text
+你刚才说，当我说字数 OK 的时候，第5步里写着用几句短话回。请问那是一个什么情况？那个提示词那个时候是个什么情况？展开。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6XYYzRrR4QvaFdiasJ8Da4J | t=2027-01-01T08:52:14Z | who=jimmy | kind=text
+刚才我发给你的链接好像没有触发那个功能，就是给那个保险写信，还有给律师写信。购物车里面只有一个功能，就是那个维修的事情。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6CsqHYhRdYqVKBkrKPTtT9b | t=2027-01-01T09:23:08Z | who=jimmy | kind=text
+你说的我云里雾里的，总之你觉得有问题你就说怎么改，你觉得没问题你就说没问题。
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6GtM7feqMfCKtCP1f4Purb1 | t=2027-01-01T09:24:50Z | who=jimmy | kind=text
+保险性为什么不写呢？这是我们的一个商业呀，你把我们想象成 Muse， 对吧？去持续的盯着经手这个。替他去接收消息。OK， 这是另外的一个事情，这是一个很重的一个开发的动作，待会儿再做。你现在这个改法，我觉得不太对劲啊。我们购物车都叫做购物车了，当然要放进很多东西了。以及你为什么觉得维修不应该放进去呢？你真的有好好思考吗？
+@@@ id=cmsg_01Lu5Bbti46jP7yfdi4aufT6RMkvfeqMbi8YLHC6vXbVyM | t=2027-01-01T09:28:38Z | who=jimmy | kind=text
+我之前根本没有定下过一个上限，说最多只放1样。我感觉无上限才比较好。反正你自己看着办吧。你自己测试循环，自己也发现问题。我指出的这个问题也是很容易发现的，你也去替我做到我这样的事情就可以了，然后就可以循环起来了。
